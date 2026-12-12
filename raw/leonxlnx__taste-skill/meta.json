@@ -1,0 +1,42 @@
+{
+  "fullName": "Leonxlnx/taste-skill",
+  "htmlUrl": "https://github.com/Leonxlnx/taste-skill",
+  "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+  "stars": 128504,
+  "forks": 8710,
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-system",
+    "frontend",
+    "landing-page",
+    "ui-design",
+    "web-design"
+  ],
+  "score": 88.9,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+    "bytes": 1065
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "skills/taste-skill/SKILL.md",
+      "rawPath": "files/skills/taste-skill/SKILL.md",
+      "sha256": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
+      "bytes": 30970,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md"
+    }
+  ]
+}

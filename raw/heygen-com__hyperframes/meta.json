@@ -1,0 +1,83 @@
+{
+  "fullName": "heygen-com/hyperframes",
+  "htmlUrl": "https://github.com/heygen-com/hyperframes",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "stars": 98880,
+  "forks": 9480,
+  "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video",
+    "ai-video-editor",
+    "animation",
+    "claude-code",
+    "ffmpeg",
+    "gsap",
+    "html",
+    "html-to-video",
+    "mcp",
+    "motion-graphics",
+    "puppeteer",
+    "remotion-alternative",
+    "rendering",
+    "typescript",
+    "video-editing",
+    "video-editor",
+    "video-generation"
+  ],
+  "score": 88.1,
+  "license": "Apache-2.0",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+    "bytes": 10763
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "skills/figma/SKILL.md",
+      "rawPath": "files/skills/figma/SKILL.md",
+      "sha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab",
+      "bytes": 6545,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md"
+    },
+    {
+      "path": "skills/hyperframes-cli/SKILL.md",
+      "rawPath": "files/skills/hyperframes-cli/SKILL.md",
+      "sha256": "7bdfa9cb3f94dccd3b58138d7f02221970c69e0ff0a26418500068fe56d4ea1b",
+      "bytes": 8216,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md"
+    },
+    {
+      "path": "skills/hyperframes-registry/SKILL.md",
+      "rawPath": "files/skills/hyperframes-registry/SKILL.md",
+      "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
+      "bytes": 4761,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md"
+    },
+    {
+      "path": "skills/hyperframes/SKILL.md",
+      "rawPath": "files/skills/hyperframes/SKILL.md",
+      "sha256": "e59b7951d8812f5cbf9ef12b4401cdcb9c6b780f9690c34ba3a2ddf19e15af60",
+      "bytes": 8227,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md"
+    },
+    {
+      "path": "skills/media-use/SKILL.md",
+      "rawPath": "files/skills/media-use/SKILL.md",
+      "sha256": "c000156054dfac90cf6f23ca79c30fd50f6392b39675d2a59bc35a9cb76203ad",
+      "bytes": 5488,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md"
+    }
+  ]
+}
