@@ -9,8 +9,10 @@ source_path: "autoplan/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "b1a7b03b05b7d815da80e3ea1ca549b156823551c7e2c331c41c73173eb5e3d7"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (bin/owned-read.ts); medium dynamic code execution (eval/exec) (bin/owned-read.ts); medium touches credential file paths (bin/phase-publication-hook.ts); medium dynamic code execution (eval/exec) (bin/phase-publication-hook.ts)
+
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->
 

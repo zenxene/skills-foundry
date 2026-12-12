@@ -2,5 +2,8 @@
   "key": "DietrichGebert/ponytail:skills/ponytail-review/SKILL.md",
   "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-review/SKILL.md",
   "rawSha256": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
 }

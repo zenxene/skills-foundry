@@ -2,5 +2,8 @@
   "key": "DietrichGebert/ponytail:skills/ponytail-audit/SKILL.md",
   "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-audit/SKILL.md",
   "rawSha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
 }

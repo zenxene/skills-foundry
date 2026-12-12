@@ -2,5 +2,19 @@
   "key": "career-ops-hq/career-ops:plugins/h1b-sponsor/skill.md",
   "rawPath": "raw/career-ops-hq__career-ops/files/plugins/h1b-sponsor/skill.md",
   "rawSha256": "17f318ca41a3f2dfa0571f6cf81a7c6094f6600d006e28803a96f6d0f003baae",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "check.mjs",
+    "index.mjs",
+    "install-h1b-index.mjs",
+    "lib/api.mjs",
+    "lib/cache.mjs",
+    "lib/clean.mjs",
+    "lib/index.mjs",
+    "lib/tier.mjs",
+    "manifest.json",
+    "README.md",
+    "token.mjs"
+  ]
 }

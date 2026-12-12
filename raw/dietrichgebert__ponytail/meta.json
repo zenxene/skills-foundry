@@ -2,8 +2,8 @@
   "fullName": "DietrichGebert/ponytail",
   "htmlUrl": "https://github.com/DietrichGebert/ponytail",
   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-  "stars": 209832,
-  "forks": 12283,
+  "stars": 209949,
+  "forks": 12316,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -16,7 +16,7 @@
     "prompt-engineering",
     "yagni"
   ],
-  "score": 94.7,
+  "score": 94.6,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -27,7 +27,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "skills/ponytail-audit/SKILL.md",
@@ -35,7 +35,11 @@
       "sha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
       "bytes": 5417,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md"
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/ponytail-debt/SKILL.md",
@@ -43,7 +47,11 @@
       "sha256": "b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f",
       "bytes": 1769,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md"
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-debt/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/ponytail-gain/SKILL.md",
@@ -51,7 +59,11 @@
       "sha256": "231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090",
       "bytes": 2164,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md"
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-gain/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/ponytail-help/SKILL.md",
@@ -59,7 +71,11 @@
       "sha256": "0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3",
       "bytes": 3361,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md"
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-help/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/ponytail-review/SKILL.md",
@@ -67,7 +83,11 @@
       "sha256": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da",
       "bytes": 5314,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-review/SKILL.md"
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-review/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     }
   ]
 }

@@ -2,5 +2,8 @@
   "key": "morluto/rea:.agents/skills/rea-changelog-update/SKILL.md",
   "rawPath": "raw/morluto__rea/files/.agents/skills/rea-changelog-update/SKILL.md",
   "rawSha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
 }

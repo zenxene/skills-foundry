@@ -2,5 +2,11 @@
   "key": "tt-a1i/archify:archify-pr/SKILL.md",
   "rawPath": "raw/tt-a1i__archify/files/archify-pr/SKILL.md",
   "rawSha256": "0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "bin/archify-pr.mjs",
+    "LICENSE",
+    "references/pr-workflow.md"
+  ]
 }

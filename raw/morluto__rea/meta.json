@@ -2,8 +2,8 @@
   "fullName": "morluto/rea",
   "htmlUrl": "https://github.com/morluto/rea",
   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-  "stars": 496989,
-  "forks": 119519,
+  "stars": 497045,
+  "forks": 119534,
   "topics": [
     "agent-skills",
     "ai",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": ".agents/skills/rea-analysis-optimization/SKILL.md",
@@ -45,7 +45,32 @@
       "sha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471",
       "bytes": 9112,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md"
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/rea-analysis-optimization/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/rea-analysis-optimization/agents/openai.yaml",
+            "sha256": "56b9f54df5f01eb8a0ebd0eadb33f565519737494849ad188865f9f595a03da3",
+            "bytes": 283,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/rea-analysis-optimization/references/kuna-case-study.md",
+            "relPath": "references/kuna-case-study.md",
+            "rawPath": "files/.agents/skills/rea-analysis-optimization/references/kuna-case-study.md",
+            "sha256": "69af48780802f81033b0332274a9caf36e8b2125d6e5ade4b55002e469a39a2a",
+            "bytes": 6520,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/references/kuna-case-study.md"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/rea-artifact-format/SKILL.md",
@@ -53,7 +78,22 @@
       "sha256": "aa913c5f4ad6ca0c8bff7248ccfbcb48d8bf1c7cad9492f7163cd25043414ae0",
       "bytes": 2017,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md"
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/rea-artifact-format/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/rea-artifact-format/agents/openai.yaml",
+            "sha256": "4e46702df23a7b7fa16a8516d50b32bf71dbac3d64e4a07d00a57d70f1f258c5",
+            "bytes": 316,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/agents/openai.yaml"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/rea-bug-fix/SKILL.md",
@@ -61,7 +101,22 @@
       "sha256": "c3c14a12277840f2be0d4bd20dfc134bf03a5ea379fa75a2bf15a650cef4e407",
       "bytes": 3092,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md"
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/rea-bug-fix/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/rea-bug-fix/agents/openai.yaml",
+            "sha256": "5dcfd5041d63104ec76216112d521ab7739794e5c2683322c97ba15ccfab2784",
+            "bytes": 302,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/agents/openai.yaml"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/rea-changelog-update/SKILL.md",
@@ -69,7 +124,11 @@
       "sha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e",
       "bytes": 6721,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md"
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/rea-ci-tests-audit/SKILL.md",
@@ -77,7 +136,32 @@
       "sha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f",
       "bytes": 7898,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-ci-tests-audit/SKILL.md"
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-ci-tests-audit/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/rea-ci-tests-audit/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/rea-ci-tests-audit/agents/openai.yaml",
+            "sha256": "389cac55e7a6faf9b22e871b18adcdfd3bd89bdd00aa9e6636de07ca913ec916",
+            "bytes": 259,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-ci-tests-audit/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/rea-ci-tests-audit/references/measurement-and-ci.md",
+            "relPath": "references/measurement-and-ci.md",
+            "rawPath": "files/.agents/skills/rea-ci-tests-audit/references/measurement-and-ci.md",
+            "sha256": "691eb55373b24b8276dce5abcf94d9011b6ebeb7bdd9c23fb371654c5e52a583",
+            "bytes": 3894,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-ci-tests-audit/references/measurement-and-ci.md"
+          }
+        ],
+        "skipped": []
+      }
     }
   ]
 }

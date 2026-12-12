@@ -9,9 +9,9 @@ source_path: "design-templates/contact-widget/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "dfa37f9b220327a96eab02634e1fef7c739d83f47dfcef3e181b675dd2e6a67b"
 curated_by: rules-v1
-safety_flags: ["medium:external-request","low:external-request"]
+safety_flags: ["medium:external-request","low:external-request","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium contains webhook/messaging endpoints
+> Safety flags (automated scan; review manually before use): medium contains webhook/messaging endpoints (SKILL.md)
 
 # Contact Widget
 

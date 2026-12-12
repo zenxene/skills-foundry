@@ -2,5 +2,8 @@
   "key": "career-ops-hq/career-ops:.agents/skills/career-ops/SKILL.md",
   "rawPath": "raw/career-ops-hq__career-ops/files/.agents/skills/career-ops/SKILL.md",
   "rawSha256": "5650fae413029c90ff40044eec60378507b46f70e18a8e12be8e24490aea2f79",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
 }

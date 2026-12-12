@@ -2,5 +2,27 @@
   "key": "obra/superpowers:skills/diagnosing-superpowers/SKILL.md",
   "rawPath": "raw/obra__superpowers/files/skills/diagnosing-superpowers/SKILL.md",
   "rawSha256": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "prompts/analyst-common.md",
+    "prompts/cost-and-time.md",
+    "prompts/plan-adherence.md",
+    "prompts/quality-evidence.md",
+    "prompts/repeated-work.md",
+    "prompts/request-conflicts.md",
+    "prompts/scrub-audit.md",
+    "prompts/scrub.md",
+    "prompts/similar-session.md",
+    "prompts/skill-timeline.md",
+    "prompts/stumbles.md",
+    "references/context-safety.md",
+    "references/github-issues.md",
+    "references/redaction-policy.md",
+    "references/session-discovery.md",
+    "templates/bundle-README.md",
+    "templates/case.md",
+    "templates/issue.md",
+    "templates/report.md"
+  ]
 }

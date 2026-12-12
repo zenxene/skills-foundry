@@ -9,8 +9,10 @@ source_path: "skills/diagnosing-superpowers/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["medium:credential-access","low:external-request"]
 ---
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (references/redaction-policy.md)
+
 # Diagnosing Superpowers
 
 ## Overview

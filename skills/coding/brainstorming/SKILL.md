@@ -9,8 +9,10 @@ source_path: "skills/brainstorming/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["medium:credential-access","medium:dangerous-command","low:external-request","low:external-request"]
 ---
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (scripts/server.cjs); medium dynamic code execution (eval/exec) (scripts/server.cjs)
+
 # Brainstorming
 
 You are very good at building. You build what you believe your human

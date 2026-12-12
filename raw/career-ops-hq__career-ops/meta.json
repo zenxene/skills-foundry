@@ -2,8 +2,8 @@
   "fullName": "career-ops-hq/career-ops",
   "htmlUrl": "https://github.com/career-ops-hq/career-ops",
   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
-  "stars": 88038,
-  "forks": 16019,
+  "stars": 88051,
+  "forks": 16021,
   "topics": [
     "agent-skills",
     "ai-agent",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "plugins/apify/skill.md",
@@ -45,7 +45,42 @@
       "sha256": "ca874badb2496f058df2d23d94ddc0f8489d70d6a923b5531193215b242b8879",
       "bytes": 985,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/skill.md"
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/skill.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "plugins/apify/_apify.mjs",
+            "relPath": "_apify.mjs",
+            "rawPath": "files/plugins/apify/_apify.mjs",
+            "sha256": "e0d3712f89aaeebcff5a412b66df9df485c8e7ba6d7a0025949c0c77a1403fcd",
+            "bytes": 9094,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/_apify.mjs"
+          },
+          {
+            "path": "plugins/apify/index.mjs",
+            "relPath": "index.mjs",
+            "rawPath": "files/plugins/apify/index.mjs",
+            "sha256": "dbd53deed8e141cd5821cb11192e096a56089784d1004b6a750f677c1fec1361",
+            "bytes": 9436,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/index.mjs"
+          },
+          {
+            "path": "plugins/apify/manifest.json",
+            "relPath": "manifest.json",
+            "rawPath": "files/plugins/apify/manifest.json",
+            "sha256": "337a35df1b8d9b07b9f3652efa62da935ac2aef2c9484760d8d38aa7cd306a89",
+            "bytes": 355,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/manifest.json"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "plugins/gmail/skill.md",
@@ -53,7 +88,42 @@
       "sha256": "c2cf57219638df1b923863a95c65eb9bd809180ec66f790963bf3feb78f232da",
       "bytes": 957,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/skill.md"
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/skill.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "plugins/gmail/_helpers.mjs",
+            "relPath": "_helpers.mjs",
+            "rawPath": "files/plugins/gmail/_helpers.mjs",
+            "sha256": "2863d11c271754df9e7a1d54ccbc84c10fd917706c5f09d17e7732f0694ff62b",
+            "bytes": 13874,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/_helpers.mjs"
+          },
+          {
+            "path": "plugins/gmail/index.mjs",
+            "relPath": "index.mjs",
+            "rawPath": "files/plugins/gmail/index.mjs",
+            "sha256": "8a9b7c0d647dbbd373d2102b88751eef070a8351e0d8eede4f6cb0e4110c7c08",
+            "bytes": 8184,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/index.mjs"
+          },
+          {
+            "path": "plugins/gmail/manifest.json",
+            "relPath": "manifest.json",
+            "rawPath": "files/plugins/gmail/manifest.json",
+            "sha256": "bd87926049eccf6eb473ecbd1235f7f3b713172cb89e0f7dee44afc7fa8cbd1e",
+            "bytes": 496,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/manifest.json"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "plugins/h1b-sponsor/skill.md",
@@ -61,7 +131,122 @@
       "sha256": "17f318ca41a3f2dfa0571f6cf81a7c6094f6600d006e28803a96f6d0f003baae",
       "bytes": 12822,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/skill.md"
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/skill.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "plugins/h1b-sponsor/check.mjs",
+            "relPath": "check.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/check.mjs",
+            "sha256": "ff78f7ffdc8c2ffc112867612849035a15979cd0b9f54568839b58354ead26ad",
+            "bytes": 15432,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/check.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/index.mjs",
+            "relPath": "index.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/index.mjs",
+            "sha256": "28c2f57f8e8b538b32f8c1f8721d750ebfd094eca4c59d6aa3221c377f190f2b",
+            "bytes": 764,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/index.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/install-h1b-index.mjs",
+            "relPath": "install-h1b-index.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/install-h1b-index.mjs",
+            "sha256": "2a7e48ab5d0ce51d8d72a51ae783a8e77dc23f8c6ef803c84c51d14889ed5345",
+            "bytes": 13800,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/install-h1b-index.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/lib/api.mjs",
+            "relPath": "lib/api.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/lib/api.mjs",
+            "sha256": "d6a4774a8c81bc6fcbeb867a8b3ac934ae730e0e16d823381ba2c7b6eb5553ed",
+            "bytes": 25550,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/lib/api.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/lib/cache.mjs",
+            "relPath": "lib/cache.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/lib/cache.mjs",
+            "sha256": "e11751372ee0930a2c9359d8fbc76f1acd5141e065c878c5cd4eddf36c51d5ce",
+            "bytes": 4359,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/lib/cache.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/lib/clean.mjs",
+            "relPath": "lib/clean.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/lib/clean.mjs",
+            "sha256": "fcd654e48cf377de73fcc2eae56e0384dd9c5307a3ff9a2e793b1dea30d3d7c6",
+            "bytes": 1453,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/lib/clean.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/lib/index.mjs",
+            "relPath": "lib/index.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/lib/index.mjs",
+            "sha256": "75375c86e4643f1718c81d15e75efbd9bd26ad4a461ef0a91d5fc656040b4f5d",
+            "bytes": 18875,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/lib/index.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/lib/tier.mjs",
+            "relPath": "lib/tier.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/lib/tier.mjs",
+            "sha256": "97b5ec9c750cf620ea7279bc7b52cfd5a9e5b6de742714e01b20a1de1918fa93",
+            "bytes": 2275,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/lib/tier.mjs"
+          },
+          {
+            "path": "plugins/h1b-sponsor/manifest.json",
+            "relPath": "manifest.json",
+            "rawPath": "files/plugins/h1b-sponsor/manifest.json",
+            "sha256": "821051d1ad0e334009f499344140bd188027dd393e8c7b1ce61fdfe47bf298ad",
+            "bytes": 626,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/manifest.json"
+          },
+          {
+            "path": "plugins/h1b-sponsor/README.md",
+            "relPath": "README.md",
+            "rawPath": "files/plugins/h1b-sponsor/README.md",
+            "sha256": "6a0918af7c29ce4756bb5a60ec893eb2a28a381a7195d7dba3f816743f225714",
+            "bytes": 13672,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/README.md"
+          },
+          {
+            "path": "plugins/h1b-sponsor/token.mjs",
+            "relPath": "token.mjs",
+            "rawPath": "files/plugins/h1b-sponsor/token.mjs",
+            "sha256": "1df455c6fdd69cff13903fb7f6891224ab45716e59f241e7c19f0b34574a5e42",
+            "bytes": 7837,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/token.mjs"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "plugins/notion/skill.md",
@@ -69,7 +254,42 @@
       "sha256": "e55045b4a64b92b700289eb4564641773a78abf7add2957b318da4b8246c5c33",
       "bytes": 1253,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/skill.md"
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/skill.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "plugins/notion/_notion.mjs",
+            "relPath": "_notion.mjs",
+            "rawPath": "files/plugins/notion/_notion.mjs",
+            "sha256": "2ab77a5fd33d6b741c003e974f47c5a5303bc1234615fbe7270d539f5fa4633d",
+            "bytes": 8516,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/_notion.mjs"
+          },
+          {
+            "path": "plugins/notion/index.mjs",
+            "relPath": "index.mjs",
+            "rawPath": "files/plugins/notion/index.mjs",
+            "sha256": "4f4292ff82aebdd8c067ec19fe2d28fb20760d87e70b46fee16e0d5013112920",
+            "bytes": 5371,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/index.mjs"
+          },
+          {
+            "path": "plugins/notion/manifest.json",
+            "relPath": "manifest.json",
+            "rawPath": "files/plugins/notion/manifest.json",
+            "sha256": "a5626c779f1d429d008c69806b495f8d750fa204162d9ccb2dc9b3891e1eb077",
+            "bytes": 413,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/manifest.json"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/career-ops/SKILL.md",
@@ -77,7 +297,11 @@
       "sha256": "5650fae413029c90ff40044eec60378507b46f70e18a8e12be8e24490aea2f79",
       "bytes": 31769,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/.agents/skills/career-ops/SKILL.md"
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/.agents/skills/career-ops/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     }
   ]
 }

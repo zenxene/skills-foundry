@@ -2,5 +2,9 @@
   "key": "nexu-io/open-design:design-templates/blog-post/SKILL.md",
   "rawPath": "raw/nexu-io__open-design/files/design-templates/blog-post/SKILL.md",
   "rawSha256": "1c44d0284e77554b0b63e4204c245e4e9c0a5420c7092637817ab6348f78a910",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
 }

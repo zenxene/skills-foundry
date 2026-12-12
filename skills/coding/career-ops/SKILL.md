@@ -11,7 +11,7 @@ raw_sha256: "5650fae413029c90ff40044eec60378507b46f70e18a8e12be8e24490aea2f79"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec)
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec) (SKILL.md)
 
 # career-ops: open-source AI job search agent
 

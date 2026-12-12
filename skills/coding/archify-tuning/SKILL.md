@@ -9,8 +9,10 @@ source_path: ".agents/skills/archify-tuning/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "a9dd29b0c3170ce080802cb542d28c79b71fc73b9e2ed5e9461db8a9bcbdaaac"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["medium:dangerous-command","medium:credential-access","medium:dangerous-command"]
 ---
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec) (scripts/collect.mjs); medium touches credential file paths (scripts/lib.mjs); medium dynamic code execution (eval/exec) (scripts/lib.mjs)
+
 # Archify Tuning
 
 Users describe a system and an agent authors the diagram. Optimize that complete journey, from understanding the source to delivering a usable artifact. Keep this priority:

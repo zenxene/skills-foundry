@@ -9,9 +9,9 @@ source_path: "plugins/gmail/skill.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "c2cf57219638df1b923863a95c65eb9bd809180ec66f790963bf3feb78f232da"
 curated_by: rules-v1
-safety_flags: ["medium:credential-access"]
+safety_flags: ["medium:dangerous-command","medium:credential-access","medium:credential-access","low:external-request","low:external-request","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium touches credential file paths
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec) (_helpers.mjs); medium touches credential file paths (index.mjs); medium touches credential file paths (SKILL.md)
 
 # gmail plugin
 

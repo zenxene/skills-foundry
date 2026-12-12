@@ -9,7 +9,7 @@ source_path: "design-templates/aster-atelier/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "f040d9ddd7ab5bdcd753305d82c89ff6e255a2f5f5e7005f7757d5eac718da23"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["low:external-request"]
 ---
 # Aster Atelier
 

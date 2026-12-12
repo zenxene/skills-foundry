@@ -2,5 +2,15 @@
   "key": "tt-a1i/archify:.agents/skills/simplify-codebase/SKILL.md",
   "rawPath": "raw/tt-a1i__archify/files/.agents/skills/simplify-codebase/SKILL.md",
   "rawSha256": "22bde2ab929b077da49000fb5a2479ed3fd8cb74d4e6d904c01d65efafb936fa",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "LICENSE",
+    "references/boundaries-and-lifecycle.md",
+    "references/decision-records.md",
+    "references/execution-and-recovery.md",
+    "references/integrating-findings.md",
+    "references/investigation.md"
+  ]
 }

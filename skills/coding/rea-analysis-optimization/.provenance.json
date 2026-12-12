@@ -2,5 +2,10 @@
   "key": "morluto/rea:.agents/skills/rea-analysis-optimization/SKILL.md",
   "rawPath": "raw/morluto__rea/files/.agents/skills/rea-analysis-optimization/SKILL.md",
   "rawSha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/kuna-case-study.md"
+  ]
 }
