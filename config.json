@@ -1,5 +1,5 @@
 {
-  "_comment": "collect: candidate search criteria and collection caps (activeDays/minStars/perQuery feed the queries; limit/maxCandidates/maxSkillsPerRepo/maxSkillsTotal/maxFileBytes cap each run; exclude blocks owners/repos). curate.permissiveLicenses: license allowlist for redistribution. llm: default model and per-run limit for optional LLM curation. repo: published owner/name/branch used to build raw URLs in INDEX.md and catalog.json rawUrl fields.",
+  "_comment": "collect: candidate search criteria and collection caps (activeDays/minStars/perQuery feed the queries; limit/maxCandidates/maxSkillsPerRepo/maxSkillsTotal/maxFileBytes cap each run; exclude blocks owners/repos). collect.bundle: companion-file caps per skill directory bundle (maxFilesPerSkill/maxFileBytes/maxTotalBytesPerSkill; binary, oversize, symlink, hidden, and credential-named files are skipped and recorded, never archived). curate.permissiveLicenses: license allowlist for redistribution. llm: default model and per-run limit for optional LLM curation. repo: published owner/name/branch used to build raw URLs in INDEX.md and catalog.json rawUrl/files fields.",
   "repo": {
     "owner": "zenxene",
     "name": "skills-foundry",
@@ -23,7 +23,12 @@
       "topic:claude-skills pushed:>{since} fork:false archived:false",
       "\"agent skills\" in:name,description stars:>{minStars} pushed:>{since} fork:false archived:false",
       "\"claude skills\" in:name,description stars:>{minStars} pushed:>{since} fork:false archived:false"
-    ]
+    ],
+    "bundle": {
+      "maxFilesPerSkill": 100,
+      "maxFileBytes": 262144,
+      "maxTotalBytesPerSkill": 2097152
+    }
   },
   "curate": {
     "permissiveLicenses": [

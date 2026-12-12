@@ -12,6 +12,7 @@
     "collect": "node scripts/collect.mjs",
     "curate": "node scripts/curate.mjs",
     "daily": "node scripts/collect.mjs && node scripts/curate.mjs && node scripts/check.mjs",
-    "llm-curate": "node scripts/llm-curate.mjs"
+    "llm-curate": "node scripts/llm-curate.mjs",
+    "site": "node scripts/site.mjs"
   }
 }

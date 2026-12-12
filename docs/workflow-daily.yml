@@ -1,5 +1,7 @@
 # skills-foundry daily automation: collect -> rule curation -> (optional LLM
-# curation) -> validate -> commit back.
+# curation) -> validate -> commit back -> build catalog site -> deploy Pages.
+# Pages prerequisite (one time): repository Settings -> Pages -> Build and
+# deployment -> Source: GitHub Actions.
 # Usage: paste this file's contents into .github/workflows/daily.yml in the
 # repository (see docs/OPERATIONS.md).
 name: daily-skills-foundry
@@ -18,6 +20,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: daily-skills-foundry
@@ -69,3 +73,22 @@ jobs:
             git commit -m "chore: daily collect and curate $(date -u +%F)"
             git push
           fi
+
+      - name: Build catalog site (dist-site/)
+        run: node scripts/site.mjs
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-site
+
+  deploy-pages:
+    needs: collect-curate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

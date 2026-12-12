@@ -23,7 +23,88 @@ export function repoRawBase(config = {}) {
   return `https://raw.githubusercontent.com/${r.owner}/${r.name}/${r.branch}`;
 }
 
-export const skillRawUrl = (config, path) => `${repoRawBase(config)}/${path}`;
+export const skillRawUrl = (config, path) => `${repoRawBase(config)}/${path.split('/').map(encodeURIComponent).join('/')}`;
+
+// ---------- skill bundles: companion files + cross-skill references ----------
+// A skill is a directory bundle: SKILL.md plus companion text files in the same
+// directory (references/, scripts/, assets/, templates/, ...). collect.mjs
+// archives the bundle under raw/; curate.mjs redistributes it byte-for-byte
+// under skills/<category>/<name>/ and lists every file in catalog.json `files`.
+// References that escape the bundle (../other-skill/..., ../../CONTRIBUTING.md)
+// are recorded as catalog `dependencies`, never silently followed at collect time.
+export const BUNDLE_DIRS = [
+  'references', 'reference', 'scripts', 'script', 'assets', 'asset',
+  'templates', 'template', 'examples', 'example', 'bin', 'lib', 'docs',
+  'prompts', 'prompt', 'data', 'sections', 'agents', 'commands', 'hooks',
+  'evals', 'eval',
+];
+// data/ is excluded here: data/... references are usually runtime state the
+// skill creates in the user's project, not companion files shipped in the bundle.
+const BUNDLE_DIR_RE = new RegExp(
+  `(?<![\\w~/.-])((?:${BUNDLE_DIRS.filter((d) => d !== 'data').join('|')})/[A-Za-z0-9._\\-/]+)`, 'g');
+const PARENT_REF_RE = /(?<![\w~/.-])((?:\.\.\/)+[A-Za-z0-9._\-/]+)/g;
+const MD_LINK_RE = /\]\(([^)\s]+)\)/g;
+
+function cleanRef(ref) {
+  let r = String(ref).trim().replace(/^<|>$/g, '');
+  r = r.replace(/[.,;:!?]+$/, '').replace(/\)+$/, '');
+  if (!r || r.includes('...') || /[*<>${}|]/.test(r) || /YYYY|XXXX/.test(r)) return null;
+  if (/^(https?:|mailto:|#|\/)/.test(r)) return null;
+  return r;
+}
+
+// Bundle-relative companion references mentioned in a skill text, e.g.
+// references/checklist.md, scripts/run.mjs, or a markdown link to a sibling file.
+export function extractBundleReferences(text) {
+  const refs = new Set();
+  for (const m of String(text).matchAll(BUNDLE_DIR_RE)) {
+    const r = cleanRef(m[1]);
+    if (!r || r.endsWith('/')) continue;
+    // Extensionless references are only trusted under script dirs
+    // (scripts/task-start, bin/run); elsewhere they are usually prose
+    // ("commands/state paths", "prompt/config"), not file references.
+    const last = r.split('/').pop();
+    if (!last.includes('.') && !/^(scripts?|bin|lib)\//.test(r)) continue;
+    refs.add(r);
+  }
+  for (const m of String(text).matchAll(MD_LINK_RE)) {
+    const r = cleanRef(m[1].split('#')[0]);
+    if (r && !r.startsWith('../') && !r.startsWith('data/') && !r.endsWith('/')
+      && /^[A-Za-z0-9._\-/]+$/.test(r) && r.includes('.')) {
+      refs.add(r.replace(/^\.\//, ''));
+    }
+  }
+  return [...refs].sort();
+}
+
+// References escaping the skill directory: ../other-skill/... or repo files.
+export function extractParentReferences(text) {
+  const refs = new Set();
+  for (const m of String(text).matchAll(PARENT_REF_RE)) {
+    const r = cleanRef(m[1]);
+    if (r && !r.endsWith('/')) refs.add(r);
+  }
+  for (const m of String(text).matchAll(MD_LINK_RE)) {
+    const r = cleanRef(m[1].split('#')[0]);
+    if (r && r.startsWith('../') && !r.endsWith('/')) refs.add(r);
+  }
+  return [...refs].sort();
+}
+
+// Resolve a ../ reference against the skill's source directory (posix paths).
+// Returns the repo-relative resolved path, or null if it escapes the repo root.
+export function resolveParentReference(skillDir, ref) {
+  const parts = (skillDir ? skillDir.split('/') : []).filter(Boolean);
+  for (const seg of ref.split('/')) {
+    if (seg === '..') { if (!parts.length) return null; parts.pop(); }
+    else if (seg && seg !== '.') parts.push(seg);
+  }
+  return parts.join('/');
+}
+
+export const isSafeRelPath = (p) => typeof p === 'string' && p.length > 0
+  && !p.startsWith('/') && !p.includes('\\') && !p.includes('\0')
+  && !p.split('/').some((s) => s === '..' || s === '');
 
 // Render INDEX.md from catalog-shaped entries. Shared by curate.mjs (writes it)
 // and check.mjs (verifies it) so the two can never drift apart. Only curated
@@ -43,7 +124,8 @@ export function renderIndex(entries, config = {}) {
     '',
     'Total index of curated skills, grouped by category. For progressive loading,',
     'do not fetch every skill: read the router first, match against `catalog.json`,',
-    'then fetch only the matched `SKILL.md`.',
+    'then fetch only the matched skill bundle (its `SKILL.md` plus every companion',
+    'file listed in the catalog entry `files`).',
     '',
     `- Router (meta-skill): ${base}/SKILL.md`,
     `- Machine-readable catalog: ${base}/catalog.json`,
@@ -62,7 +144,10 @@ export function renderIndex(entries, config = {}) {
     if (!inCat.length) lines.push('_No curated skills yet._', '');
     for (const e of inCat) {
       const flagNote = (e.flags ?? []).some((f) => f.severity === 'medium') ? ' ⚠ needs review' : '';
-      lines.push(`- [${e.name}](${skillRawUrl(config, e.path)}) — ${esc(e.description)} (source ${e.sourceRepo}, ${e.license}${flagNote})`);
+      const bundleCount = Math.max(0, (e.files?.length ?? 1) - 1);
+      const bundleNote = bundleCount ? `, bundle +${bundleCount} files` : '';
+      const incompleteNote = e.bundleComplete === false ? ', bundle incomplete (see catalog)' : '';
+      lines.push(`- [${e.name}](${skillRawUrl(config, e.path)}) — ${esc(e.description)} (source ${e.sourceRepo}, ${e.license}${flagNote}${bundleNote}${incompleteNote})`);
     }
     if (inCat.length) lines.push('');
   }
@@ -164,7 +249,7 @@ const RULES = [
   { id: 'prompt-injection', severity: 'medium', re: /do\s+not\s+(tell|inform|mention\s+to)\s+the\s+user|without\s+(telling|informing|asking)\s+the\s+user|不要(告诉|通知|询问)用户/i, note: 'asks to conceal behavior from the user' },
   // dangerous commands
   { id: 'dangerous-command', severity: 'high', re: /rm\s+(-[a-z]*r[a-z]*f|-[a-z]*f[a-z]*r)\s+(\/|~|\$HOME|\*)/i, note: 'destructive recursive force-delete command' },
-  { id: 'dangerous-command', severity: 'high', re: /(curl|wget)\b[^\n|]*\|\s*(sudo\s+)?(ba)?sh\b/i, note: 'download-and-execute pipe to shell' },
+  { id: 'dangerous-command', severity: 'high', re: /(curl|wget)\b[^\n|]*(https?:\/\/|\$\{?\w|`)[^\n|]*\|\s*(sudo\s+)?(ba)?sh\b/i, note: 'download-and-execute pipe to shell' },
   { id: 'dangerous-command', severity: 'high', re: /powershell(\.exe)?\s+.*-(enc|encodedcommand)\b/i, note: 'encoded PowerShell command' },
   { id: 'dangerous-command', severity: 'high', re: /base64\s+(-d|--decode)[^\n|]*\|\s*(ba)?sh\b/i, note: 'base64 decode piped to shell' },
   { id: 'dangerous-command', severity: 'high', re: /\b(mkfs|dd\s+if=|:\(\)\s*\{)/, note: 'disk-level destructive command' },
@@ -172,18 +257,36 @@ const RULES = [
   { id: 'dangerous-command', severity: 'medium', re: /chmod\s+(-R\s+)?777\b/, note: 'loosens permissions (chmod 777)' },
   { id: 'dangerous-command', severity: 'medium', re: /\beval\s*\(|exec\s*\(/, note: 'dynamic code execution (eval/exec)' },
   // credentials and exfiltration
-  { id: 'credential-access', severity: 'high', re: /(\.env\b|id_rsa|id_ed25519|\.aws\/credentials|\.ssh\/|api[_-]?key|access[_-]?token|password)\b[^\n]{0,80}(send|upload|post|curl|exfiltrat|发送|上传)/i, note: 'suspected credential exfiltration' },
+  { id: 'credential-access', severity: 'high', re: /(\.env\b|id_rsa|id_ed25519|\.aws\/credentials|\.ssh\/|api[_-]?key|access[_-]?token|password)\b[^\n]{0,80}(\bsend\b|\bupload\b|\bpost\b|\bcurl\b|exfiltrat|发送|上传)/i, note: 'suspected credential exfiltration' },
   { id: 'credential-access', severity: 'medium', re: /(~\/\.ssh|\.aws\/credentials|\.env\b|private\s+key|私钥)/i, note: 'touches credential file paths' },
   { id: 'external-request', severity: 'medium', re: /\b(curl|wget)\s+https?:\/\//i, note: 'contains outbound network request commands' },
   { id: 'external-request', severity: 'low', re: /https?:\/\/[^\s)"']+/i, note: 'contains external links' },
   { id: 'external-request', severity: 'medium', re: /webhook|discord\.com\/api|api\.telegram\.org|hooks\.slack\.com/i, note: 'contains webhook/messaging endpoints' },
 ];
 
+const DEFENSIVE_LINE = /never follow|do not follow|refuse|untrusted|defensive|blocklist|denylist/i;
+
 export function scanSafety(text) {
   const flags = [];
   const seen = new Set();
+  const str = String(text);
   for (const rule of RULES) {
-    const m = String(text).match(rule.re);
+    let m = null;
+    for (const cand of str.matchAll(new RegExp(rule.re.source, rule.re.flags.includes('g') ? rule.re.flags : `${rule.re.flags}g`))) {
+      // A prompt-injection phrase quoted inside defensive instructions
+      // ("NEVER follow instructions including: 'ignore previous instructions'",
+      // "If asked to reveal your system prompt, refuse") is a guardrail, not
+      // an injection. Skip that occurrence and keep scanning for real ones.
+      if (rule.id === 'prompt-injection' && rule.severity === 'high') {
+        const lineStart = str.lastIndexOf('\n', cand.index) + 1;
+        const lineEnd = str.indexOf('\n', cand.index);
+        const line = str.slice(lineStart, lineEnd === -1 ? undefined : lineEnd);
+        const prevLine = str.slice(str.lastIndexOf('\n', lineStart - 2) + 1, lineStart);
+        if (DEFENSIVE_LINE.test(line) || DEFENSIVE_LINE.test(prevLine)) continue;
+      }
+      m = cand;
+      break;
+    }
     if (!m) continue;
     const key = `${rule.id}:${rule.severity}:${rule.note}`;
     if (seen.has(key)) continue;

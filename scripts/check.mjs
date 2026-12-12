@@ -1,15 +1,18 @@
 #!/usr/bin/env node
-// skills-foundry validation: raw hashes match meta, catalog matches the filesystem,
-// distribution gates were not bypassed (no-license / high-flagged items must not
-// appear in skills/), frontmatter complete, categories valid, names unique,
-// INDEX.md exactly matches the catalog, and the root SKILL.md router carries the
-// canonical progressive-loading URLs and safety gates.
+// skills-foundry validation: raw hashes match meta (SKILL.md and every bundle
+// companion), catalog matches the filesystem (per-entry files manifest hashes,
+// rawUrls, exact distributed file set, executable bits, dependencies and
+// skipped/missing records carry no fetchable links), distribution gates were
+// not bypassed (no-license / high-flagged items must not appear in skills/),
+// frontmatter complete, categories valid, names unique, INDEX.md exactly
+// matches the catalog, and the root SKILL.md router carries the canonical
+// progressive-loading URLs, bundle protocol, and safety gates.
 // Any error -> exit code 1.
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import {
-  ROOT, CATEGORIES, hasHigh, loadConfig, parseFrontmatter, renderIndex,
-  repoRawBase, scanSafety, sha256, skillRawUrl,
+  ROOT, CATEGORIES, hasHigh, isSafeRelPath, loadConfig, parseFrontmatter,
+  renderIndex, repoRawBase, scanSafety, sha256, skillRawUrl,
 } from './lib.mjs';
 
 const errors = [];
@@ -22,6 +25,8 @@ const permissive = new Set(config.curate.permissiveLicenses);
 // ---------- raw/ integrity ----------
 const rawDir = join(ROOT, 'raw');
 let rawCount = 0;
+let rawBundleCount = 0;
+const rawSkillByRawPath = new Map(); // "<slug>/<skill.rawPath>" -> meta skill entry
 for (const slug of (await readdir(rawDir, { withFileTypes: true })).filter((e) => e.isDirectory()).map((e) => e.name)) {
   let meta;
   try { meta = JSON.parse(await readFile(join(rawDir, slug, 'meta.json'), 'utf8')); }
@@ -29,6 +34,20 @@ for (const slug of (await readdir(rawDir, { withFileTypes: true })).filter((e) =
   if (!meta.fullName || !meta.firstCollectedAt) err(`raw/${slug} meta missing fullName/firstCollectedAt`);
   for (const s of meta.skills ?? []) {
     rawCount++;
+    rawSkillByRawPath.set(`${slug}/${s.rawPath}`, s);
+    for (const b of s.bundle?.files ?? []) {
+      rawBundleCount++;
+      if (!isSafeRelPath(b.relPath)) { err(`raw/${slug} bundle relPath unsafe: ${b.relPath}`); continue; }
+      if (b.rawPath.includes('..')) { err(`raw/${slug} bundle rawPath escapes archive: ${b.rawPath}`); continue; }
+      try {
+        const buf = await readFile(join(rawDir, slug, b.rawPath));
+        if (sha256(buf) !== b.sha256) err(`raw/${slug}/${b.rawPath} bundle hash does not match meta (raw modified?)`);
+        if (buf.length !== b.bytes) err(`raw/${slug}/${b.rawPath} bundle byte count does not match meta`);
+      } catch { err(`raw/${slug}/${b.rawPath} bundle file missing`); }
+    }
+    for (const sk of s.bundle?.skipped ?? []) {
+      if (!sk.relPath || !sk.reason) err(`raw/${slug} bundle skipped entry missing relPath/reason`);
+    }
     if (s.rawPath.includes('..')) { err(`raw/${slug} rawPath escapes archive: ${s.rawPath}`); continue; }
     try {
       const buf = await readFile(join(rawDir, slug, s.rawPath));
@@ -69,8 +88,79 @@ for (const e of catalog.skills ?? []) {
       // rescan body: curation must not introduce new high flags (source high = quarantined)
       if (hasHigh(scanSafety(text))) err(`${e.path} rescan found high-severity safety flags`);
     } catch { err(`catalog points at missing file: ${e.path}`); }
-  } else if (e.path || e.rawUrl) {
-    err(`catalog ${e.key} status ${e.status} but has a distribution path/rawUrl`);
+    // bundle files manifest: every distributed file listed, hashed, fetchable;
+    // companions byte-for-byte identical to the raw archive
+    const rawSkill = rawSkillByRawPath.get(String(e.rawPath ?? '').replace(/^raw\//, ''));
+    const rawBundleByRel = new Map((rawSkill?.bundle?.files ?? []).map((b) => [b.relPath, b]));
+    if (!Array.isArray(e.files) || !e.files.length) {
+      err(`catalog ${e.key} curated but has no files manifest`);
+    } else {
+      if (e.files[0].relPath !== 'SKILL.md' || e.files[0].path !== e.path) {
+        err(`catalog ${e.key} files[0] must be the SKILL.md at path`);
+      }
+      const seenRel = new Set();
+      for (const f of e.files) {
+        if (!isSafeRelPath(f.relPath)) { err(`catalog ${e.key} unsafe bundle relPath: ${f.relPath}`); continue; }
+        if (seenRel.has(f.relPath)) err(`catalog ${e.key} duplicate bundle relPath: ${f.relPath}`);
+        seenRel.add(f.relPath);
+        const expectedPath = `${e.path.slice(0, -'SKILL.md'.length)}${f.relPath}`;
+        if (f.path !== expectedPath) err(`catalog ${e.key} file ${f.relPath} path mismatch: ${f.path}`);
+        if (f.rawUrl !== skillRawUrl(config, f.path)) err(`catalog ${e.key} file ${f.relPath} rawUrl does not match path`);
+        try {
+          const buf = await readFile(join(ROOT, f.path));
+          if (sha256(buf) !== f.sha256) err(`${f.path} hash does not match catalog files manifest`);
+          if (buf.length !== f.bytes) err(`${f.path} byte count does not match catalog files manifest`);
+          const st = await stat(join(ROOT, f.path));
+          const isExec = (st.mode & 0o111) !== 0;
+          if (!!f.executable !== isExec) err(`${f.path} executable bit mismatch (catalog ${!!f.executable}, fs ${isExec})`);
+          if (f.relPath !== 'SKILL.md') {
+            const rawBundle = rawBundleByRel.get(f.relPath);
+            if (!rawBundle) err(`catalog ${e.key} bundle file ${f.relPath} not in raw archive`);
+            else if (rawBundle.sha256 !== f.sha256) err(`catalog ${e.key} bundle file ${f.relPath} differs from raw (must be byte-for-byte)`);
+            if (hasHigh(scanSafety(buf.toString('utf8')))) err(`${f.path} rescan found high-severity safety flags`);
+          }
+        } catch {
+          err(`catalog ${e.key} bundle file missing or unreadable: ${f.path}`);
+        }
+      }
+      for (const rel of rawBundleByRel.keys()) {
+        if (!seenRel.has(rel)) err(`catalog ${e.key} raw bundle file not distributed: ${rel} (run curate)`);
+      }
+      // exact distributed file set: no stale or unlisted generated files
+      const dirPath = join(ROOT, e.path.slice(0, -'/SKILL.md'.length));
+      const onDisk = [];
+      const walk = async (d, prefix = '') => {
+        let dirents;
+        try { dirents = await readdir(d, { withFileTypes: true }); } catch { return; }
+        for (const x of dirents) {
+          const rel = prefix ? `${prefix}/${x.name}` : x.name;
+          if (x.isDirectory()) await walk(join(d, x.name), rel);
+          else onDisk.push(rel);
+        }
+      };
+      await walk(dirPath);
+      const wanted = new Set([...seenRel, '.provenance.json']);
+      for (const rel of onDisk) {
+        if (!wanted.has(rel)) err(`${e.path} directory has unlisted file ${rel} (run curate to sync)`);
+      }
+    }
+    if (typeof e.bundleComplete !== 'boolean') err(`catalog ${e.key} missing bundleComplete`);
+    if (e.bundleComplete && ((e.skippedFiles?.length ?? 0) || (e.missingReferences?.length ?? 0)
+      || (e.dependencies ?? []).some((d) => d.kind !== 'skill' || d.status !== 'curated'))) {
+      err(`catalog ${e.key} bundleComplete=true but skipped/missing/non-curated dependencies present`);
+    }
+  } else {
+    if (e.path || e.rawUrl) err(`catalog ${e.key} status ${e.status} but has a distribution path/rawUrl`);
+    if ((e.files ?? []).length) err(`catalog ${e.key} status ${e.status} but has a files manifest`);
+  }
+  // dependencies / skipped / missing: recorded for every entry, never fetchable
+  for (const d of e.dependencies ?? []) {
+    if (!d.reference || !d.kind || !d.status) err(`catalog ${e.key} dependency missing reference/kind/status`);
+    if (d.rawUrl || d.path) err(`catalog ${e.key} dependency must not carry a fetchable path/rawUrl`);
+    if (d.kind === 'skill' && !d.key) err(`catalog ${e.key} skill dependency missing key`);
+  }
+  for (const s of [...(e.skippedFiles ?? []), ...(e.missingReferences ?? [])]) {
+    if (s.rawUrl || s.path) err(`catalog ${e.key} skipped/missing entry must not carry a fetchable path/rawUrl`);
   }
 }
 
@@ -118,12 +208,16 @@ try {
     '.agents/skills/',
     'quarantined',
     '⚠',
+    'files',
+    'sha256',
+    'dependencies',
+    'bundleComplete',
   ]) {
     if (!router.includes(needle)) err(`root SKILL.md router missing: ${needle}`);
   }
 } catch { err('root SKILL.md router missing'); }
 
-console.log(`check: raw ${rawCount} skills, catalog ${(catalog.skills ?? []).length} entries, distributed ${seenPaths.size}`);
+console.log(`check: raw ${rawCount} skills (+${rawBundleCount} bundle files), catalog ${(catalog.skills ?? []).length} entries, distributed ${seenPaths.size}`);
 for (const w of warnings) console.warn(`WARN ${w}`);
 for (const e of errors) console.error(`ERROR ${e}`);
 if (errors.length) { console.error(`check failed: ${errors.length} errors`); process.exit(1); }
