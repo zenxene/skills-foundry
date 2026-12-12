@@ -1,0 +1,71 @@
+{
+  "fullName": "obra/superpowers",
+  "htmlUrl": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "stars": 336619,
+  "forks": 30041,
+  "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "subagent-driven-development",
+    "superpowers"
+  ],
+  "score": 94.4,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+    "bytes": 1070
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "skills/brainstorming/SKILL.md",
+      "rawPath": "files/skills/brainstorming/SKILL.md",
+      "sha256": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
+      "bytes": 17707,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md"
+    },
+    {
+      "path": "skills/diagnosing-superpowers/SKILL.md",
+      "rawPath": "files/skills/diagnosing-superpowers/SKILL.md",
+      "sha256": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
+      "bytes": 6958,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md"
+    },
+    {
+      "path": "skills/dispatching-parallel-agents/SKILL.md",
+      "rawPath": "files/skills/dispatching-parallel-agents/SKILL.md",
+      "sha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
+      "bytes": 6078,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md"
+    },
+    {
+      "path": "skills/executing-plans/SKILL.md",
+      "rawPath": "files/skills/executing-plans/SKILL.md",
+      "sha256": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
+      "bytes": 19928,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md"
+    },
+    {
+      "path": "skills/finishing-a-development-branch/SKILL.md",
+      "rawPath": "files/skills/finishing-a-development-branch/SKILL.md",
+      "sha256": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
+      "bytes": 11376,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md"
+    }
+  ]
+}

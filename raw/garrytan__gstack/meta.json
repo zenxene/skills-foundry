@@ -1,0 +1,68 @@
+{
+  "fullName": "garrytan/gstack",
+  "htmlUrl": "https://github.com/garrytan/gstack",
+  "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "stars": 143698,
+  "forks": 21343,
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+  ],
+  "score": 91.1,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "e56fbb5b3d95756f3fa1cfefa24732ec79f18ece1ad08a4e79e00df57e8b198c",
+    "bytes": 1066
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "SKILL.md",
+      "rawPath": "files/SKILL.md",
+      "sha256": "c26acb34343652f411cc0b0ea9641f70b963f765e9f1459ad4a2cef08f5ba5fa",
+      "bytes": 15954,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/SKILL.md"
+    },
+    {
+      "path": "autoplan/SKILL.md",
+      "rawPath": "files/autoplan/SKILL.md",
+      "sha256": "b1a7b03b05b7d815da80e3ea1ca549b156823551c7e2c331c41c73173eb5e3d7",
+      "bytes": 10092,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md"
+    },
+    {
+      "path": "benchmark-models/SKILL.md",
+      "rawPath": "files/benchmark-models/SKILL.md",
+      "sha256": "5f5d7239f055838e9ef7a5af2d55f8b9501d42c25dd97d1762af1988c4893634",
+      "bytes": 10846,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md"
+    },
+    {
+      "path": "benchmark/SKILL.md",
+      "rawPath": "files/benchmark/SKILL.md",
+      "sha256": "d74b606a89497e79de383a3377019b74c6ac8b862bb5e52f18b4fd5d3f7b8442",
+      "bytes": 26561,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md"
+    },
+    {
+      "path": "browse/SKILL.md",
+      "rawPath": "files/browse/SKILL.md",
+      "sha256": "9ac8f38f9a5ea7f05713a3dd4bee08e22385dea6b931f2da3fdf6d7ca90b9e5d",
+      "bytes": 30184,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md"
+    }
+  ]
+}

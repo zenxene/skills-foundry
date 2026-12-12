@@ -1,0 +1,83 @@
+{
+  "fullName": "paperclipai/paperclip",
+  "htmlUrl": "https://github.com/paperclipai/paperclip",
+  "description": "The open-source app everyone uses to manage agents at work",
+  "stars": 121230,
+  "forks": 20248,
+  "topics": [
+    "acpx",
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "ai-engineering",
+    "ai-governance",
+    "ai-tools",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "hermes",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "openclaw",
+    "project-management",
+    "workflow-automation"
+  ],
+  "score": 89.9,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "7f8a27f0979bded50e240caa8c8c29f3088ddf87032cb83e5a9732bff91d18b4",
+    "bytes": 1069
+  },
+  "defaultBranch": "master",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "skills/agentmail/SKILL.md",
+      "rawPath": "files/skills/agentmail/SKILL.md",
+      "sha256": "f196c03d1d929b2e46711b372b2dc49620bf52f32ef6b414b2471e9f1ffdad10",
+      "bytes": 3946,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md"
+    },
+    {
+      "path": "skills/complain/SKILL.md",
+      "rawPath": "files/skills/complain/SKILL.md",
+      "sha256": "e7782ba1d01c0db56b81ae0070bb5750b0d4b82d9e438a4428af5fd5c0c07f0b",
+      "bytes": 4101,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md"
+    },
+    {
+      "path": "skills/paperclip-board/SKILL.md",
+      "rawPath": "files/skills/paperclip-board/SKILL.md",
+      "sha256": "d58c369091e54e266528c20ade62778f6562b9ed0e1a6fc0c3f50e5fec53c13f",
+      "bytes": 25368,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md"
+    },
+    {
+      "path": "skills/paperclip-converting-plans-to-tasks/SKILL.md",
+      "rawPath": "files/skills/paperclip-converting-plans-to-tasks/SKILL.md",
+      "sha256": "a58770b215d802d3810252c4ecf2020d29ac1d93fb2415694003281e15db76be",
+      "bytes": 1528,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md"
+    },
+    {
+      "path": "skills/paperclip-create-agent/SKILL.md",
+      "rawPath": "files/skills/paperclip-create-agent/SKILL.md",
+      "sha256": "590f6dadc2fb46b3c75837ea58737059f0247a410b4a6364b91673cd34dc0704",
+      "bytes": 10141,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md"
+    }
+  ]
+}

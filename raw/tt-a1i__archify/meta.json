@@ -1,0 +1,83 @@
+{
+  "fullName": "tt-a1i/archify",
+  "htmlUrl": "https://github.com/tt-a1i/archify",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "stars": 108289,
+  "forks": 7496,
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "architecture-diagram",
+    "claude-code",
+    "claude-skills",
+    "code-analysis",
+    "codex",
+    "coding-agents",
+    "deepseek-harness",
+    "developer-tools",
+    "diagrams",
+    "diagrams-as-code",
+    "dsh-plugin",
+    "flowchart",
+    "llm",
+    "mermaid",
+    "opencode",
+    "software-architecture",
+    "system-design",
+    "visualization"
+  ],
+  "score": 89,
+  "license": "Apache-2.0",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "archify-pr/SKILL.md",
+      "rawPath": "files/archify-pr/SKILL.md",
+      "sha256": "0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f",
+      "bytes": 7042,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md"
+    },
+    {
+      "path": "archify/SKILL.md",
+      "rawPath": "files/archify/SKILL.md",
+      "sha256": "f3f2d1f3c8f08a8ec506d340279d1eeff58265fd248c5c7edf8a647b5431ef3f",
+      "bytes": 26071,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/archify-review/SKILL.md",
+      "rawPath": "files/.agents/skills/archify-review/SKILL.md",
+      "sha256": "8fee3d26c1f3d412cd1b59a7a707399f9824d4496a365efe7678f954e32ab291",
+      "bytes": 1843,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-review/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/archify-tuning/SKILL.md",
+      "rawPath": "files/.agents/skills/archify-tuning/SKILL.md",
+      "sha256": "a9dd29b0c3170ce080802cb542d28c79b71fc73b9e2ed5e9461db8a9bcbdaaac",
+      "bytes": 9148,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/simplify-codebase/SKILL.md",
+      "rawPath": "files/.agents/skills/simplify-codebase/SKILL.md",
+      "sha256": "22bde2ab929b077da49000fb5a2479ed3fd8cb74d4e6d904c01d65efafb936fa",
+      "bytes": 6935,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/SKILL.md"
+    }
+  ]
+}

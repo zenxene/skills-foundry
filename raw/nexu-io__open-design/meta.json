@@ -1,0 +1,83 @@
+{
+  "fullName": "nexu-io/open-design",
+  "htmlUrl": "https://github.com/nexu-io/open-design",
+  "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+  "stars": 112010,
+  "forks": 12589,
+  "topics": [
+    "agent-skills",
+    "ai-design",
+    "byok",
+    "claude-code-for-design",
+    "claude-design",
+    "codex-design",
+    "cursor-design",
+    "deepseek",
+    "deepseek-harness",
+    "design-systems",
+    "desktop-app",
+    "desktop-apps",
+    "dsh",
+    "dsh-plugin",
+    "figma-alternative",
+    "hermes-agent",
+    "local-first",
+    "prototyping",
+    "ui-generator",
+    "vibe-coding"
+  ],
+  "score": 89.8,
+  "license": "Apache-2.0",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "9d95806a26532623360eb84bb17d298f394b55ef73fb4c0796d99b4319b2b0da",
+    "bytes": 11296
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "design-templates/aster-atelier/SKILL.md",
+      "rawPath": "files/design-templates/aster-atelier/SKILL.md",
+      "sha256": "f040d9ddd7ab5bdcd753305d82c89ff6e255a2f5f5e7005f7757d5eac718da23",
+      "bytes": 3785,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md"
+    },
+    {
+      "path": "design-templates/audio-jingle/SKILL.md",
+      "rawPath": "files/design-templates/audio-jingle/SKILL.md",
+      "sha256": "87b872cf5b5d8df6182e0b89c292ce0b5606039bb364fb6b736ad3e3add33977",
+      "bytes": 4436,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/SKILL.md"
+    },
+    {
+      "path": "design-templates/blog-post/SKILL.md",
+      "rawPath": "files/design-templates/blog-post/SKILL.md",
+      "sha256": "1c44d0284e77554b0b63e4204c245e4e9c0a5420c7092637817ab6348f78a910",
+      "bytes": 2899,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/SKILL.md"
+    },
+    {
+      "path": "design-templates/clinical-case-report/SKILL.md",
+      "rawPath": "files/design-templates/clinical-case-report/SKILL.md",
+      "sha256": "997d0745f61c4a5f33e22b964c1d09d24522a7729323cf7dd86a021619a2ab77",
+      "bytes": 8855,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/SKILL.md"
+    },
+    {
+      "path": "design-templates/contact-widget/SKILL.md",
+      "rawPath": "files/design-templates/contact-widget/SKILL.md",
+      "sha256": "dfa37f9b220327a96eab02634e1fef7c739d83f47dfcef3e181b675dd2e6a67b",
+      "bytes": 6346,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md"
+    }
+  ]
+}

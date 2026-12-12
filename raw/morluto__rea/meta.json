@@ -1,0 +1,83 @@
+{
+  "fullName": "morluto/rea",
+  "htmlUrl": "https://github.com/morluto/rea",
+  "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+  "stars": 496989,
+  "forks": 119519,
+  "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code",
+    "cli",
+    "cpp",
+    "dsh-plugin",
+    "html",
+    "java",
+    "javascript",
+    "linux",
+    "mcp",
+    "nodejs",
+    "python",
+    "rea",
+    "react",
+    "rust",
+    "security",
+    "touhou",
+    "typescript"
+  ],
+  "score": 100,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "798f9e4d18e49b30bf2f12696c8ced73dc4e1413da375a333d01281543a1ea8b",
+    "bytes": 1064
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": ".agents/skills/rea-analysis-optimization/SKILL.md",
+      "rawPath": "files/.agents/skills/rea-analysis-optimization/SKILL.md",
+      "sha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471",
+      "bytes": 9112,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/rea-artifact-format/SKILL.md",
+      "rawPath": "files/.agents/skills/rea-artifact-format/SKILL.md",
+      "sha256": "aa913c5f4ad6ca0c8bff7248ccfbcb48d8bf1c7cad9492f7163cd25043414ae0",
+      "bytes": 2017,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/rea-bug-fix/SKILL.md",
+      "rawPath": "files/.agents/skills/rea-bug-fix/SKILL.md",
+      "sha256": "c3c14a12277840f2be0d4bd20dfc134bf03a5ea379fa75a2bf15a650cef4e407",
+      "bytes": 3092,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/rea-changelog-update/SKILL.md",
+      "rawPath": "files/.agents/skills/rea-changelog-update/SKILL.md",
+      "sha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e",
+      "bytes": 6721,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md"
+    },
+    {
+      "path": ".agents/skills/rea-ci-tests-audit/SKILL.md",
+      "rawPath": "files/.agents/skills/rea-ci-tests-audit/SKILL.md",
+      "sha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f",
+      "bytes": 7898,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-ci-tests-audit/SKILL.md"
+    }
+  ]
+}

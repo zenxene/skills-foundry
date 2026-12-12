@@ -1,0 +1,83 @@
+{
+  "fullName": "career-ops-hq/career-ops",
+  "htmlUrl": "https://github.com/career-ops-hq/career-ops",
+  "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+  "stars": 88038,
+  "forks": 16019,
+  "topics": [
+    "agent-skills",
+    "ai-agent",
+    "ai-job-search",
+    "ats",
+    "career",
+    "career-ops",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-plugin",
+    "cover-letter",
+    "cv",
+    "gemini-cli-extension",
+    "good-first-issue",
+    "interview-preparation",
+    "job-application",
+    "job-hunting",
+    "job-search",
+    "job-search-tools",
+    "open-source",
+    "resume"
+  ],
+  "score": 88.3,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "51989d2589b2aa87ca6cbb253391bcb476a21cbafdc71eea4410548538510870",
+    "bytes": 1090
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "skills": [
+    {
+      "path": "plugins/apify/skill.md",
+      "rawPath": "files/plugins/apify/skill.md",
+      "sha256": "ca874badb2496f058df2d23d94ddc0f8489d70d6a923b5531193215b242b8879",
+      "bytes": 985,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/skill.md"
+    },
+    {
+      "path": "plugins/gmail/skill.md",
+      "rawPath": "files/plugins/gmail/skill.md",
+      "sha256": "c2cf57219638df1b923863a95c65eb9bd809180ec66f790963bf3feb78f232da",
+      "bytes": 957,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/skill.md"
+    },
+    {
+      "path": "plugins/h1b-sponsor/skill.md",
+      "rawPath": "files/plugins/h1b-sponsor/skill.md",
+      "sha256": "17f318ca41a3f2dfa0571f6cf81a7c6094f6600d006e28803a96f6d0f003baae",
+      "bytes": 12822,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/skill.md"
+    },
+    {
+      "path": "plugins/notion/skill.md",
+      "rawPath": "files/plugins/notion/skill.md",
+      "sha256": "e55045b4a64b92b700289eb4564641773a78abf7add2957b318da4b8246c5c33",
+      "bytes": 1253,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/skill.md"
+    },
+    {
+      "path": ".agents/skills/career-ops/SKILL.md",
+      "rawPath": "files/.agents/skills/career-ops/SKILL.md",
+      "sha256": "5650fae413029c90ff40044eec60378507b46f70e18a8e12be8e24490aea2f79",
+      "bytes": 31769,
+      "fetchedAt": "2026-12-12T10:24:42.852Z",
+      "sourceUrl": "https://github.com/career-ops-hq/career-ops/blob/main/.agents/skills/career-ops/SKILL.md"
+    }
+  ]
+}
