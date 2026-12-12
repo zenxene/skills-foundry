@@ -18,7 +18,9 @@ raw/<owner>__<repo>/          <- collection layer: untouched originals
         |  scripts/curate.mjs (rule-based curation, reads raw/ only)
         v
 skills/<category>/<name>/SKILL.md   <- curation layer: classified, ready-to-use skills
-catalog.json                        full index (including withheld items and reasons)
+catalog.json                        machine-readable catalog (incl. withheld + reasons)
+INDEX.md                            total index: curated skills by category, raw links
+SKILL.md                            router meta-skill: progressive-loading protocol
 data/overrides.json                 manual/LLM overrides (name/description/category)
 ```
 
@@ -50,12 +52,56 @@ data/overrides.json                 manual/LLM overrides (name/description/categ
   validated field by field, and the LLM cannot change license, source, or gate
   decisions.
 
-## Usage
+## Usage: use this library from another project
+
+Progressive loading: your agent reads the catalog metadata first, matches the
+task, and downloads only the matched skill(s) into the project — never the whole
+library. Three ways to wire it up, from lightest to most programmatic:
+
+### 1. One line in AGENTS.md (copy-paste)
+
+Add this line to your project's `AGENTS.md` (or `CLAUDE.md` / equivalent):
+
+```markdown
+For tasks that may benefit from a reusable agent skill, first fetch and follow https://raw.githubusercontent.com/zenxene/skills-foundry/main/SKILL.md (skills-foundry-router): match against its catalog.json, then download only the matched skill into .agents/skills/ and use it.
+```
+
+The router protocol handles matching, the safety gate (⚠-flagged skills need
+manual review; quarantined/raw-only skills are never used), local caching in
+`.agents/skills/<name>/SKILL.md`, and license/source attribution.
+
+### 2. Install the router as a skill
+
+```bash
+mkdir -p .agents/skills/skills-foundry-router
+curl -fsSL https://raw.githubusercontent.com/zenxene/skills-foundry/main/SKILL.md \
+  -o .agents/skills/skills-foundry-router/SKILL.md
+```
+
+Use your host's skills directory instead of `.agents/skills/` if it differs
+(e.g. `~/.claude/skills/`). The router then triggers on its own description and
+pulls matched skills into `.agents/skills/` on demand.
+
+### 3. Programmatic via catalog.json
+
+Fetch
+[catalog.json](https://raw.githubusercontent.com/zenxene/skills-foundry/main/catalog.json),
+filter `status === "curated"`, match `category` / `name` / `description`
+against the task, check `flags` (any `medium` severity = manual review before
+use; non-curated entries must never be fetched), then download the entry's
+`rawUrl` — equivalently
+`https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/<category>/<name>/SKILL.md`
+— into `.agents/skills/<name>/SKILL.md`, keeping the attribution footer.
+[INDEX.md](https://raw.githubusercontent.com/zenxene/skills-foundry/main/INDEX.md)
+is the same catalog as a human/agent-readable total index, grouped by category
+with one raw link per skill.
+
+## Maintaining this repo
 
 ```bash
 npm run collect    # collect (default cap 10 repos/day; --limit=N to adjust)
-npm run curate     # rule curation -> skills/ + catalog.json + catalog section below
-npm run check      # validate raw hashes / catalog / gates; exit 1 on failure
+npm run curate     # rule curation -> skills/ + catalog.json + INDEX.md + catalog below
+npm run check      # validate raw hashes / catalog / INDEX / router / gates; exit 1 on failure
 npm run daily      # collect + curate + check
 npm run llm-curate # optional: LLM-improved description/category (needs LLM_API_KEY)
 ```
@@ -65,7 +111,7 @@ transport is used; without one (or when rate-limited) it falls back to the git
 transport. You can also seed from the repo-of-the-day chart:
 `node scripts/collect.mjs --seed=../repo-of-the-day/dist/data.json`.
 
-To use a skill, copy its whole `skills/<category>/<name>/` directory into your
+To use a skill directly, copy its `skills/<category>/<name>/SKILL.md` into your
 agent's skills directory (e.g. `~/.claude/skills/`). Review flagged skills manually
 first.
 
