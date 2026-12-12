@@ -1,5 +1,10 @@
 {
-  "_comment": "collect: candidate search criteria and collection caps (activeDays/minStars/perQuery feed the queries; limit/maxCandidates/maxSkillsPerRepo/maxSkillsTotal/maxFileBytes cap each run; exclude blocks owners/repos). curate.permissiveLicenses: license allowlist for redistribution. llm: default model and per-run limit for optional LLM curation.",
+  "_comment": "collect: candidate search criteria and collection caps (activeDays/minStars/perQuery feed the queries; limit/maxCandidates/maxSkillsPerRepo/maxSkillsTotal/maxFileBytes cap each run; exclude blocks owners/repos). curate.permissiveLicenses: license allowlist for redistribution. llm: default model and per-run limit for optional LLM curation. repo: published owner/name/branch used to build raw URLs in INDEX.md and catalog.json rawUrl fields.",
+  "repo": {
+    "owner": "zenxene",
+    "name": "skills-foundry",
+    "branch": "main"
+  },
   "collect": {
     "activeDays": 90,
     "exclude": {

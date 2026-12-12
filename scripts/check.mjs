@@ -1,11 +1,16 @@
 #!/usr/bin/env node
 // skills-foundry validation: raw hashes match meta, catalog matches the filesystem,
 // distribution gates were not bypassed (no-license / high-flagged items must not
-// appear in skills/), frontmatter complete, categories valid, names unique.
+// appear in skills/), frontmatter complete, categories valid, names unique,
+// INDEX.md exactly matches the catalog, and the root SKILL.md router carries the
+// canonical progressive-loading URLs and safety gates.
 // Any error -> exit code 1.
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
-import { ROOT, CATEGORIES, hasHigh, loadConfig, parseFrontmatter, scanSafety, sha256 } from './lib.mjs';
+import {
+  ROOT, CATEGORIES, hasHigh, loadConfig, parseFrontmatter, renderIndex,
+  repoRawBase, scanSafety, sha256, skillRawUrl,
+} from './lib.mjs';
 
 const errors = [];
 const warnings = [];
@@ -51,6 +56,7 @@ for (const e of catalog.skills ?? []) {
     if (!permissive.has(e.license)) err(`catalog ${e.key} distributed but license not on allowlist: ${e.license}`);
     if (hasHigh(e.flags ?? [])) err(`catalog ${e.key} distributed but has high-severity safety flags`);
     if (!e.path) { err(`catalog ${e.key} curated but has no path`); continue; }
+    if (e.rawUrl !== skillRawUrl(config, e.path)) err(`catalog ${e.key} rawUrl does not match path: ${e.rawUrl}`);
     if (seenPaths.has(e.path)) err(`duplicate catalog path: ${e.path}`);
     seenPaths.add(e.path);
     try {
@@ -63,8 +69,8 @@ for (const e of catalog.skills ?? []) {
       // rescan body: curation must not introduce new high flags (source high = quarantined)
       if (hasHigh(scanSafety(text))) err(`${e.path} rescan found high-severity safety flags`);
     } catch { err(`catalog points at missing file: ${e.path}`); }
-  } else if (e.path) {
-    err(`catalog ${e.key} status ${e.status} but has a distribution path`);
+  } else if (e.path || e.rawUrl) {
+    err(`catalog ${e.key} status ${e.status} but has a distribution path/rawUrl`);
   }
 }
 
@@ -84,10 +90,38 @@ try {
 } catch { err('skills/ directory missing'); }
 
 // ---------- README catalog section ----------
+const rawBase = repoRawBase(config);
 try {
   const readme = await readFile(join(ROOT, 'README.md'), 'utf8');
   if (!readme.includes('<!-- CATALOG:START -->')) warn('README missing CATALOG marker section');
+  if (!readme.includes(`${rawBase}/SKILL.md`)) err('README missing canonical router URL (Usage: copy-link integration)');
 } catch { err('README.md missing'); }
+
+// ---------- INDEX.md must exactly match the catalog ----------
+try {
+  const index = await readFile(join(ROOT, 'INDEX.md'), 'utf8');
+  if (index !== renderIndex(catalog.skills ?? [], config)) {
+    err('INDEX.md does not match catalog.json (run curate to regenerate)');
+  }
+} catch { err('INDEX.md missing (run curate first)'); }
+
+// ---------- root SKILL.md router (progressive-loading meta-skill) ----------
+try {
+  const router = await readFile(join(ROOT, 'SKILL.md'), 'utf8');
+  const { data } = parseFrontmatter(router);
+  if (data.name !== 'skills-foundry-router') err(`root SKILL.md name must be skills-foundry-router, got: ${data.name}`);
+  if (!data.description) err('root SKILL.md frontmatter missing description');
+  for (const needle of [
+    `${rawBase}/catalog.json`,
+    `${rawBase}/INDEX.md`,
+    `${rawBase}/skills/<category>/<name>/SKILL.md`,
+    '.agents/skills/',
+    'quarantined',
+    '⚠',
+  ]) {
+    if (!router.includes(needle)) err(`root SKILL.md router missing: ${needle}`);
+  }
+} catch { err('root SKILL.md router missing'); }
 
 console.log(`check: raw ${rawCount} skills, catalog ${(catalog.skills ?? []).length} entries, distributed ${seenPaths.size}`);
 for (const w of warnings) console.warn(`WARN ${w}`);

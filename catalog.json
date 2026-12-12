@@ -36,7 +36,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "f3f2d1f3c8f08a8ec506d340279d1eeff58265fd248c5c7edf8a647b5431ef3f",
       "rawPath": "raw/tt-a1i__archify/files/archify/SKILL.md",
-      "path": "skills/coding/archify/SKILL.md"
+      "path": "skills/coding/archify/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/archify/SKILL.md"
     },
     {
       "key": "tt-a1i/archify:archify-pr/SKILL.md",
@@ -62,7 +63,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f",
       "rawPath": "raw/tt-a1i__archify/files/archify-pr/SKILL.md",
-      "path": "skills/coding/archify-pr/SKILL.md"
+      "path": "skills/coding/archify-pr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/archify-pr/SKILL.md"
     },
     {
       "key": "tt-a1i/archify:.agents/skills/archify-review/SKILL.md",
@@ -81,7 +83,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "8fee3d26c1f3d412cd1b59a7a707399f9824d4496a365efe7678f954e32ab291",
       "rawPath": "raw/tt-a1i__archify/files/.agents/skills/archify-review/SKILL.md",
-      "path": "skills/coding/archify-review/SKILL.md"
+      "path": "skills/coding/archify-review/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/archify-review/SKILL.md"
     },
     {
       "key": "tt-a1i/archify:.agents/skills/archify-tuning/SKILL.md",
@@ -100,7 +103,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "a9dd29b0c3170ce080802cb542d28c79b71fc73b9e2ed5e9461db8a9bcbdaaac",
       "rawPath": "raw/tt-a1i__archify/files/.agents/skills/archify-tuning/SKILL.md",
-      "path": "skills/coding/archify-tuning/SKILL.md"
+      "path": "skills/coding/archify-tuning/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/archify-tuning/SKILL.md"
     },
     {
       "key": "nexu-io/open-design:design-templates/aster-atelier/SKILL.md",
@@ -119,7 +123,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "f040d9ddd7ab5bdcd753305d82c89ff6e255a2f5f5e7005f7757d5eac718da23",
       "rawPath": "raw/nexu-io__open-design/files/design-templates/aster-atelier/SKILL.md",
-      "path": "skills/coding/aster-atelier/SKILL.md"
+      "path": "skills/coding/aster-atelier/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/aster-atelier/SKILL.md"
     },
     {
       "key": "nexu-io/open-design:design-templates/audio-jingle/SKILL.md",
@@ -138,7 +143,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "87b872cf5b5d8df6182e0b89c292ce0b5606039bb364fb6b736ad3e3add33977",
       "rawPath": "raw/nexu-io__open-design/files/design-templates/audio-jingle/SKILL.md",
-      "path": "skills/coding/audio-jingle/SKILL.md"
+      "path": "skills/coding/audio-jingle/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/audio-jingle/SKILL.md"
     },
     {
       "key": "garrytan/gstack:autoplan/SKILL.md",
@@ -157,7 +163,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "b1a7b03b05b7d815da80e3ea1ca549b156823551c7e2c331c41c73173eb5e3d7",
       "rawPath": "raw/garrytan__gstack/files/autoplan/SKILL.md",
-      "path": "skills/coding/autoplan/SKILL.md"
+      "path": "skills/coding/autoplan/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/autoplan/SKILL.md"
     },
     {
       "key": "garrytan/gstack:benchmark/SKILL.md",
@@ -183,7 +190,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "d74b606a89497e79de383a3377019b74c6ac8b862bb5e52f18b4fd5d3f7b8442",
       "rawPath": "raw/garrytan__gstack/files/benchmark/SKILL.md",
-      "path": "skills/coding/benchmark/SKILL.md"
+      "path": "skills/coding/benchmark/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/benchmark/SKILL.md"
     },
     {
       "key": "garrytan/gstack:benchmark-models/SKILL.md",
@@ -202,7 +210,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "5f5d7239f055838e9ef7a5af2d55f8b9501d42c25dd97d1762af1988c4893634",
       "rawPath": "raw/garrytan__gstack/files/benchmark-models/SKILL.md",
-      "path": "skills/coding/benchmark-models/SKILL.md"
+      "path": "skills/coding/benchmark-models/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/benchmark-models/SKILL.md"
     },
     {
       "key": "obra/superpowers:skills/brainstorming/SKILL.md",
@@ -221,7 +230,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
       "rawPath": "raw/obra__superpowers/files/skills/brainstorming/SKILL.md",
-      "path": "skills/coding/brainstorming/SKILL.md"
+      "path": "skills/coding/brainstorming/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/brainstorming/SKILL.md"
     },
     {
       "key": "garrytan/gstack:browse/SKILL.md",
@@ -247,7 +257,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "9ac8f38f9a5ea7f05713a3dd4bee08e22385dea6b931f2da3fdf6d7ca90b9e5d",
       "rawPath": "raw/garrytan__gstack/files/browse/SKILL.md",
-      "path": "skills/coding/browse/SKILL.md"
+      "path": "skills/coding/browse/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/browse/SKILL.md"
     },
     {
       "key": "career-ops-hq/career-ops:.agents/skills/career-ops/SKILL.md",
@@ -279,7 +290,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "5650fae413029c90ff40044eec60378507b46f70e18a8e12be8e24490aea2f79",
       "rawPath": "raw/career-ops-hq__career-ops/files/.agents/skills/career-ops/SKILL.md",
-      "path": "skills/coding/career-ops/SKILL.md"
+      "path": "skills/coding/career-ops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/career-ops/SKILL.md"
     },
     {
       "key": "career-ops-hq/career-ops:plugins/apify/skill.md",
@@ -305,7 +317,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "ca874badb2496f058df2d23d94ddc0f8489d70d6a923b5531193215b242b8879",
       "rawPath": "raw/career-ops-hq__career-ops/files/plugins/apify/skill.md",
-      "path": "skills/coding/career-ops-plugin-apify/SKILL.md"
+      "path": "skills/coding/career-ops-plugin-apify/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/career-ops-plugin-apify/SKILL.md"
     },
     {
       "key": "career-ops-hq/career-ops:plugins/gmail/skill.md",
@@ -331,7 +344,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "c2cf57219638df1b923863a95c65eb9bd809180ec66f790963bf3feb78f232da",
       "rawPath": "raw/career-ops-hq__career-ops/files/plugins/gmail/skill.md",
-      "path": "skills/coding/career-ops-plugin-gmail/SKILL.md"
+      "path": "skills/coding/career-ops-plugin-gmail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/career-ops-plugin-gmail/SKILL.md"
     },
     {
       "key": "obra/superpowers:skills/dispatching-parallel-agents/SKILL.md",
@@ -350,7 +364,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
       "rawPath": "raw/obra__superpowers/files/skills/dispatching-parallel-agents/SKILL.md",
-      "path": "skills/coding/dispatching-parallel-agents/SKILL.md"
+      "path": "skills/coding/dispatching-parallel-agents/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/dispatching-parallel-agents/SKILL.md"
     },
     {
       "key": "obra/superpowers:skills/executing-plans/SKILL.md",
@@ -369,7 +384,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
       "rawPath": "raw/obra__superpowers/files/skills/executing-plans/SKILL.md",
-      "path": "skills/coding/executing-plans/SKILL.md"
+      "path": "skills/coding/executing-plans/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/executing-plans/SKILL.md"
     },
     {
       "key": "obra/superpowers:skills/finishing-a-development-branch/SKILL.md",
@@ -388,7 +404,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
       "rawPath": "raw/obra__superpowers/files/skills/finishing-a-development-branch/SKILL.md",
-      "path": "skills/coding/finishing-a-development-branch/SKILL.md"
+      "path": "skills/coding/finishing-a-development-branch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/finishing-a-development-branch/SKILL.md"
     },
     {
       "key": "garrytan/gstack:SKILL.md",
@@ -420,7 +437,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "c26acb34343652f411cc0b0ea9641f70b963f765e9f1459ad4a2cef08f5ba5fa",
       "rawPath": "raw/garrytan__gstack/files/SKILL.md",
-      "path": "skills/coding/gstack/SKILL.md"
+      "path": "skills/coding/gstack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/SKILL.md"
     },
     {
       "key": "career-ops-hq/career-ops:plugins/h1b-sponsor/skill.md",
@@ -446,7 +464,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "17f318ca41a3f2dfa0571f6cf81a7c6094f6600d006e28803a96f6d0f003baae",
       "rawPath": "raw/career-ops-hq__career-ops/files/plugins/h1b-sponsor/skill.md",
-      "path": "skills/coding/h1b-sponsor/SKILL.md"
+      "path": "skills/coding/h1b-sponsor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/h1b-sponsor/SKILL.md"
     },
     {
       "key": "heygen-com/hyperframes:skills/hyperframes-cli/SKILL.md",
@@ -465,7 +484,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "7bdfa9cb3f94dccd3b58138d7f02221970c69e0ff0a26418500068fe56d4ea1b",
       "rawPath": "raw/heygen-com__hyperframes/files/skills/hyperframes-cli/SKILL.md",
-      "path": "skills/coding/hyperframes-cli/SKILL.md"
+      "path": "skills/coding/hyperframes-cli/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/hyperframes-cli/SKILL.md"
     },
     {
       "key": "heygen-com/hyperframes:skills/hyperframes-registry/SKILL.md",
@@ -484,7 +504,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
       "rawPath": "raw/heygen-com__hyperframes/files/skills/hyperframes-registry/SKILL.md",
-      "path": "skills/coding/hyperframes-registry/SKILL.md"
+      "path": "skills/coding/hyperframes-registry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/hyperframes-registry/SKILL.md"
     },
     {
       "key": "DietrichGebert/ponytail:skills/ponytail-audit/SKILL.md",
@@ -503,7 +524,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "2b3223a02c386d1263e1b08343cb8eb3a53e444cdafb1d79e26c8ec2a8fcad28",
       "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-audit/SKILL.md",
-      "path": "skills/coding/ponytail-audit/SKILL.md"
+      "path": "skills/coding/ponytail-audit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/ponytail-audit/SKILL.md"
     },
     {
       "key": "DietrichGebert/ponytail:skills/ponytail-review/SKILL.md",
@@ -522,7 +544,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da",
       "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-review/SKILL.md",
-      "path": "skills/coding/ponytail-review/SKILL.md"
+      "path": "skills/coding/ponytail-review/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/ponytail-review/SKILL.md"
     },
     {
       "key": "morluto/rea:.agents/skills/rea-analysis-optimization/SKILL.md",
@@ -541,7 +564,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471",
       "rawPath": "raw/morluto__rea/files/.agents/skills/rea-analysis-optimization/SKILL.md",
-      "path": "skills/coding/rea-analysis-optimization/SKILL.md"
+      "path": "skills/coding/rea-analysis-optimization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/rea-analysis-optimization/SKILL.md"
     },
     {
       "key": "morluto/rea:.agents/skills/rea-artifact-format/SKILL.md",
@@ -560,7 +584,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "aa913c5f4ad6ca0c8bff7248ccfbcb48d8bf1c7cad9492f7163cd25043414ae0",
       "rawPath": "raw/morluto__rea/files/.agents/skills/rea-artifact-format/SKILL.md",
-      "path": "skills/coding/rea-artifact-format/SKILL.md"
+      "path": "skills/coding/rea-artifact-format/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/rea-artifact-format/SKILL.md"
     },
     {
       "key": "morluto/rea:.agents/skills/rea-bug-fix/SKILL.md",
@@ -579,7 +604,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "c3c14a12277840f2be0d4bd20dfc134bf03a5ea379fa75a2bf15a650cef4e407",
       "rawPath": "raw/morluto__rea/files/.agents/skills/rea-bug-fix/SKILL.md",
-      "path": "skills/coding/rea-bug-fix/SKILL.md"
+      "path": "skills/coding/rea-bug-fix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/rea-bug-fix/SKILL.md"
     },
     {
       "key": "morluto/rea:.agents/skills/rea-changelog-update/SKILL.md",
@@ -598,7 +624,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e",
       "rawPath": "raw/morluto__rea/files/.agents/skills/rea-changelog-update/SKILL.md",
-      "path": "skills/coding/rea-changelog-update/SKILL.md"
+      "path": "skills/coding/rea-changelog-update/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/rea-changelog-update/SKILL.md"
     },
     {
       "key": "morluto/rea:.agents/skills/rea-ci-tests-audit/SKILL.md",
@@ -617,7 +644,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f",
       "rawPath": "raw/morluto__rea/files/.agents/skills/rea-ci-tests-audit/SKILL.md",
-      "path": "skills/coding/rea-ci-tests-audit/SKILL.md"
+      "path": "skills/coding/rea-ci-tests-audit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/rea-ci-tests-audit/SKILL.md"
     },
     {
       "key": "tt-a1i/archify:.agents/skills/simplify-codebase/SKILL.md",
@@ -636,7 +664,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "22bde2ab929b077da49000fb5a2479ed3fd8cb74d4e6d904c01d65efafb936fa",
       "rawPath": "raw/tt-a1i__archify/files/.agents/skills/simplify-codebase/SKILL.md",
-      "path": "skills/coding/simplify-codebase/SKILL.md"
+      "path": "skills/coding/simplify-codebase/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/simplify-codebase/SKILL.md"
     },
     {
       "key": "career-ops-hq/career-ops:plugins/notion/skill.md",
@@ -662,7 +691,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "e55045b4a64b92b700289eb4564641773a78abf7add2957b318da4b8246c5c33",
       "rawPath": "raw/career-ops-hq__career-ops/files/plugins/notion/skill.md",
-      "path": "skills/data/career-ops-plugin-notion/SKILL.md"
+      "path": "skills/data/career-ops-plugin-notion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/data/career-ops-plugin-notion/SKILL.md"
     },
     {
       "key": "nexu-io/open-design:design-templates/blog-post/SKILL.md",
@@ -681,7 +711,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "1c44d0284e77554b0b63e4204c245e4e9c0a5420c7092637817ab6348f78a910",
       "rawPath": "raw/nexu-io__open-design/files/design-templates/blog-post/SKILL.md",
-      "path": "skills/design/blog-post/SKILL.md"
+      "path": "skills/design/blog-post/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/design/blog-post/SKILL.md"
     },
     {
       "key": "nexu-io/open-design:design-templates/clinical-case-report/SKILL.md",
@@ -700,7 +731,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "997d0745f61c4a5f33e22b964c1d09d24522a7729323cf7dd86a021619a2ab77",
       "rawPath": "raw/nexu-io__open-design/files/design-templates/clinical-case-report/SKILL.md",
-      "path": "skills/design/clinical-case-report/SKILL.md"
+      "path": "skills/design/clinical-case-report/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/design/clinical-case-report/SKILL.md"
     },
     {
       "key": "nexu-io/open-design:design-templates/contact-widget/SKILL.md",
@@ -732,7 +764,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "dfa37f9b220327a96eab02634e1fef7c739d83f47dfcef3e181b675dd2e6a67b",
       "rawPath": "raw/nexu-io__open-design/files/design-templates/contact-widget/SKILL.md",
-      "path": "skills/design/contact-widget/SKILL.md"
+      "path": "skills/design/contact-widget/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/design/contact-widget/SKILL.md"
     },
     {
       "key": "Leonxlnx/taste-skill:skills/taste-skill/SKILL.md",
@@ -758,7 +791,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
       "rawPath": "raw/leonxlnx__taste-skill/files/skills/taste-skill/SKILL.md",
-      "path": "skills/design/design-taste-frontend/SKILL.md"
+      "path": "skills/design/design-taste-frontend/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/design/design-taste-frontend/SKILL.md"
     },
     {
       "key": "heygen-com/hyperframes:skills/figma/SKILL.md",
@@ -784,7 +818,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab",
       "rawPath": "raw/heygen-com__hyperframes/files/skills/figma/SKILL.md",
-      "path": "skills/design/figma/SKILL.md"
+      "path": "skills/design/figma/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/design/figma/SKILL.md"
     },
     {
       "key": "heygen-com/hyperframes:skills/hyperframes/SKILL.md",
@@ -803,7 +838,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "e59b7951d8812f5cbf9ef12b4401cdcb9c6b780f9690c34ba3a2ddf19e15af60",
       "rawPath": "raw/heygen-com__hyperframes/files/skills/hyperframes/SKILL.md",
-      "path": "skills/media/hyperframes/SKILL.md"
+      "path": "skills/media/hyperframes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/media/hyperframes/SKILL.md"
     },
     {
       "key": "heygen-com/hyperframes:skills/media-use/SKILL.md",
@@ -829,7 +865,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "c000156054dfac90cf6f23ca79c30fd50f6392b39675d2a59bc35a9cb76203ad",
       "rawPath": "raw/heygen-com__hyperframes/files/skills/media-use/SKILL.md",
-      "path": "skills/media/media-use/SKILL.md"
+      "path": "skills/media/media-use/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/media/media-use/SKILL.md"
     },
     {
       "key": "paperclipai/paperclip:skills/agentmail/SKILL.md",
@@ -848,7 +885,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "f196c03d1d929b2e46711b372b2dc49620bf52f32ef6b414b2471e9f1ffdad10",
       "rawPath": "raw/paperclipai__paperclip/files/skills/agentmail/SKILL.md",
-      "path": "skills/productivity/agentmail/SKILL.md"
+      "path": "skills/productivity/agentmail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/agentmail/SKILL.md"
     },
     {
       "key": "paperclipai/paperclip:skills/complain/SKILL.md",
@@ -867,7 +905,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "e7782ba1d01c0db56b81ae0070bb5750b0d4b82d9e438a4428af5fd5c0c07f0b",
       "rawPath": "raw/paperclipai__paperclip/files/skills/complain/SKILL.md",
-      "path": "skills/productivity/complain/SKILL.md"
+      "path": "skills/productivity/complain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/complain/SKILL.md"
     },
     {
       "key": "obra/superpowers:skills/diagnosing-superpowers/SKILL.md",
@@ -886,7 +925,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
       "rawPath": "raw/obra__superpowers/files/skills/diagnosing-superpowers/SKILL.md",
-      "path": "skills/productivity/diagnosing-superpowers/SKILL.md"
+      "path": "skills/productivity/diagnosing-superpowers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/diagnosing-superpowers/SKILL.md"
     },
     {
       "key": "paperclipai/paperclip:skills/paperclip-board/SKILL.md",
@@ -912,7 +952,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "d58c369091e54e266528c20ade62778f6562b9ed0e1a6fc0c3f50e5fec53c13f",
       "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-board/SKILL.md",
-      "path": "skills/productivity/paperclip-board/SKILL.md"
+      "path": "skills/productivity/paperclip-board/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip-board/SKILL.md"
     },
     {
       "key": "paperclipai/paperclip:skills/paperclip-converting-plans-to-tasks/SKILL.md",
@@ -931,7 +972,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "a58770b215d802d3810252c4ecf2020d29ac1d93fb2415694003281e15db76be",
       "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-converting-plans-to-tasks/SKILL.md",
-      "path": "skills/productivity/paperclip-converting-plans-to-tasks/SKILL.md"
+      "path": "skills/productivity/paperclip-converting-plans-to-tasks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip-converting-plans-to-tasks/SKILL.md"
     },
     {
       "key": "paperclipai/paperclip:skills/paperclip-create-agent/SKILL.md",
@@ -950,7 +992,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "590f6dadc2fb46b3c75837ea58737059f0247a410b4a6364b91673cd34dc0704",
       "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-create-agent/SKILL.md",
-      "path": "skills/productivity/paperclip-create-agent/SKILL.md"
+      "path": "skills/productivity/paperclip-create-agent/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip-create-agent/SKILL.md"
     },
     {
       "key": "DietrichGebert/ponytail:skills/ponytail-debt/SKILL.md",
@@ -969,7 +1012,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "b5ec2762f6ba8c4af9ea7173aa6c9f91b88655a25e43f9de0264f6ce8722b25f",
       "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-debt/SKILL.md",
-      "path": "skills/productivity/ponytail-debt/SKILL.md"
+      "path": "skills/productivity/ponytail-debt/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/ponytail-debt/SKILL.md"
     },
     {
       "key": "DietrichGebert/ponytail:skills/ponytail-gain/SKILL.md",
@@ -988,7 +1032,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "231034a896d6762e4b5c8468287083422c56b499119976ec9f76821f7d083090",
       "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-gain/SKILL.md",
-      "path": "skills/security/ponytail-gain/SKILL.md"
+      "path": "skills/security/ponytail-gain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/security/ponytail-gain/SKILL.md"
     },
     {
       "key": "DietrichGebert/ponytail:skills/ponytail-help/SKILL.md",
@@ -1014,7 +1059,8 @@
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3",
       "rawPath": "raw/dietrichgebert__ponytail/files/skills/ponytail-help/SKILL.md",
-      "path": "skills/security/ponytail-help/SKILL.md"
+      "path": "skills/security/ponytail-help/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/security/ponytail-help/SKILL.md"
     }
   ]
 }

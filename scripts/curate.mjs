@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // skills-foundry curation layer: reads the raw/ archive as-is, applies rule-based
 // classification + unified frontmatter + safety scanning, and produces
-// skills/<category>/<name>/SKILL.md, catalog.json, and the README catalog section.
+// skills/<category>/<name>/SKILL.md, catalog.json, INDEX.md (total index with raw
+// links, grouped by category), and the README catalog section.
 // raw/ is read-only and never modified.
 //
 // Distribution gates:
@@ -16,7 +17,7 @@ import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import {
   ROOT, CATEGORIES, classify, firstHeadingOrParagraph, hasHigh,
-  loadConfig, parseFrontmatter, scanSafety, slugify,
+  loadConfig, parseFrontmatter, renderIndex, scanSafety, skillRawUrl, slugify,
 } from './lib.mjs';
 
 const config = await loadConfig();
@@ -90,6 +91,7 @@ for (const e of entries.filter((x) => x.status === 'curated')
   while (usedNames.has(`${e.category}/${e.name}`)) e.name = `${base}-${n++}`;
   usedNames.add(`${e.category}/${e.name}`);
   e.path = `skills/${e.category}/${e.name}/SKILL.md`;
+  e.rawUrl = skillRawUrl(config, e.path);
 }
 
 // ---------- write skills/ (only generated dirs with .provenance.json are cleaned) ----------
@@ -155,6 +157,12 @@ const catalogText = JSON.stringify(catalog, null, 2) + '\n';
 let prevCatalog = null;
 try { prevCatalog = await readFile(join(ROOT, 'catalog.json'), 'utf8'); } catch { /* first run */ }
 if (prevCatalog !== catalogText) await writeFile(join(ROOT, 'catalog.json'), catalogText);
+
+// ---------- INDEX.md (total index; rendered from the same entries as catalog) ----------
+const indexText = renderIndex(catalog.skills, config);
+let prevIndex = null;
+try { prevIndex = await readFile(join(ROOT, 'INDEX.md'), 'utf8'); } catch { /* first run */ }
+if (prevIndex !== indexText) await writeFile(join(ROOT, 'INDEX.md'), indexText);
 
 // ---------- README catalog section (rewritten between markers; outside untouched) ----------
 const curated = entries.filter((e) => e.status === 'curated');
