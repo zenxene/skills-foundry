@@ -2,5 +2,9 @@
   "key": "paperclipai/paperclip:skills/complain/SKILL.md",
   "rawPath": "raw/paperclipai__paperclip/files/skills/complain/SKILL.md",
   "rawSha256": "e7782ba1d01c0db56b81ae0070bb5750b0d4b82d9e438a4428af5fd5c0c07f0b",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "LICENSE"
+  ]
 }

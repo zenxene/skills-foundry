@@ -9,9 +9,9 @@ source_path: "plugins/apify/skill.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "ca874badb2496f058df2d23d94ddc0f8489d70d6a923b5531193215b242b8879"
 curated_by: rules-v1
-safety_flags: ["medium:credential-access"]
+safety_flags: ["medium:credential-access","medium:credential-access","medium:credential-access","low:external-request","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium touches credential file paths
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (_apify.mjs); medium touches credential file paths (index.mjs); medium touches credential file paths (SKILL.md)
 
 # apify plugin
 

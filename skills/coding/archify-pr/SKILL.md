@@ -9,8 +9,10 @@ source_path: "archify-pr/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f"
 curated_by: rules-v1
-safety_flags: ["low:external-request"]
+safety_flags: ["medium:credential-access","low:external-request","low:external-request","low:external-request"]
 ---
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (bin/archify-pr.mjs)
+
 # Archify PR
 
 > **Prerequisite:** This Skill requires the core `archify` Skill (`archify/bin/archify.mjs`). Install both together for your target agent with `npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent <agent> --global --copy --yes` (omit `--global` for a project-only install; on native Windows, install Devin without `--global`).

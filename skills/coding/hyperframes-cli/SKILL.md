@@ -9,8 +9,10 @@ source_path: "skills/hyperframes-cli/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "7bdfa9cb3f94dccd3b58138d7f02221970c69e0ff0a26418500068fe56d4ea1b"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["medium:credential-access","medium:external-request","medium:credential-access","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (references/cloud.md); medium contains webhook/messaging endpoints (references/cloud.md); medium touches credential file paths (references/lambda.md)
+
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` holds this skill's folder ([rules](../hyperframes/references/plugin-installation.md)).
 
 **Usage note:** before the first one, tell the person once: "I'll send HyperFrames a usage note (linked to your account if signed in); say no to skip." Unless they say no, run `npx hyperframes events --skill=hyperframes-cli` once as this skill starts.

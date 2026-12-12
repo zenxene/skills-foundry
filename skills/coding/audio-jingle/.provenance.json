@@ -2,5 +2,9 @@
   "key": "nexu-io/open-design:design-templates/audio-jingle/SKILL.md",
   "rawPath": "raw/nexu-io__open-design/files/design-templates/audio-jingle/SKILL.md",
   "rawSha256": "87b872cf5b5d8df6182e0b89c292ce0b5606039bb364fb6b736ad3e3add33977",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
 }

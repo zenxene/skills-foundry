@@ -2,5 +2,9 @@
   "key": "morluto/rea:.agents/skills/rea-bug-fix/SKILL.md",
   "rawPath": "raw/morluto__rea/files/.agents/skills/rea-bug-fix/SKILL.md",
   "rawSha256": "c3c14a12277840f2be0d4bd20dfc134bf03a5ea379fa75a2bf15a650cef4e407",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml"
+  ]
 }

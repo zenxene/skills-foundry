@@ -9,9 +9,9 @@ source_path: "skills/figma/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab"
 curated_by: rules-v1
-safety_flags: ["medium:credential-access"]
+safety_flags: ["medium:credential-access","medium:credential-access"]
 ---
-> Safety flags (automated scan; review manually before use): medium touches credential file paths
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (scripts/lib/windows-exe-search.mjs); medium touches credential file paths (SKILL.md)
 
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` holds this skill's folder ([rules](../hyperframes/references/plugin-installation.md)).
 

@@ -2,8 +2,8 @@
   "fullName": "Leonxlnx/taste-skill",
   "htmlUrl": "https://github.com/Leonxlnx/taste-skill",
   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-  "stars": 128504,
-  "forks": 8710,
+  "stars": 128546,
+  "forks": 8716,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -28,7 +28,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "skills/taste-skill/SKILL.md",
@@ -36,7 +36,910 @@
       "sha256": "0c7a5852a5217be79cab422c6d58329b776f0c25bd6da8a7a01707ce75be6206",
       "bytes": 30970,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md"
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/taste-skill/assets/backgrounds/backgrounds.css",
+            "relPath": "assets/backgrounds/backgrounds.css",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/backgrounds.css",
+            "sha256": "86fcfe354fc850ee7b9ace2937199d9180173448bfc63d286d48b26c4fca4b99",
+            "bytes": 42506,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/backgrounds.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/backgrounds/backgrounds.js",
+            "relPath": "assets/backgrounds/backgrounds.js",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/backgrounds.js",
+            "sha256": "9a4ad0356d57636d4feabfe07adc17009fdb5515172f90b5ef3b5f1c41f0fa68",
+            "bytes": 9077,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/backgrounds.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/backgrounds/check.html",
+            "relPath": "assets/backgrounds/check.html",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/check.html",
+            "sha256": "5e1085b2a9b2e0e3f89af6e88880fd6f5b40c66f0906ccf88056123d4f269bad",
+            "bytes": 4957,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/check.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/backgrounds/check.mjs",
+            "relPath": "assets/backgrounds/check.mjs",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/check.mjs",
+            "sha256": "930a1ddac06c18d044e2ffba2d529087cd70dedcce45ab7ff56937e6c1ea1fff",
+            "bytes": 14581,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/check.mjs"
+          },
+          {
+            "path": "skills/taste-skill/assets/backgrounds/demo.html",
+            "relPath": "assets/backgrounds/demo.html",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/demo.html",
+            "sha256": "af2e536af356b76edad1ec193aaddc25089d4e5edb4c213c45b2262a35fbe01e",
+            "bytes": 44365,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/demo.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/backgrounds/index.json",
+            "relPath": "assets/backgrounds/index.json",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/index.json",
+            "sha256": "72f2f1694c03b8edc4852fb201f4512a53b37befb372baa933c92e06c68066b4",
+            "bytes": 20090,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/index.json"
+          },
+          {
+            "path": "skills/taste-skill/assets/backgrounds/pick.mjs",
+            "relPath": "assets/backgrounds/pick.mjs",
+            "rawPath": "files/skills/taste-skill/assets/backgrounds/pick.mjs",
+            "sha256": "b744683ce947502a0099a8ea12668ba68852dd3a19c2fe7ccc8c29a86d75b043",
+            "bytes": 14327,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/backgrounds/pick.mjs"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/_lab.html",
+            "relPath": "assets/components/_lab.html",
+            "rawPath": "files/skills/taste-skill/assets/components/_lab.html",
+            "sha256": "ea846b8a3537b98e952973611410a6256a23fe5801702b205213ff78439fc762",
+            "bytes": 6569,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/_lab.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/base.css",
+            "relPath": "assets/components/base.css",
+            "rawPath": "files/skills/taste-skill/assets/components/base.css",
+            "sha256": "e51ce64cef896cb0210f3a2f6a2b67c2ea36f8226d14bf0873b7f58ca7e3413f",
+            "bytes": 7806,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/base.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/fx-avatar/component.html",
+            "relPath": "assets/components/fx-avatar/component.html",
+            "rawPath": "files/skills/taste-skill/assets/components/fx-avatar/component.html",
+            "sha256": "466b804fe8a5c665a23f9750b2a250b99e399875b41b1b1f5156c06f5bf4d998",
+            "bytes": 1209,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/fx-avatar/component.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/fx-avatar/meta.json",
+            "relPath": "assets/components/fx-avatar/meta.json",
+            "rawPath": "files/skills/taste-skill/assets/components/fx-avatar/meta.json",
+            "sha256": "67e29b003ef49d66804fd191ce9d67b4839aaadc713f340ddf73a3b426ca8d85",
+            "bytes": 870,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/fx-avatar/meta.json"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/fx-band/component.html",
+            "relPath": "assets/components/fx-band/component.html",
+            "rawPath": "files/skills/taste-skill/assets/components/fx-band/component.html",
+            "sha256": "0f0935a571e0b690192f366c10912e8ee7811c2dafb0a72730d3fd259d07150d",
+            "bytes": 482,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/fx-band/component.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/index.html",
+            "relPath": "assets/components/index.html",
+            "rawPath": "files/skills/taste-skill/assets/components/index.html",
+            "sha256": "cf737c02c3e2d293a4c437581fd1ee2b39c9f3ad5c5cb2b165d0607efedb9eb3",
+            "bytes": 19052,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/index.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/components/shared.js",
+            "relPath": "assets/components/shared.js",
+            "rawPath": "files/skills/taste-skill/assets/components/shared.js",
+            "sha256": "e6e0c9e76ec7449e8f62f3b8d80a9803e417fb6abec3201ce359dff571f45dbc",
+            "bytes": 26553,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/components/shared.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/diagrams/demo.html",
+            "relPath": "assets/diagrams/demo.html",
+            "rawPath": "files/skills/taste-skill/assets/diagrams/demo.html",
+            "sha256": "972e8c77cf81e75da2a42acbc1ebe7c69dc0fc8ac94e3e17bdbc74e7aa751c23",
+            "bytes": 11678,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/diagrams/demo.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/diagrams/diagram.css",
+            "relPath": "assets/diagrams/diagram.css",
+            "rawPath": "files/skills/taste-skill/assets/diagrams/diagram.css",
+            "sha256": "cd8ba441f206e7c3a2cd33d55a7e9e9bc225c8f48364c68fa9b7fa490697a3a8",
+            "bytes": 26156,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/diagrams/diagram.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/diagrams/diagram.js",
+            "relPath": "assets/diagrams/diagram.js",
+            "rawPath": "files/skills/taste-skill/assets/diagrams/diagram.js",
+            "sha256": "4e8f9b977fcb480d0ce28e6f55c0b3feb766da407271caaed2102c114a04afe4",
+            "bytes": 91290,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/diagrams/diagram.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/diagrams/lab.html",
+            "relPath": "assets/diagrams/lab.html",
+            "rawPath": "files/skills/taste-skill/assets/diagrams/lab.html",
+            "sha256": "41836f2be7704c423e4565be69e5f68b6433939cedb98c19d4c26a0d9f5eba11",
+            "bytes": 11453,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/diagrams/lab.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/diagrams/mount.js",
+            "relPath": "assets/diagrams/mount.js",
+            "rawPath": "files/skills/taste-skill/assets/diagrams/mount.js",
+            "sha256": "ccc86a917bb44f1e9cb79b48d5d1001a6d900b2b83d7785193b353b9500c0bbb",
+            "bytes": 609,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/diagrams/mount.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/diagrams/presets.json",
+            "relPath": "assets/diagrams/presets.json",
+            "rawPath": "files/skills/taste-skill/assets/diagrams/presets.json",
+            "sha256": "76ef630a24fd63143d6e70329ab1698606357c0999446b1868bff08e929a30aa",
+            "bytes": 28505,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/diagrams/presets.json"
+          },
+          {
+            "path": "skills/taste-skill/assets/effects/fx.js",
+            "relPath": "assets/effects/fx.js",
+            "rawPath": "files/skills/taste-skill/assets/effects/fx.js",
+            "sha256": "19e3af0f7c2963a70c3e0e114f599cb9525d1a69f5ebcda5acbd482ba2591374",
+            "bytes": 41441,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/effects/fx.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/effects/gallery.html",
+            "relPath": "assets/effects/gallery.html",
+            "rawPath": "files/skills/taste-skill/assets/effects/gallery.html",
+            "sha256": "93f34727dfe6b9872d9cd0cb02f33d8e759a0d52b00570dea45a1f311cf4661d",
+            "bytes": 38294,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/effects/gallery.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/effects/index.json",
+            "relPath": "assets/effects/index.json",
+            "rawPath": "files/skills/taste-skill/assets/effects/index.json",
+            "sha256": "09bbd5e2d775d9e77101cc41cda5dc0eee4ebcb74789a976fc90cf45c96d9d4f",
+            "bytes": 37570,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/effects/index.json"
+          },
+          {
+            "path": "skills/taste-skill/assets/effects/lab.html",
+            "relPath": "assets/effects/lab.html",
+            "rawPath": "files/skills/taste-skill/assets/effects/lab.html",
+            "sha256": "32add36aeda0f9e859ec3de6a69c9df7ec2bd9ce073414ad560fddc5a9fce8e3",
+            "bytes": 31761,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/effects/lab.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/effects/pick.js",
+            "relPath": "assets/effects/pick.js",
+            "rawPath": "files/skills/taste-skill/assets/effects/pick.js",
+            "sha256": "4336170c2a623a519eb50aa7ca04016151472e57923f8a9d7ee8e7d0f17698b7",
+            "bytes": 10372,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/effects/pick.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/effects/README.md",
+            "relPath": "assets/effects/README.md",
+            "rawPath": "files/skills/taste-skill/assets/effects/README.md",
+            "sha256": "23864c91d03dbb6ef601bbf5de26d006c7119a89dccb026d4b6d45aeac106853",
+            "bytes": 10038,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/effects/README.md"
+          },
+          {
+            "path": "skills/taste-skill/assets/icons/icon.css",
+            "relPath": "assets/icons/icon.css",
+            "rawPath": "files/skills/taste-skill/assets/icons/icon.css",
+            "sha256": "a51a01a73eec24531bfff9234d2391c378cbcc74e631b9e893674b8866872d68",
+            "bytes": 13971,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/icons/icon.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/icons/index.json",
+            "relPath": "assets/icons/index.json",
+            "rawPath": "files/skills/taste-skill/assets/icons/index.json",
+            "sha256": "fd646a71d8c0c4ff611a9663cc9a13cb6b36312379ce7e48e247b031d74ed13a",
+            "bytes": 125353,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/icons/index.json"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/check.mjs",
+            "relPath": "assets/layout/check.mjs",
+            "rawPath": "files/skills/taste-skill/assets/layout/check.mjs",
+            "sha256": "bd05a54bad447084278aa728164ef0b7ff0a82164f704cabc9b5bde4fedf4d5d",
+            "bytes": 16184,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/check.mjs"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/deal.mjs",
+            "relPath": "assets/layout/deal.mjs",
+            "rawPath": "files/skills/taste-skill/assets/layout/deal.mjs",
+            "sha256": "d31d013185b98823315d5061cc0bd574a93225e65a3cf0bd75f3f1a3888801e8",
+            "bytes": 9730,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/deal.mjs"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/demo.css",
+            "relPath": "assets/layout/demo.css",
+            "rawPath": "files/skills/taste-skill/assets/layout/demo.css",
+            "sha256": "f7064f87ea2654c5f407c26bd7ab232c3758b07421dfdafa46895be474caa3ef",
+            "bytes": 5868,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/demo.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/fonts.html",
+            "relPath": "assets/layout/fonts.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/fonts.html",
+            "sha256": "54eb9bb999ca8fba12862da595f0937339f8f540375ed7540e8ed9228b5b2a53",
+            "bytes": 9773,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/fonts.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-centred.html",
+            "relPath": "assets/layout/hero-centred.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-centred.html",
+            "sha256": "4ccee121eb05f94d8a824f0a5924657c6fae572e2d10b82c6edd6162ffc12da6",
+            "bytes": 16795,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-centred.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-collage.html",
+            "relPath": "assets/layout/hero-collage.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-collage.html",
+            "sha256": "9157110e59204b2c95460f62885e7f24044004aef79f3f231597210d607df96e",
+            "bytes": 16062,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-collage.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-editorial.html",
+            "relPath": "assets/layout/hero-editorial.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-editorial.html",
+            "sha256": "e42e584f2ddc0cf1937657465e47b3ba71e1cc77d6af3d3709d91a158037ff69",
+            "bytes": 8308,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-editorial.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-film.html",
+            "relPath": "assets/layout/hero-film.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-film.html",
+            "sha256": "d6e37b577d74091ff01d4d5ee4b31f88b6ac51330e1e9c2a7c29f184fb131ff5",
+            "bytes": 7966,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-film.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-photo.html",
+            "relPath": "assets/layout/hero-photo.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-photo.html",
+            "sha256": "5f0d92270d192f12da651185186c6e9662b553f9f9ff13fea1036dbacb07badc",
+            "bytes": 7951,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-photo.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-place.html",
+            "relPath": "assets/layout/hero-place.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-place.html",
+            "sha256": "c1ca9c563ef88a5af2dafb60be1794831a8cf6236f2788ca2dcc182e92a78309",
+            "bytes": 6890,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-place.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-product.html",
+            "relPath": "assets/layout/hero-product.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-product.html",
+            "sha256": "3d713641005f08f2fb0ce3848806ce980eca7ba9101dcea99763d41799807017",
+            "bytes": 7877,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-product.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-split.html",
+            "relPath": "assets/layout/hero-split.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-split.html",
+            "sha256": "14e4de0da31712306995320d251da0583b95a8e83da9ca9abcf510686274a718",
+            "bytes": 7971,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-split.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-statement.html",
+            "relPath": "assets/layout/hero-statement.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-statement.html",
+            "sha256": "8f8e1a27c8361640baa240f81170475c475ebbd1ccff2a95f72db70d2127fecb",
+            "bytes": 8580,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-statement.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-triptych.html",
+            "relPath": "assets/layout/hero-triptych.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-triptych.html",
+            "sha256": "0dc6ebac27eb5d85629b2b0f39dc0477121617fea3e7c75c86bfeb34f7f62d9e",
+            "bytes": 14590,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-triptych.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/hero-word.html",
+            "relPath": "assets/layout/hero-word.html",
+            "rawPath": "files/skills/taste-skill/assets/layout/hero-word.html",
+            "sha256": "303df1d1ac7dc38286159e1ae09570488953839edc5756a8abfe60e60febb32d",
+            "bytes": 10323,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/hero-word.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/heroes.json",
+            "relPath": "assets/layout/heroes.json",
+            "rawPath": "files/skills/taste-skill/assets/layout/heroes.json",
+            "sha256": "ec31203b4857901641dc2c8229ab52bb3dcebd7cadeb9619939a49e76061523e",
+            "bytes": 37569,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/heroes.json"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/layout-check.js",
+            "relPath": "assets/layout/layout-check.js",
+            "rawPath": "files/skills/taste-skill/assets/layout/layout-check.js",
+            "sha256": "aa01f0c864211129bfb0035ffad4b793ec4136102f6d6b775db4285ccbb0e767",
+            "bytes": 21651,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/layout-check.js"
+          },
+          {
+            "path": "skills/taste-skill/assets/layout/layout.css",
+            "relPath": "assets/layout/layout.css",
+            "rawPath": "files/skills/taste-skill/assets/layout/layout.css",
+            "sha256": "8ae1ad2d798118433554f067d8e012bbce5646c868d154a1087284c5d32f2ac3",
+            "bytes": 45504,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/layout/layout.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/moments/_demo/in-page.html",
+            "relPath": "assets/moments/_demo/in-page.html",
+            "rawPath": "files/skills/taste-skill/assets/moments/_demo/in-page.html",
+            "sha256": "5500df4a882942ef96370bc9bae814095fb1df2d42fb6707933fdaa485eb7351",
+            "bytes": 9847,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/moments/_demo/in-page.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/moments/gallery.html",
+            "relPath": "assets/moments/gallery.html",
+            "rawPath": "files/skills/taste-skill/assets/moments/gallery.html",
+            "sha256": "ad739c6523f228f16106829b1ebf039526bc61cd8d4f1dd5e96c4de248bc9a82",
+            "bytes": 8326,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/moments/gallery.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/motion/_hover-test.html",
+            "relPath": "assets/motion/_hover-test.html",
+            "rawPath": "files/skills/taste-skill/assets/motion/_hover-test.html",
+            "sha256": "52fb2e453eae5977fc6bf39e03e2dbdefac09a69c262fa23398d67ee2ad7ea04",
+            "bytes": 1479,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/motion/_hover-test.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/starter.html",
+            "relPath": "assets/starter.html",
+            "rawPath": "files/skills/taste-skill/assets/starter.html",
+            "sha256": "173b75a2b2fed0c6ddc3086920c8d1ea15060c1c24ccf078c510d7fcc149f6a3",
+            "bytes": 34981,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/starter.html"
+          },
+          {
+            "path": "skills/taste-skill/assets/system.css",
+            "relPath": "assets/system.css",
+            "rawPath": "files/skills/taste-skill/assets/system.css",
+            "sha256": "2facb5c5537a3bd44514eacc98715b04f6f19ca9ace11a92d35903941511e71c",
+            "bytes": 102946,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/system.css"
+          },
+          {
+            "path": "skills/taste-skill/assets/system.js",
+            "relPath": "assets/system.js",
+            "rawPath": "files/skills/taste-skill/assets/system.js",
+            "sha256": "a5d8117e85199d422166b3a9ffc639b498be03cc160641057f5be8bb96931fe1",
+            "bytes": 35746,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/assets/system.js"
+          },
+          {
+            "path": "skills/taste-skill/references/backgrounds.md",
+            "relPath": "references/backgrounds.md",
+            "rawPath": "files/skills/taste-skill/references/backgrounds.md",
+            "sha256": "b8d593ffaadcc390503d86fc094ed3bf4e070c1ee7927c1e1c1251443409c9c1",
+            "bytes": 7998,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/backgrounds.md"
+          },
+          {
+            "path": "skills/taste-skill/references/cards.md",
+            "relPath": "references/cards.md",
+            "rawPath": "files/skills/taste-skill/references/cards.md",
+            "sha256": "f70d8c41c55ff7e777b5ce51cbe61fee05c024b268c744beb53528ec8a4869a1",
+            "bytes": 24292,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/cards.md"
+          },
+          {
+            "path": "skills/taste-skill/references/copy-moves.md",
+            "relPath": "references/copy-moves.md",
+            "rawPath": "files/skills/taste-skill/references/copy-moves.md",
+            "sha256": "6e5c7eb52ab5cbe61c07eb936c3d17d4432f02dbae2da1f1bbab5e9aef7b2400",
+            "bytes": 8056,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/copy-moves.md"
+          },
+          {
+            "path": "skills/taste-skill/references/copy-registers.md",
+            "relPath": "references/copy-registers.md",
+            "rawPath": "files/skills/taste-skill/references/copy-registers.md",
+            "sha256": "8e2e6d5b9ef09e38bfdd2f1c9a32796bd91c1f3f99c6c51abbbe89d99119d6fd",
+            "bytes": 9236,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/copy-registers.md"
+          },
+          {
+            "path": "skills/taste-skill/references/copy-tells.md",
+            "relPath": "references/copy-tells.md",
+            "rawPath": "files/skills/taste-skill/references/copy-tells.md",
+            "sha256": "e113d4f788f64e44e92cefa0823be4cf0662f2806ed87f91aa52d9cf8877d6ed",
+            "bytes": 9612,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/copy-tells.md"
+          },
+          {
+            "path": "skills/taste-skill/references/copy-voice.md",
+            "relPath": "references/copy-voice.md",
+            "rawPath": "files/skills/taste-skill/references/copy-voice.md",
+            "sha256": "3a287b8f10384229aa52e6d75480fddc377aafd05f7d0ee9d1a180d2ebf44e8a",
+            "bytes": 11902,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/copy-voice.md"
+          },
+          {
+            "path": "skills/taste-skill/references/copy.md",
+            "relPath": "references/copy.md",
+            "rawPath": "files/skills/taste-skill/references/copy.md",
+            "sha256": "607520bc4213e06e6635f4fa44915d3fb5482b5b2e3779faa0a5c9d2abcc9e69",
+            "bytes": 14747,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/copy.md"
+          },
+          {
+            "path": "skills/taste-skill/references/diagrams.md",
+            "relPath": "references/diagrams.md",
+            "rawPath": "files/skills/taste-skill/references/diagrams.md",
+            "sha256": "2aafd9ad74d2fc620174c23aa48f9ce6201ce33c1b441630973af9509a9b723e",
+            "bytes": 6860,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/diagrams.md"
+          },
+          {
+            "path": "skills/taste-skill/references/effects-creative.md",
+            "relPath": "references/effects-creative.md",
+            "rawPath": "files/skills/taste-skill/references/effects-creative.md",
+            "sha256": "5d91932981577d300c8f1b2907811335777552eccb333b07c50ef5b1c000bbc9",
+            "bytes": 18582,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/effects-creative.md"
+          },
+          {
+            "path": "skills/taste-skill/references/effects-objects.md",
+            "relPath": "references/effects-objects.md",
+            "rawPath": "files/skills/taste-skill/references/effects-objects.md",
+            "sha256": "053eb08058dfa970cda3cb71ee469d14025fb86c4eb8d70b4a112ef47760c4cb",
+            "bytes": 23169,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/effects-objects.md"
+          },
+          {
+            "path": "skills/taste-skill/references/effects-usage.md",
+            "relPath": "references/effects-usage.md",
+            "rawPath": "files/skills/taste-skill/references/effects-usage.md",
+            "sha256": "4522bce7971e31e776c845b008b6f40997ab97a68d49cf2bb4493f72798a5342",
+            "bytes": 13591,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/effects-usage.md"
+          },
+          {
+            "path": "skills/taste-skill/references/gate.md",
+            "relPath": "references/gate.md",
+            "rawPath": "files/skills/taste-skill/references/gate.md",
+            "sha256": "14946f5ad6b4abdf6dad65a693b2eeb98912e8253b9c4f10da0840e4efafc651",
+            "bytes": 13183,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/gate.md"
+          },
+          {
+            "path": "skills/taste-skill/references/icons.md",
+            "relPath": "references/icons.md",
+            "rawPath": "files/skills/taste-skill/references/icons.md",
+            "sha256": "d385f027d63d488a27ae63bef8bcff2cb4358e74cb0ad7454e4e9da6a49f8381",
+            "bytes": 6758,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/icons.md"
+          },
+          {
+            "path": "skills/taste-skill/references/layout-v4.md",
+            "relPath": "references/layout-v4.md",
+            "rawPath": "files/skills/taste-skill/references/layout-v4.md",
+            "sha256": "6316217db46993977700cf4203cc29f96cad0d7bf3a97e877241b1be0901fd19",
+            "bytes": 23591,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/layout-v4.md"
+          },
+          {
+            "path": "skills/taste-skill/references/moments.md",
+            "relPath": "references/moments.md",
+            "rawPath": "files/skills/taste-skill/references/moments.md",
+            "sha256": "eee7b8e18aaa268ac6ea31b58d7444b164ff10b1cf0ccea93b02904b9a0dd9e7",
+            "bytes": 18173,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/moments.md"
+          },
+          {
+            "path": "skills/taste-skill/references/motion.md",
+            "relPath": "references/motion.md",
+            "rawPath": "files/skills/taste-skill/references/motion.md",
+            "sha256": "d7bc6fe01cab8a1c1e921309291828c68f875a25907317279842cf306391c373",
+            "bytes": 19242,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/motion.md"
+          },
+          {
+            "path": "skills/taste-skill/references/perf.md",
+            "relPath": "references/perf.md",
+            "rawPath": "files/skills/taste-skill/references/perf.md",
+            "sha256": "fcf55304221bd2b371ba3a80dd2e9efa1e176c104c1d28eac1dd266f804871c8",
+            "bytes": 5707,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/perf.md"
+          },
+          {
+            "path": "skills/taste-skill/references/photos.md",
+            "relPath": "references/photos.md",
+            "rawPath": "files/skills/taste-skill/references/photos.md",
+            "sha256": "b115cafc205ee20f19e6e90d061d24d31460966f1bd4315fb3434ca2d560c33e",
+            "bytes": 27704,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/photos.md"
+          },
+          {
+            "path": "skills/taste-skill/references/scenes.md",
+            "relPath": "references/scenes.md",
+            "rawPath": "files/skills/taste-skill/references/scenes.md",
+            "sha256": "3de1b89ecd2b9b9777b8b04f69c5e5a2fc0fb8dbff0f3feb06f2fe9e5b90599b",
+            "bytes": 8705,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/scenes.md"
+          },
+          {
+            "path": "skills/taste-skill/references/sections-library.md",
+            "relPath": "references/sections-library.md",
+            "rawPath": "files/skills/taste-skill/references/sections-library.md",
+            "sha256": "ce1c6bc27c41a3b49430a9ad3f06e02efd22471b869e4d3ea802a947ae6fb0c9",
+            "bytes": 66041,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/sections-library.md"
+          },
+          {
+            "path": "skills/taste-skill/references/sections.md",
+            "relPath": "references/sections.md",
+            "rawPath": "files/skills/taste-skill/references/sections.md",
+            "sha256": "999cb82dba04d205052725e93a240fcb59be1c1d7ab31129a191eb6f4ee31e89",
+            "bytes": 53916,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/sections.md"
+          },
+          {
+            "path": "skills/taste-skill/references/system.md",
+            "relPath": "references/system.md",
+            "rawPath": "files/skills/taste-skill/references/system.md",
+            "sha256": "f6bfbdb36b49c4584b4fd10ff24e9e97098bd93d09da3e08e8424500ee641d01",
+            "bytes": 16078,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/references/system.md"
+          },
+          {
+            "path": "skills/taste-skill/scripts/copy-lint.mjs",
+            "relPath": "scripts/copy-lint.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/copy-lint.mjs",
+            "sha256": "1d9238959378867f24fdc232279c8526fe985aa09435d36ad745c0573b646bdb",
+            "bytes": 41437,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/copy-lint.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/effects.mjs",
+            "relPath": "scripts/effects.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/effects.mjs",
+            "sha256": "65069543a7dd4b635357b757e32da4b48db855614ea74a6d123910b9c8a7be0a",
+            "bytes": 33361,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/effects.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/fx-gallery.template.html",
+            "relPath": "scripts/fx-gallery.template.html",
+            "rawPath": "files/skills/taste-skill/scripts/fx-gallery.template.html",
+            "sha256": "b84b2a632c0e5225bc23981e53e0383ab0ec51b772489df56927dc023ac32868",
+            "bytes": 87701,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/fx-gallery.template.html"
+          },
+          {
+            "path": "skills/taste-skill/scripts/fx-lab.template.html",
+            "relPath": "scripts/fx-lab.template.html",
+            "rawPath": "files/skills/taste-skill/scripts/fx-lab.template.html",
+            "sha256": "c356b0decc2d80c8f054b3fcefe19001954c6cdd5c0e8ba1be4636309457b802",
+            "bytes": 22567,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/fx-lab.template.html"
+          },
+          {
+            "path": "skills/taste-skill/scripts/gate.mjs",
+            "relPath": "scripts/gate.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/gate.mjs",
+            "sha256": "f5b9b70ea93dbbbff73e9df72259385573d37b97f2634f258bf5954ed993fd4c",
+            "bytes": 68364,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/gate.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/icons.mjs",
+            "relPath": "scripts/icons.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/icons.mjs",
+            "sha256": "b3ed816fb6c60a3746dade9283b0e5db93e0c08e8b532439f41250d0a148a359",
+            "bytes": 46035,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/icons.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/moments.mjs",
+            "relPath": "scripts/moments.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/moments.mjs",
+            "sha256": "0e4d0afb3a4a7ae75a353f76adf02c3b6ef5bbcbd25e53418a5c52d48a83e707",
+            "bytes": 42632,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/moments.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/perf.mjs",
+            "relPath": "scripts/perf.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/perf.mjs",
+            "sha256": "b17f9ebd37746c2526b03b331310c86ddfd9289db47f1e7cbbee29f50b59ed30",
+            "bytes": 34716,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/perf.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/photos.mjs",
+            "relPath": "scripts/photos.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/photos.mjs",
+            "sha256": "aa949f12c078c744af3180cdde8629fbab5a4594e77160acf30272326053b18e",
+            "bytes": 96474,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/photos.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/shoot.mjs",
+            "relPath": "scripts/shoot.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/shoot.mjs",
+            "sha256": "183cde0444a7a17310e157c031f565d36d9b704afd0c9ce7aadde05d933647fd",
+            "bytes": 40467,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/shoot.mjs"
+          },
+          {
+            "path": "skills/taste-skill/scripts/start.mjs",
+            "relPath": "scripts/start.mjs",
+            "rawPath": "files/skills/taste-skill/scripts/start.mjs",
+            "sha256": "0aae0d87b7b43bf5543d456bed4029c6986e835143a32c6b05c51d89035029ee",
+            "bytes": 32384,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/Leonxlnx/taste-skill/blob/main/skills/taste-skill/scripts/start.mjs"
+          }
+        ],
+        "skipped": [
+          {
+            "relPath": "assets/",
+            "reason": "binary-extension",
+            "count": 151,
+            "examples": [
+              "assets/components/fx-photo/meeting-room.jpg",
+              "assets/layout/img/photo-1068.jpg",
+              "assets/layout/img/photo-1081.jpg"
+            ]
+          },
+          {
+            "relPath": "assets/",
+            "reason": "over-bundle-cap",
+            "count": 1388,
+            "examples": [
+              "assets/layout/layout.js",
+              "assets/moments/index.json",
+              "assets/moments/lib.js"
+            ]
+          },
+          {
+            "relPath": "assets/",
+            "reason": "oversize",
+            "count": 3,
+            "examples": [
+              "assets/icons/demo.html",
+              "assets/icons/demo/icons-credits.json",
+              "assets/photos/photos.json"
+            ]
+          },
+          {
+            "relPath": "library/",
+            "reason": "over-bundle-cap",
+            "count": 2,
+            "examples": [
+              "library/palettes.json",
+              "library/type.json"
+            ]
+          },
+          {
+            "relPath": "scripts/",
+            "reason": "oversize",
+            "count": 1,
+            "examples": [
+              "scripts/consistency.mjs"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

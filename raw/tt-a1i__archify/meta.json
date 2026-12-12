@@ -2,8 +2,8 @@
   "fullName": "tt-a1i/archify",
   "htmlUrl": "https://github.com/tt-a1i/archify",
   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-  "stars": 108289,
-  "forks": 7496,
+  "stars": 108378,
+  "forks": 7500,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "archify-pr/SKILL.md",
@@ -45,7 +45,42 @@
       "sha256": "0c411bb740c54603ced5f35da2b3890cfbba278f342d78d1c4366ca96b03ed4f",
       "bytes": 7042,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md"
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify-pr/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "archify-pr/bin/archify-pr.mjs",
+            "relPath": "bin/archify-pr.mjs",
+            "rawPath": "files/archify-pr/bin/archify-pr.mjs",
+            "sha256": "b2d5f6549373fa59a3ca4da98ef10d9a37c8761dd0f330dd4c20a6a573d88546",
+            "bytes": 4356,
+            "executable": true,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify-pr/bin/archify-pr.mjs"
+          },
+          {
+            "path": "archify-pr/LICENSE",
+            "relPath": "LICENSE",
+            "rawPath": "files/archify-pr/LICENSE",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "bytes": 11358,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify-pr/LICENSE"
+          },
+          {
+            "path": "archify-pr/references/pr-workflow.md",
+            "relPath": "references/pr-workflow.md",
+            "rawPath": "files/archify-pr/references/pr-workflow.md",
+            "sha256": "dc671e0210f8bee9409c6453ab2b06ad80612753d1e4e4a0efe83fc85abcff5f",
+            "bytes": 13825,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify-pr/references/pr-workflow.md"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "archify/SKILL.md",
@@ -53,7 +88,1180 @@
       "sha256": "f3f2d1f3c8f08a8ec506d340279d1eeff58265fd248c5c7edf8a647b5431ef3f",
       "bytes": 26071,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md"
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "archify/assets/JetBrainsMono-OFL.txt",
+            "relPath": "assets/JetBrainsMono-OFL.txt",
+            "rawPath": "files/archify/assets/JetBrainsMono-OFL.txt",
+            "sha256": "c1ab7c666206842a02b35b30770dac0d7a10156ed401c9defc3f02a754d89e90",
+            "bytes": 4398,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/assets/JetBrainsMono-OFL.txt"
+          },
+          {
+            "path": "archify/bin/archify.mjs",
+            "relPath": "bin/archify.mjs",
+            "rawPath": "files/archify/bin/archify.mjs",
+            "sha256": "01ce5174ad07d5715376a5bc0facc81170417d623ef24ed97b22913de62bb4de",
+            "bytes": 13405,
+            "executable": true,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/archify.mjs"
+          },
+          {
+            "path": "archify/bin/cli/artifact-commands.mjs",
+            "relPath": "bin/cli/artifact-commands.mjs",
+            "rawPath": "files/archify/bin/cli/artifact-commands.mjs",
+            "sha256": "b099ceee02d9fe4ace1f66985020be2e1a28aa29968f9d085773a86888b46651",
+            "bytes": 26722,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/artifact-commands.mjs"
+          },
+          {
+            "path": "archify/bin/cli/browser-evidence.mjs",
+            "relPath": "bin/cli/browser-evidence.mjs",
+            "rawPath": "files/archify/bin/cli/browser-evidence.mjs",
+            "sha256": "700d05198a446cc933e815bd3d90f989eed512e7597767f905108d34a48be912",
+            "bytes": 6850,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/browser-evidence.mjs"
+          },
+          {
+            "path": "archify/bin/cli/compare-command.mjs",
+            "relPath": "bin/cli/compare-command.mjs",
+            "rawPath": "files/archify/bin/cli/compare-command.mjs",
+            "sha256": "c300ad4f1877505ffaf27476c10a64e20b5d3166e641e2605333b120dc8964d5",
+            "bytes": 43862,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/compare-command.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-command.mjs",
+            "relPath": "bin/cli/delivery-command.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-command.mjs",
+            "sha256": "66dc2bea4ce9f59c8cc5b15df5e4ae90723bfe086273539d2c09fbb92878a597",
+            "bytes": 40750,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-command.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-journal.mjs",
+            "relPath": "bin/cli/delivery-journal.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-journal.mjs",
+            "sha256": "bf2d077068215d658b21b16376d44c72f4fa62ff881111c0917cbf233de0f3e5",
+            "bytes": 13714,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-journal.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-ownership.mjs",
+            "relPath": "bin/cli/delivery-ownership.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-ownership.mjs",
+            "sha256": "2fef21e62b49f6f4dc0111c69ec3acf45e77d84958b7c5cf3ea940aef3fb5eff",
+            "bytes": 21734,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-ownership.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-paths.mjs",
+            "relPath": "bin/cli/delivery-paths.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-paths.mjs",
+            "sha256": "cc5d627b58d1222b06337c60652c9fb052002c82cecbbcf2f833c3c384b49392",
+            "bytes": 8395,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-paths.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-provenance.mjs",
+            "relPath": "bin/cli/delivery-provenance.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-provenance.mjs",
+            "sha256": "401015308e4c0bb5c781a5fdf45b5c9943b55d827168291e1c81448683bf0e6e",
+            "bytes": 31438,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-provenance.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-target-state.mjs",
+            "relPath": "bin/cli/delivery-target-state.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-target-state.mjs",
+            "sha256": "a039b425d4ab99c684a35a104c055de0aa20cb1bcbd35382a2eef7b163634c1b",
+            "bytes": 2111,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-target-state.mjs"
+          },
+          {
+            "path": "archify/bin/cli/delivery-transaction.mjs",
+            "relPath": "bin/cli/delivery-transaction.mjs",
+            "rawPath": "files/archify/bin/cli/delivery-transaction.mjs",
+            "sha256": "d2944210dc5f91b3a764117411a6811cd737dc28ee9b036703e818e9a78f941d",
+            "bytes": 36831,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/delivery-transaction.mjs"
+          },
+          {
+            "path": "archify/bin/cli/finalize-command.mjs",
+            "relPath": "bin/cli/finalize-command.mjs",
+            "rawPath": "files/archify/bin/cli/finalize-command.mjs",
+            "sha256": "2739be0ce5a493039b2169da26bc1b76d34fb125fdf883fcbc0dcce0e8c31057",
+            "bytes": 9053,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/finalize-command.mjs"
+          },
+          {
+            "path": "archify/bin/cli/maintenance-commands.mjs",
+            "relPath": "bin/cli/maintenance-commands.mjs",
+            "rawPath": "files/archify/bin/cli/maintenance-commands.mjs",
+            "sha256": "4b2c8aade9e74dc5f5da0b2a1640eb74549ef70a2610724aac56f4acd3ec083d",
+            "bytes": 29635,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/maintenance-commands.mjs"
+          },
+          {
+            "path": "archify/bin/cli/runtime.mjs",
+            "relPath": "bin/cli/runtime.mjs",
+            "rawPath": "files/archify/bin/cli/runtime.mjs",
+            "sha256": "ceebf62a906c3ffd85462b788ca1114985323ffd713a8fce4ff6c71d345b5669",
+            "bytes": 28362,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/runtime.mjs"
+          },
+          {
+            "path": "archify/bin/cli/staging.mjs",
+            "relPath": "bin/cli/staging.mjs",
+            "rawPath": "files/archify/bin/cli/staging.mjs",
+            "sha256": "37e644c866c0ad68eedf48702f07c5da704a16c47ca9dcadaca806dba96c4ddd",
+            "bytes": 7932,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/cli/staging.mjs"
+          },
+          {
+            "path": "archify/bin/delivery-update.mjs",
+            "relPath": "bin/delivery-update.mjs",
+            "rawPath": "files/archify/bin/delivery-update.mjs",
+            "sha256": "64068e8c8bc2d242a0e44ae8249552adc961d6858dd0067c39b0b9b1445842d8",
+            "bytes": 6364,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/delivery-update.mjs"
+          },
+          {
+            "path": "archify/bin/export-svg.mjs",
+            "relPath": "bin/export-svg.mjs",
+            "rawPath": "files/archify/bin/export-svg.mjs",
+            "sha256": "002c8f6cf361646cc2e1d781ee00e6d5e50e2f27f668a0d0227ade717975da71",
+            "bytes": 4669,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/export-svg.mjs"
+          },
+          {
+            "path": "archify/bin/finalize.mjs",
+            "relPath": "bin/finalize.mjs",
+            "rawPath": "files/archify/bin/finalize.mjs",
+            "sha256": "167c58680029939546cb258ecf8df40ffa586f2f538911f5dd48c5398726aad6",
+            "bytes": 71618,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/finalize.mjs"
+          },
+          {
+            "path": "archify/bin/open-artifact.mjs",
+            "relPath": "bin/open-artifact.mjs",
+            "rawPath": "files/archify/bin/open-artifact.mjs",
+            "sha256": "b0ab5f37c4f4556f76040dc862744afe9d4b65f319f35e1f9b505e0344b9c409",
+            "bytes": 4144,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/open-artifact.mjs"
+          },
+          {
+            "path": "archify/bin/preview.mjs",
+            "relPath": "bin/preview.mjs",
+            "rawPath": "files/archify/bin/preview.mjs",
+            "sha256": "1a4dbffc2a3611ed360b8fe0d33f510e20c3c62933aaf345379abe5bd5645f51",
+            "bytes": 36664,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/preview.mjs"
+          },
+          {
+            "path": "archify/bin/recover-output.mjs",
+            "relPath": "bin/recover-output.mjs",
+            "rawPath": "files/archify/bin/recover-output.mjs",
+            "sha256": "b3f7db21b3fc5341326207c1259aa787730120f42179eff50e481b0c6ad1e2d4",
+            "bytes": 1367,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/recover-output.mjs"
+          },
+          {
+            "path": "archify/bin/update-notice.mjs",
+            "relPath": "bin/update-notice.mjs",
+            "rawPath": "files/archify/bin/update-notice.mjs",
+            "sha256": "23bcdd6f68d69c76814edd69026df5ec142ed9fab12967ad35c70bc886179e66",
+            "bytes": 15978,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/update-notice.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-browser.mjs",
+            "relPath": "bin/visual-check-browser.mjs",
+            "rawPath": "files/archify/bin/visual-check-browser.mjs",
+            "sha256": "d886d64d7834c29e3f0eda62cd4796604b0188bce186853974123c7dab6d1527",
+            "bytes": 38334,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-browser.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-constants.mjs",
+            "relPath": "bin/visual-check-constants.mjs",
+            "rawPath": "files/archify/bin/visual-check-constants.mjs",
+            "sha256": "f420ae2b18ad3ad158b7589b96ad97a0218d232a6658e9a7fb045bd02825f2c0",
+            "bytes": 953,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-constants.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-diagnostics.mjs",
+            "relPath": "bin/visual-check-diagnostics.mjs",
+            "rawPath": "files/archify/bin/visual-check-diagnostics.mjs",
+            "sha256": "3f87e1b6780c085dac88d4fafb7c699a6cacc817efcb3a4896f6ee2064d3fa57",
+            "bytes": 349,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-diagnostics.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-failure.mjs",
+            "relPath": "bin/visual-check-failure.mjs",
+            "rawPath": "files/archify/bin/visual-check-failure.mjs",
+            "sha256": "8d0ca7c507325caaa9f933869b40d45758ce8c1b04c32f3b1c9353c1d77591e8",
+            "bytes": 8971,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-failure.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-metrics.mjs",
+            "relPath": "bin/visual-check-metrics.mjs",
+            "rawPath": "files/archify/bin/visual-check-metrics.mjs",
+            "sha256": "38eab875bf0d3384ca37fc6f59b29e39294872f9b7f4fc016fcbd7cb23586850",
+            "bytes": 13909,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-metrics.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-observation.mjs",
+            "relPath": "bin/visual-check-observation.mjs",
+            "rawPath": "files/archify/bin/visual-check-observation.mjs",
+            "sha256": "bf8011e68499c017332dc63869fa7847250258847db57b3035a42c767e8b3177",
+            "bytes": 21150,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-observation.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-paths.mjs",
+            "relPath": "bin/visual-check-paths.mjs",
+            "rawPath": "files/archify/bin/visual-check-paths.mjs",
+            "sha256": "f7a8342bf98714cf4c3e567d3972394caadd73b4553a7253b5e5c64f5044a5b8",
+            "bytes": 4077,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-paths.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-run.mjs",
+            "relPath": "bin/visual-check-run.mjs",
+            "rawPath": "files/archify/bin/visual-check-run.mjs",
+            "sha256": "3fd30959dc725256aff98df9d5cc538a0f81a3da0d9f46ded9c0b9ed23a00733",
+            "bytes": 17835,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-run.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-state.mjs",
+            "relPath": "bin/visual-check-state.mjs",
+            "rawPath": "files/archify/bin/visual-check-state.mjs",
+            "sha256": "2843949ba7bc794885433dead4e1bc54f2d7dfeb524e293657ace229fc9592f6",
+            "bytes": 6544,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-state.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check-transaction.mjs",
+            "relPath": "bin/visual-check-transaction.mjs",
+            "rawPath": "files/archify/bin/visual-check-transaction.mjs",
+            "sha256": "5eff9e2f51dc16901924c71b996b111e7eafad3188c1620a72c244ea3c61ef8e",
+            "bytes": 37726,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check-transaction.mjs"
+          },
+          {
+            "path": "archify/bin/visual-check.mjs",
+            "relPath": "bin/visual-check.mjs",
+            "rawPath": "files/archify/bin/visual-check.mjs",
+            "sha256": "aab2cac0790687c4301c1e541930c4ad4ab4017f62acdcb9740b8a2a7dce5958",
+            "bytes": 1273,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/bin/visual-check.mjs"
+          },
+          {
+            "path": "archify/examples/agent-run.lifecycle.json",
+            "relPath": "examples/agent-run.lifecycle.json",
+            "rawPath": "files/archify/examples/agent-run.lifecycle.json",
+            "sha256": "5ba36f5ce91ed428cb48b599e275424916d82b619b9a3231cbd1bbc3966fc54b",
+            "bytes": 3260,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/agent-run.lifecycle.json"
+          },
+          {
+            "path": "archify/examples/agent-tool-call.workflow.json",
+            "relPath": "examples/agent-tool-call.workflow.json",
+            "rawPath": "files/archify/examples/agent-tool-call.workflow.json",
+            "sha256": "d67965d50872c97e4ff3476271e645bf19fab6b3ab44e111bdb44b063e3aa36f",
+            "bytes": 4939,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/agent-tool-call.workflow.json"
+          },
+          {
+            "path": "archify/examples/archify-dev-activity.timeline.json",
+            "relPath": "examples/archify-dev-activity.timeline.json",
+            "rawPath": "files/archify/examples/archify-dev-activity.timeline.json",
+            "sha256": "e9c8d76528e8c38a68d9a8df2499c462f6b9633292ea43bf33350546ef2fd3a3",
+            "bytes": 4460,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/archify-dev-activity.timeline.json"
+          },
+          {
+            "path": "archify/examples/archify-repository.tree.json",
+            "relPath": "examples/archify-repository.tree.json",
+            "rawPath": "files/archify/examples/archify-repository.tree.json",
+            "sha256": "970617ee844ecfb1bb792c677aa8b85688abfd2cf8ab2365dc03ea9e26e6b9c7",
+            "bytes": 4368,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/archify-repository.tree.json"
+          },
+          {
+            "path": "archify/examples/async-job-roundtrip.sequence.json",
+            "relPath": "examples/async-job-roundtrip.sequence.json",
+            "rawPath": "files/archify/examples/async-job-roundtrip.sequence.json",
+            "sha256": "b8c6c52f1763ede2933c77deb8da59b3e06917bc41d27e66df896136456b859a",
+            "bytes": 3766,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/async-job-roundtrip.sequence.json"
+          },
+          {
+            "path": "archify/examples/brand-aware-delivery.architecture.json",
+            "relPath": "examples/brand-aware-delivery.architecture.json",
+            "rawPath": "files/archify/examples/brand-aware-delivery.architecture.json",
+            "sha256": "211c126ebdc5f0124617b1067cecfb858143a1a18fd10621d01f5765c7de3b5d",
+            "bytes": 2789,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/brand-aware-delivery.architecture.json"
+          },
+          {
+            "path": "archify/examples/cache-miss-request.sequence.json",
+            "relPath": "examples/cache-miss-request.sequence.json",
+            "rawPath": "files/archify/examples/cache-miss-request.sequence.json",
+            "sha256": "f8486daa803fff6c295cecca4604c561fbbf9acb2e83326022b5a87639e8afe6",
+            "bytes": 3805,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/cache-miss-request.sequence.json"
+          },
+          {
+            "path": "archify/examples/checkout-ledger.architecture.json",
+            "relPath": "examples/checkout-ledger.architecture.json",
+            "rawPath": "files/archify/examples/checkout-ledger.architecture.json",
+            "sha256": "0ecd853d606774f938e61d29facd37dac3de72c67f37551acd4bd03be6c06a15",
+            "bytes": 2216,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-ledger.architecture.json"
+          },
+          {
+            "path": "archify/examples/checkout-ledger.erd.json",
+            "relPath": "examples/checkout-ledger.erd.json",
+            "rawPath": "files/archify/examples/checkout-ledger.erd.json",
+            "sha256": "d67564c63064aa8f6db873c1d52fc26334fedc3f2b449d8abde47057f2115732",
+            "bytes": 3078,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-ledger.erd.json"
+          },
+          {
+            "path": "archify/examples/checkout-ledger.pr-pack.json",
+            "relPath": "examples/checkout-ledger.pr-pack.json",
+            "rawPath": "files/archify/examples/checkout-ledger.pr-pack.json",
+            "sha256": "6a1b1e6eb056bcba23c6f9bc9ccfc3a959d6577e874e8d1a185ff38a4f23f8ca",
+            "bytes": 2045,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-ledger.pr-pack.json"
+          },
+          {
+            "path": "archify/examples/checkout-ledger.sequence.json",
+            "relPath": "examples/checkout-ledger.sequence.json",
+            "rawPath": "files/archify/examples/checkout-ledger.sequence.json",
+            "sha256": "7c0476b170341a64defb3d00c7b8a0b4469cc23fa01fa0c1536b4beb3ccab025",
+            "bytes": 1992,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-ledger.sequence.json"
+          },
+          {
+            "path": "archify/examples/checkout-platform.base.architecture.json",
+            "relPath": "examples/checkout-platform.base.architecture.json",
+            "rawPath": "files/archify/examples/checkout-platform.base.architecture.json",
+            "sha256": "81d55a2e86fc39f6473b32dfba986a12d3b7a705a95821844865b1dc831c9fe7",
+            "bytes": 2279,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-platform.base.architecture.json"
+          },
+          {
+            "path": "archify/examples/checkout-platform.head.architecture.json",
+            "relPath": "examples/checkout-platform.head.architecture.json",
+            "rawPath": "files/archify/examples/checkout-platform.head.architecture.json",
+            "sha256": "eb4ae056035dd3316414a5d7f6599525107b5d1af7bedbd905460ade77daf5c6",
+            "bytes": 2413,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-platform.head.architecture.json"
+          },
+          {
+            "path": "archify/examples/checkout-request.waterfall.json",
+            "relPath": "examples/checkout-request.waterfall.json",
+            "rawPath": "files/archify/examples/checkout-request.waterfall.json",
+            "sha256": "55a5f74699a0f0e44018a4a000556d43c90430b95f39accac6141af8318b5133",
+            "bytes": 1209,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/checkout-request.waterfall.json"
+          },
+          {
+            "path": "archify/examples/delivery.explainer.json",
+            "relPath": "examples/delivery.explainer.json",
+            "rawPath": "files/archify/examples/delivery.explainer.json",
+            "sha256": "188cf8777816ac034dd5a92b04bf427b0f1a8dbfa0956ae072b2d4091427806c",
+            "bytes": 4570,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/delivery.explainer.json"
+          },
+          {
+            "path": "archify/examples/deployment-release.lifecycle.json",
+            "relPath": "examples/deployment-release.lifecycle.json",
+            "rawPath": "files/archify/examples/deployment-release.lifecycle.json",
+            "sha256": "e3dc105d03c1c9881160006cdace23cb5d8533803e337caf0ec287c64e775275",
+            "bytes": 4155,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/deployment-release.lifecycle.json"
+          },
+          {
+            "path": "archify/examples/drilldown-api.dataflow.json",
+            "relPath": "examples/drilldown-api.dataflow.json",
+            "rawPath": "files/archify/examples/drilldown-api.dataflow.json",
+            "sha256": "689d0db8ad9d88d5b60547932e78d55a12f40bbae1e3b92e67018a3eaf03ffe4",
+            "bytes": 1601,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/drilldown-api.dataflow.json"
+          },
+          {
+            "path": "archify/examples/drilldown-api.sequence.json",
+            "relPath": "examples/drilldown-api.sequence.json",
+            "rawPath": "files/archify/examples/drilldown-api.sequence.json",
+            "sha256": "c0c42fc5b52bfa3394b0a27a7873010cf31fb01319c92a6c85cfb813552fec14",
+            "bytes": 1482,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/drilldown-api.sequence.json"
+          },
+          {
+            "path": "archify/examples/drilldown-integrations.architecture.json",
+            "relPath": "examples/drilldown-integrations.architecture.json",
+            "rawPath": "files/archify/examples/drilldown-integrations.architecture.json",
+            "sha256": "8eabbdfd8d32d2da7ddd1e6ba68c77914b8b8a2dae3d067883c8813b31e2ceda",
+            "bytes": 1734,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/drilldown-integrations.architecture.json"
+          },
+          {
+            "path": "archify/examples/drilldown-overview.architecture.json",
+            "relPath": "examples/drilldown-overview.architecture.json",
+            "rawPath": "files/archify/examples/drilldown-overview.architecture.json",
+            "sha256": "28085024c4dff0c72ee7e71b4995ccf6ba6cf30b75a775d8f9bcb58e547ed413",
+            "bytes": 1668,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/drilldown-overview.architecture.json"
+          },
+          {
+            "path": "archify/examples/drilldown-platform.architecture.json",
+            "relPath": "examples/drilldown-platform.architecture.json",
+            "rawPath": "files/archify/examples/drilldown-platform.architecture.json",
+            "sha256": "fb7a22436cb5193d651d2f1de0e963ea523d68d5921c33f2d7621baec6f585da",
+            "bytes": 1720,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/drilldown-platform.architecture.json"
+          },
+          {
+            "path": "archify/examples/event-stream.dataflow.json",
+            "relPath": "examples/event-stream.dataflow.json",
+            "rawPath": "files/archify/examples/event-stream.dataflow.json",
+            "sha256": "801a28b8a4f592295e05d963ffb5dde842784e3eeb2e4ec1652b9f3be52c527f",
+            "bytes": 4907,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/event-stream.dataflow.json"
+          },
+          {
+            "path": "archify/examples/example-rebuild.waterfall.json",
+            "relPath": "examples/example-rebuild.waterfall.json",
+            "rawPath": "files/archify/examples/example-rebuild.waterfall.json",
+            "sha256": "77d610013a5aab031df739c207b66ebc26e1740371b51da06956ecf06b5e9929",
+            "bytes": 4617,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/example-rebuild.waterfall.json"
+          },
+          {
+            "path": "archify/examples/holiday-planning.workflow.json",
+            "relPath": "examples/holiday-planning.workflow.json",
+            "rawPath": "files/archify/examples/holiday-planning.workflow.json",
+            "sha256": "b98354f921ca45842fed235db09fd4f19d94adc16865876f438c0d699d05e1ea",
+            "bytes": 3019,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/holiday-planning.workflow.json"
+          },
+          {
+            "path": "archify/examples/incident-response.workflow.json",
+            "relPath": "examples/incident-response.workflow.json",
+            "rawPath": "files/archify/examples/incident-response.workflow.json",
+            "sha256": "630be98449925d2716ecb8439f404b2bff5fe65ba905b0ad0baea6d96890c526",
+            "bytes": 4723,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/incident-response.workflow.json"
+          },
+          {
+            "path": "archify/examples/locales/de.json",
+            "relPath": "examples/locales/de.json",
+            "rawPath": "files/archify/examples/locales/de.json",
+            "sha256": "328a9cefe36814ae3e9cd6fec41453ba05d2de454f4a8dc60d0de74070bda086",
+            "bytes": 30354,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/locales/de.json"
+          },
+          {
+            "path": "archify/examples/locales/fr.json",
+            "relPath": "examples/locales/fr.json",
+            "rawPath": "files/archify/examples/locales/fr.json",
+            "sha256": "8d0e34ed74c5f67e0c3e5c3479eb6456213c3e7b8c2f5af872af69c8007ffd2d",
+            "bytes": 32377,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/locales/fr.json"
+          },
+          {
+            "path": "archify/examples/locales/fr.partial.json",
+            "relPath": "examples/locales/fr.partial.json",
+            "rawPath": "files/archify/examples/locales/fr.partial.json",
+            "sha256": "8958a8354ffccce2ce63ac21b3f8a0f131086f532832445a3fe7feff02200397",
+            "bytes": 959,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/locales/fr.partial.json"
+          },
+          {
+            "path": "archify/examples/locales/it.json",
+            "relPath": "examples/locales/it.json",
+            "rawPath": "files/archify/examples/locales/it.json",
+            "sha256": "e88591e5f62a8e71a969c934bbec0e05520eb686fc2b31c71a6408a53e64f9a7",
+            "bytes": 30656,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/locales/it.json"
+          },
+          {
+            "path": "archify/examples/locales/ja.json",
+            "relPath": "examples/locales/ja.json",
+            "rawPath": "files/archify/examples/locales/ja.json",
+            "sha256": "3c655454c9993479b3bc6532ec3428f3d0d2c232ee30fd3bf270ac40141a015c",
+            "bytes": 34522,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/locales/ja.json"
+          },
+          {
+            "path": "archify/examples/locales/pt.json",
+            "relPath": "examples/locales/pt.json",
+            "rawPath": "files/archify/examples/locales/pt.json",
+            "sha256": "7697fa11c95cbe0bedb833caab4fb5efac617c15cf65f7d290e20eadd709ee91",
+            "bytes": 30344,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/locales/pt.json"
+          },
+          {
+            "path": "archify/examples/orders.erd.json",
+            "relPath": "examples/orders.erd.json",
+            "rawPath": "files/archify/examples/orders.erd.json",
+            "sha256": "1777a374647084466f4d7ce3a968004be6ab70ac9cf82459b96bed7c556cdfdd",
+            "bytes": 7321,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/orders.erd.json"
+          },
+          {
+            "path": "archify/examples/payment-incident.timeline.json",
+            "relPath": "examples/payment-incident.timeline.json",
+            "rawPath": "files/archify/examples/payment-incident.timeline.json",
+            "sha256": "c1f535b3cc915ddd47ecd7df4e3ef02c441c8c3191daced5cf4422cff8dec95f",
+            "bytes": 1445,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/payment-incident.timeline.json"
+          },
+          {
+            "path": "archify/examples/payment-platform.tree.json",
+            "relPath": "examples/payment-platform.tree.json",
+            "rawPath": "files/archify/examples/payment-platform.tree.json",
+            "sha256": "1e99f37b3845d67fa97c9a2ff33109981c23bfdb0d03ba05b7d92944dcdfc61f",
+            "bytes": 1214,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/payment-platform.tree.json"
+          },
+          {
+            "path": "archify/examples/payment-processors.class.json",
+            "relPath": "examples/payment-processors.class.json",
+            "rawPath": "files/archify/examples/payment-processors.class.json",
+            "sha256": "98742b997db4782981460e8110e5fba899d8500c92c086aa867c5c62c3b89222",
+            "bytes": 7321,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/payment-processors.class.json"
+          },
+          {
+            "path": "archify/examples/payments.class.json",
+            "relPath": "examples/payments.class.json",
+            "rawPath": "files/archify/examples/payments.class.json",
+            "sha256": "afba837f97a041e14687cbe8893523232c4afad7afd922d9b128606d1b3f12c8",
+            "bytes": 2828,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/payments.class.json"
+          },
+          {
+            "path": "archify/examples/product-analytics.dataflow.json",
+            "relPath": "examples/product-analytics.dataflow.json",
+            "rawPath": "files/archify/examples/product-analytics.dataflow.json",
+            "sha256": "87fc96f3e821e1700e886a3b2cf14ca2e2afd190419f93f4d3bffce8d71647ea",
+            "bytes": 5001,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/product-analytics.dataflow.json"
+          },
+          {
+            "path": "archify/examples/production-deployment.architecture.json",
+            "relPath": "examples/production-deployment.architecture.json",
+            "rawPath": "files/archify/examples/production-deployment.architecture.json",
+            "sha256": "610a5614667e8f108bdcf1769c9d7af5c3ce0fb62be3ea50550b10eb752e4bda",
+            "bytes": 4734,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/production-deployment.architecture.json"
+          },
+          {
+            "path": "archify/examples/release-delivery.workflow.json",
+            "relPath": "examples/release-delivery.workflow.json",
+            "rawPath": "files/archify/examples/release-delivery.workflow.json",
+            "sha256": "dbd5c174af66296caec372e7214cf4df7158b50a563508e16826b95ab8d1cd6c",
+            "bytes": 4510,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/release-delivery.workflow.json"
+          },
+          {
+            "path": "archify/examples/subscription-billing.erd.json",
+            "relPath": "examples/subscription-billing.erd.json",
+            "rawPath": "files/archify/examples/subscription-billing.erd.json",
+            "sha256": "89945699d92b9cc0ab91263cf38a07c350867d260eacd5d8ba1dc835fe2d22ed",
+            "bytes": 11817,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/subscription-billing.erd.json"
+          },
+          {
+            "path": "archify/examples/web-app.architecture.json",
+            "relPath": "examples/web-app.architecture.json",
+            "rawPath": "files/archify/examples/web-app.architecture.json",
+            "sha256": "490b72be25ad2377ae1285b74eb411b0e7e83bc9d037210443d10e5c615d6b52",
+            "bytes": 3135,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/examples/web-app.architecture.json"
+          },
+          {
+            "path": "archify/LICENSE",
+            "relPath": "LICENSE",
+            "rawPath": "files/archify/LICENSE",
+            "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+            "bytes": 11358,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/LICENSE"
+          },
+          {
+            "path": "archify/LICENSE-MIT",
+            "relPath": "LICENSE-MIT",
+            "rawPath": "files/archify/LICENSE-MIT",
+            "sha256": "b799ab081703e7821ae5096d2c1abdf14bbdc75e8ea1c4045998c36ed6db9706",
+            "bytes": 1102,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/LICENSE-MIT"
+          },
+          {
+            "path": "archify/modules/code-analysis/docs/USAGE.md",
+            "relPath": "modules/code-analysis/docs/USAGE.md",
+            "rawPath": "files/archify/modules/code-analysis/docs/USAGE.md",
+            "sha256": "23b9038ff0babf36b79aefd0dc0696848cc661aaf0f372cf61b374b4c315eb6d",
+            "bytes": 64414,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/modules/code-analysis/docs/USAGE.md"
+          },
+          {
+            "path": "archify/NOTICE",
+            "relPath": "NOTICE",
+            "rawPath": "files/archify/NOTICE",
+            "sha256": "4c88357b600f24214bd6d12ee70e37d66a160c6069bba2aec2d35486f6ff1a3a",
+            "bytes": 1340,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/NOTICE"
+          },
+          {
+            "path": "archify/package-lock.json",
+            "relPath": "package-lock.json",
+            "rawPath": "files/archify/package-lock.json",
+            "sha256": "855d4c7604d0fb1f3ca545b3f2fe44789392871a43a20c3fcff6d4fcf61c2841",
+            "bytes": 3232,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/package-lock.json"
+          },
+          {
+            "path": "archify/package.json",
+            "relPath": "package.json",
+            "rawPath": "files/archify/package.json",
+            "sha256": "7c682a544daf2ebc2eecf97dff369246ec18a22ac8edc5bac1941381d37c91ae",
+            "bytes": 1662,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/package.json"
+          },
+          {
+            "path": "archify/references/architecture-layout-repair.md",
+            "relPath": "references/architecture-layout-repair.md",
+            "rawPath": "files/archify/references/architecture-layout-repair.md",
+            "sha256": "dc1811a145d5749ce17628b19a805ac922f4f2e047b7e562718f58f9c7bcf0de",
+            "bytes": 5197,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/architecture-layout-repair.md"
+          },
+          {
+            "path": "archify/references/authoring-contract.md",
+            "relPath": "references/authoring-contract.md",
+            "rawPath": "files/archify/references/authoring-contract.md",
+            "sha256": "a005af4e5f87d9fc3556e76a7ffed1232b2e0222e4bc9f03500ba9760e8c6201",
+            "bytes": 45219,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/authoring-contract.md"
+          },
+          {
+            "path": "archify/references/authoring-defaults.md",
+            "relPath": "references/authoring-defaults.md",
+            "rawPath": "files/archify/references/authoring-defaults.md",
+            "sha256": "78be8e845884fb153db5202041b565417fae7b5c0e078892586d0671ec99f91e",
+            "bytes": 15000,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/authoring-defaults.md"
+          },
+          {
+            "path": "archify/references/brand-marks.md",
+            "relPath": "references/brand-marks.md",
+            "rawPath": "files/archify/references/brand-marks.md",
+            "sha256": "c8028168428fbf77e8cd02d0cf3b2b7357c2f2b95dbe7d3169e93e8518697955",
+            "bytes": 7730,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/brand-marks.md"
+          },
+          {
+            "path": "archify/references/delivery-contract.md",
+            "relPath": "references/delivery-contract.md",
+            "rawPath": "files/archify/references/delivery-contract.md",
+            "sha256": "3f860e2b33eb6e0b0233a3aa7b87ea70e9b6a3c1d56746c52f0a00a1ee394d25",
+            "bytes": 56926,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/delivery-contract.md"
+          },
+          {
+            "path": "archify/references/explainer-authoring.md",
+            "relPath": "references/explainer-authoring.md",
+            "rawPath": "files/archify/references/explainer-authoring.md",
+            "sha256": "f038af202956257f5723b445c5beb945163d1c227c2c856668d3669c78cd2919",
+            "bytes": 25043,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/explainer-authoring.md"
+          },
+          {
+            "path": "archify/references/pr-review.md",
+            "relPath": "references/pr-review.md",
+            "rawPath": "files/archify/references/pr-review.md",
+            "sha256": "a5475b707472af6bb08b99631220ee4c76207be7841a295d9caffd3a8deecd80",
+            "bytes": 14427,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/pr-review.md"
+          },
+          {
+            "path": "archify/references/repository-authoring.md",
+            "relPath": "references/repository-authoring.md",
+            "rawPath": "files/archify/references/repository-authoring.md",
+            "sha256": "5b8d1fb14f941928f555828efda86d0a2ff78b4247d08b08216afa805070c8e9",
+            "bytes": 11564,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/repository-authoring.md"
+          },
+          {
+            "path": "archify/references/story-authoring.md",
+            "relPath": "references/story-authoring.md",
+            "rawPath": "files/archify/references/story-authoring.md",
+            "sha256": "5c64104efb79c146d5668b9cc3c8333fc1b7fc965549b521eb983d6397483eed",
+            "bytes": 8562,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/story-authoring.md"
+          },
+          {
+            "path": "archify/references/update-awareness.md",
+            "relPath": "references/update-awareness.md",
+            "rawPath": "files/archify/references/update-awareness.md",
+            "sha256": "d390932afd6b80c38185bac182981b74b5bb4a571aad6fb1323f924b660141de",
+            "bytes": 3004,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/update-awareness.md"
+          },
+          {
+            "path": "archify/references/viewer-runtime.md",
+            "relPath": "references/viewer-runtime.md",
+            "rawPath": "files/archify/references/viewer-runtime.md",
+            "sha256": "229e729444321e1ee2ecee54833b3ede90c1ad66315123fbbfdb08ab47742bba",
+            "bytes": 6239,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/references/viewer-runtime.md"
+          },
+          {
+            "path": "archify/scripts/check-render-output.mjs",
+            "relPath": "scripts/check-render-output.mjs",
+            "rawPath": "files/archify/scripts/check-render-output.mjs",
+            "sha256": "0072241c21bdcdfbf39452d17d3bd79595296cad84b2391e41256a3830cddd0d",
+            "bytes": 90524,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/check-render-output.mjs"
+          },
+          {
+            "path": "archify/scripts/check-update.mjs",
+            "relPath": "scripts/check-update.mjs",
+            "rawPath": "files/archify/scripts/check-update.mjs",
+            "sha256": "15e356135d440bd0afc35526365aadef562c33ece4d1cf02f2f74d5d48f8dbc0",
+            "bytes": 61231,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/check-update.mjs"
+          },
+          {
+            "path": "archify/scripts/delivery-update-child.mjs",
+            "relPath": "scripts/delivery-update-child.mjs",
+            "rawPath": "files/archify/scripts/delivery-update-child.mjs",
+            "sha256": "3b20449f9eb44e8f86ac0f2cc5c0d60d9f962bac7d29a17f96ce3e53fb942165",
+            "bytes": 3212,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/delivery-update-child.mjs"
+          },
+          {
+            "path": "archify/scripts/generate-brand-marks.mjs",
+            "relPath": "scripts/generate-brand-marks.mjs",
+            "rawPath": "files/archify/scripts/generate-brand-marks.mjs",
+            "sha256": "0434c31903b831382a91e85a329bcbcb39b32f29c656273a273f896b3b0a42e7",
+            "bytes": 5136,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/generate-brand-marks.mjs"
+          },
+          {
+            "path": "archify/scripts/generate-validators.mjs",
+            "relPath": "scripts/generate-validators.mjs",
+            "rawPath": "files/archify/scripts/generate-validators.mjs",
+            "sha256": "d7100787d8647a2b507857d4b670a39ef9e2aa901bb6323e23c00c4f2b2e2b26",
+            "bytes": 4389,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/generate-validators.mjs"
+          },
+          {
+            "path": "archify/scripts/render-examples.mjs",
+            "relPath": "scripts/render-examples.mjs",
+            "rawPath": "files/archify/scripts/render-examples.mjs",
+            "sha256": "9b5db7264c44bfd848bd9fd73dc5efd4830e91a92caceae71723cd36b5a0351d",
+            "bytes": 2522,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/render-examples.mjs"
+          },
+          {
+            "path": "archify/scripts/update-contract.mjs",
+            "relPath": "scripts/update-contract.mjs",
+            "rawPath": "files/archify/scripts/update-contract.mjs",
+            "sha256": "7ef4ec47653768207c5703dc242df57553467c1a5fe4254046661b1d1af8ba9c",
+            "bytes": 6812,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/scripts/update-contract.mjs"
+          },
+          {
+            "path": "archify/skill-release.json",
+            "relPath": "skill-release.json",
+            "rawPath": "files/archify/skill-release.json",
+            "sha256": "55d829692fef8af37ed273d8dc9ef06f0405738a088ae090fd9b7f4bf5667aa8",
+            "bytes": 246,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/archify/skill-release.json"
+          }
+        ],
+        "skipped": [
+          {
+            "relPath": "(top-level files)",
+            "reason": "over-bundle-cap",
+            "count": 1,
+            "examples": [
+              "THIRD_PARTY_NOTICES.md"
+            ]
+          },
+          {
+            "relPath": "assets/template.html",
+            "reason": "oversize",
+            "bytes": 888103
+          },
+          {
+            "relPath": "brand-marks/",
+            "reason": "over-bundle-cap",
+            "count": 2,
+            "examples": [
+              "brand-marks/catalog.json",
+              "brand-marks/README.md"
+            ]
+          },
+          {
+            "relPath": "delta/",
+            "reason": "over-bundle-cap",
+            "count": 1,
+            "examples": [
+              "delta/architecture-delta.mjs"
+            ]
+          },
+          {
+            "relPath": "explainer/",
+            "reason": "over-bundle-cap",
+            "count": 18,
+            "examples": [
+              "explainer/browser-check.mjs",
+              "explainer/charts.mjs",
+              "explainer/check.mjs"
+            ]
+          },
+          {
+            "relPath": "explainer/vendor/",
+            "reason": "excluded-directory",
+            "count": 23
+          },
+          {
+            "relPath": "locales/",
+            "reason": "over-bundle-cap",
+            "count": 10,
+            "examples": [
+              "locales/ar.json",
+              "locales/en.json",
+              "locales/es.json"
+            ]
+          },
+          {
+            "relPath": "migrations/",
+            "reason": "over-bundle-cap",
+            "count": 1,
+            "examples": [
+              "migrations/workflow-v2.mjs"
+            ]
+          },
+          {
+            "relPath": "modules/",
+            "reason": "hidden-file",
+            "count": 3,
+            "examples": [
+              "modules/code-analysis/.gitattributes",
+              "modules/code-analysis/.gitignore",
+              "modules/code-analysis/extract/rust/.gitignore"
+            ]
+          },
+          {
+            "relPath": "modules/",
+            "reason": "over-bundle-cap",
+            "count": 336,
+            "examples": [
+              "modules/code-analysis/ARCHITECTURE.md",
+              "modules/code-analysis/LICENSE",
+              "modules/code-analysis/NOTICE"
+            ]
+          },
+          {
+            "relPath": "modules/",
+            "reason": "oversize",
+            "count": 1,
+            "examples": [
+              "modules/code-analysis/extract/py/analyze.mjs"
+            ]
+          },
+          {
+            "relPath": "modules/code-analysis/import/vendor/",
+            "reason": "excluded-directory",
+            "count": 4
+          },
+          {
+            "relPath": "modules/code-analysis/overlay/vendor/",
+            "reason": "excluded-directory",
+            "count": 2
+          },
+          {
+            "relPath": "modules/code-analysis/vendor/",
+            "reason": "excluded-directory",
+            "count": 3
+          },
+          {
+            "relPath": "pr/",
+            "reason": "over-bundle-cap",
+            "count": 11,
+            "examples": [
+              "pr/attach-common.mjs",
+              "pr/attach-gitlab.mjs",
+              "pr/attach.mjs"
+            ]
+          },
+          {
+            "relPath": "recipes/",
+            "reason": "over-bundle-cap",
+            "count": 1,
+            "examples": [
+              "recipes/scenarios.mjs"
+            ]
+          },
+          {
+            "relPath": "renderers/",
+            "reason": "over-bundle-cap",
+            "count": 109,
+            "examples": [
+              "renderers/architecture/architecture-boundaries.mjs",
+              "renderers/architecture/architecture-compiler.mjs",
+              "renderers/architecture/architecture-composition.mjs"
+            ]
+          },
+          {
+            "relPath": "renderers/",
+            "reason": "oversize",
+            "count": 1,
+            "examples": [
+              "renderers/shared/generated-validators.mjs"
+            ]
+          },
+          {
+            "relPath": "schemas/",
+            "reason": "over-bundle-cap",
+            "count": 15,
+            "examples": [
+              "schemas/architecture.schema.json",
+              "schemas/class.schema.json",
+              "schemas/common.schema.json"
+            ]
+          },
+          {
+            "relPath": "story/",
+            "reason": "over-bundle-cap",
+            "count": 23,
+            "examples": [
+              "story/brand.svg",
+              "story/choreography-plan.mjs",
+              "story/cli.mjs"
+            ]
+          },
+          {
+            "relPath": "story/vendor/",
+            "reason": "excluded-directory",
+            "count": 4
+          }
+        ]
+      }
     },
     {
       "path": ".agents/skills/archify-review/SKILL.md",
@@ -61,7 +1269,11 @@
       "sha256": "8fee3d26c1f3d412cd1b59a7a707399f9824d4496a365efe7678f954e32ab291",
       "bytes": 1843,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-review/SKILL.md"
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-review/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/archify-tuning/SKILL.md",
@@ -69,7 +1281,92 @@
       "sha256": "a9dd29b0c3170ce080802cb542d28c79b71fc73b9e2ed5e9461db8a9bcbdaaac",
       "bytes": 9148,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md"
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/archify-tuning/references/experiment-design.md",
+            "relPath": "references/experiment-design.md",
+            "rawPath": "files/.agents/skills/archify-tuning/references/experiment-design.md",
+            "sha256": "d6e12dd05f9a7adb6f401b968cc859e5c7d7362b708496d751f0bf4203227067",
+            "bytes": 4163,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/references/experiment-design.md"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/references/trace-export.md",
+            "relPath": "references/trace-export.md",
+            "rawPath": "files/.agents/skills/archify-tuning/references/trace-export.md",
+            "sha256": "9d3e903b01a724d45b8b0c36e54b9a2d401afbb229aac8a1f6e1d60b2cbde28b",
+            "bytes": 2208,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/references/trace-export.md"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/references/trace-signals.md",
+            "relPath": "references/trace-signals.md",
+            "rawPath": "files/.agents/skills/archify-tuning/references/trace-signals.md",
+            "sha256": "67cf8c90633ebfc51dedc7f8cf7b147a88cb64bd6cb78bae51c63704c434f364",
+            "bytes": 4915,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/references/trace-signals.md"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/scripts/collect.mjs",
+            "relPath": "scripts/collect.mjs",
+            "rawPath": "files/.agents/skills/archify-tuning/scripts/collect.mjs",
+            "sha256": "817a090f9a331b3e514a2eb0c9ec8c63320f5712103599fe4ec2f99b97002864",
+            "bytes": 13481,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/scripts/collect.mjs"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/scripts/lib.mjs",
+            "relPath": "scripts/lib.mjs",
+            "rawPath": "files/.agents/skills/archify-tuning/scripts/lib.mjs",
+            "sha256": "79aeefdf13ec6005f26ccb5b0595dde355822fee151e56a748561ff3bdc1ca06",
+            "bytes": 7957,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/scripts/lib.mjs"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/scripts/replay.mjs",
+            "relPath": "scripts/replay.mjs",
+            "rawPath": "files/.agents/skills/archify-tuning/scripts/replay.mjs",
+            "sha256": "0cfcae6548cf6957ce7045d2a2e225dd4667ee4bdb2493b51bcc7d86123f1e25",
+            "bytes": 6356,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/scripts/replay.mjs"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/scripts/round.mjs",
+            "relPath": "scripts/round.mjs",
+            "rawPath": "files/.agents/skills/archify-tuning/scripts/round.mjs",
+            "sha256": "8832c8f44d26e847858cfe9fdc621ec456e8e866d847e863132f58e2a4ecfb1b",
+            "bytes": 4585,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/scripts/round.mjs"
+          },
+          {
+            "path": ".agents/skills/archify-tuning/scripts/shots.mjs",
+            "relPath": "scripts/shots.mjs",
+            "rawPath": "files/.agents/skills/archify-tuning/scripts/shots.mjs",
+            "sha256": "e5d430834842c9ecbf1dc12b7f99b9f920ea358a07272897f5c6bb58a70b235e",
+            "bytes": 5741,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/scripts/shots.mjs"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": ".agents/skills/simplify-codebase/SKILL.md",
@@ -77,7 +1374,82 @@
       "sha256": "22bde2ab929b077da49000fb5a2479ed3fd8cb74d4e6d904c01d65efafb936fa",
       "bytes": 6935,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/SKILL.md"
+      "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/simplify-codebase/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/simplify-codebase/agents/openai.yaml",
+            "sha256": "8030ed170fdb45b11cc4680ed02268bf93e1fa236975738db69d84bb83e7508c",
+            "bytes": 301,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/simplify-codebase/LICENSE",
+            "relPath": "LICENSE",
+            "rawPath": "files/.agents/skills/simplify-codebase/LICENSE",
+            "sha256": "fa5adbb22e6cbe08103f365a3418d1ede2490432e8d6c8769118f326b47dfc30",
+            "bytes": 1087,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/LICENSE"
+          },
+          {
+            "path": ".agents/skills/simplify-codebase/references/boundaries-and-lifecycle.md",
+            "relPath": "references/boundaries-and-lifecycle.md",
+            "rawPath": "files/.agents/skills/simplify-codebase/references/boundaries-and-lifecycle.md",
+            "sha256": "30011698b4af8be19e3dc6a43d06797626c302f81363cbd148cc23d7db77605f",
+            "bytes": 3651,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/references/boundaries-and-lifecycle.md"
+          },
+          {
+            "path": ".agents/skills/simplify-codebase/references/decision-records.md",
+            "relPath": "references/decision-records.md",
+            "rawPath": "files/.agents/skills/simplify-codebase/references/decision-records.md",
+            "sha256": "e14bbafae2ffadb83ac0bc38168fa25d92fe6d928775c453eda7fb6ea28ce95c",
+            "bytes": 3098,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/references/decision-records.md"
+          },
+          {
+            "path": ".agents/skills/simplify-codebase/references/execution-and-recovery.md",
+            "relPath": "references/execution-and-recovery.md",
+            "rawPath": "files/.agents/skills/simplify-codebase/references/execution-and-recovery.md",
+            "sha256": "01c4c2b9530e4e0a9cb6583d208ce92003dfe4323786c9a967c64f5d94e21afb",
+            "bytes": 4662,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/references/execution-and-recovery.md"
+          },
+          {
+            "path": ".agents/skills/simplify-codebase/references/integrating-findings.md",
+            "relPath": "references/integrating-findings.md",
+            "rawPath": "files/.agents/skills/simplify-codebase/references/integrating-findings.md",
+            "sha256": "3768d4ae9d548a4da3cd3800ba6e78769705ec88ff43c30bd12264bfa56355e7",
+            "bytes": 1964,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/references/integrating-findings.md"
+          },
+          {
+            "path": ".agents/skills/simplify-codebase/references/investigation.md",
+            "relPath": "references/investigation.md",
+            "rawPath": "files/.agents/skills/simplify-codebase/references/investigation.md",
+            "sha256": "d467afc5419fa51257dd05efa7180d7b1c98f5cede14985f3d65e1ed169d076a",
+            "bytes": 6374,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/tt-a1i/archify/blob/main/.agents/skills/simplify-codebase/references/investigation.md"
+          }
+        ],
+        "skipped": []
+      }
     }
   ]
 }

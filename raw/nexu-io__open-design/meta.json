@@ -2,8 +2,8 @@
   "fullName": "nexu-io/open-design",
   "htmlUrl": "https://github.com/nexu-io/open-design",
   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-  "stars": 112010,
-  "forks": 12589,
+  "stars": 112018,
+  "forks": 12592,
   "topics": [
     "agent-skills",
     "ai-design",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "design-templates/aster-atelier/SKILL.md",
@@ -45,7 +45,71 @@
       "sha256": "f040d9ddd7ab5bdcd753305d82c89ff6e255a2f5f5e7005f7757d5eac718da23",
       "bytes": 3785,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md"
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "design-templates/aster-atelier/ASSET-SOURCES.md",
+            "relPath": "ASSET-SOURCES.md",
+            "rawPath": "files/design-templates/aster-atelier/ASSET-SOURCES.md",
+            "sha256": "fbadecaa21ca7707431390899c37ed1c7dabd67f0edac731bbfdfa3f257c85f0",
+            "bytes": 3485,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/ASSET-SOURCES.md"
+          },
+          {
+            "path": "design-templates/aster-atelier/LICENSE",
+            "relPath": "LICENSE",
+            "rawPath": "files/design-templates/aster-atelier/LICENSE",
+            "sha256": "6c062661c3d98ffa8a5f2d7e51cc4acf7af08d44b01b7c7bae0c14aeb298567e",
+            "bytes": 1092,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/LICENSE"
+          },
+          {
+            "path": "design-templates/aster-atelier/open-design.json",
+            "relPath": "open-design.json",
+            "rawPath": "files/design-templates/aster-atelier/open-design.json",
+            "sha256": "96ce8d83c9264a49b5cbb99d6e43c6e14d372566dfb71d8451a4a935a9d31150",
+            "bytes": 4219,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/open-design.json"
+          },
+          {
+            "path": "design-templates/aster-atelier/README.md",
+            "relPath": "README.md",
+            "rawPath": "files/design-templates/aster-atelier/README.md",
+            "sha256": "692e7712afcb80794b5001c2d9993843bdc15c93ec17c8da45fb7dcf991ee08b",
+            "bytes": 2650,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/README.md"
+          },
+          {
+            "path": "design-templates/aster-atelier/references/checklist.md",
+            "relPath": "references/checklist.md",
+            "rawPath": "files/design-templates/aster-atelier/references/checklist.md",
+            "sha256": "bcdb3e50d16a87bc286654d339b4f0f91f34f0723339b8a4a37969735e260cb2",
+            "bytes": 908,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/references/checklist.md"
+          }
+        ],
+        "skipped": [
+          {
+            "relPath": "(top-level files)",
+            "reason": "oversize",
+            "count": 1,
+            "examples": [
+              "example.html"
+            ]
+          }
+        ]
+      }
     },
     {
       "path": "design-templates/audio-jingle/SKILL.md",
@@ -53,7 +117,22 @@
       "sha256": "87b872cf5b5d8df6182e0b89c292ce0b5606039bb364fb6b736ad3e3add33977",
       "bytes": 4436,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/SKILL.md"
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "design-templates/audio-jingle/example.html",
+            "relPath": "example.html",
+            "rawPath": "files/design-templates/audio-jingle/example.html",
+            "sha256": "8de0274eb90c1cfd00a3fe5023d023be079d646f6cb2ad97ec6013acb1968025",
+            "bytes": 4911,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/audio-jingle/example.html"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "design-templates/blog-post/SKILL.md",
@@ -61,7 +140,22 @@
       "sha256": "1c44d0284e77554b0b63e4204c245e4e9c0a5420c7092637817ab6348f78a910",
       "bytes": 2899,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/SKILL.md"
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "design-templates/blog-post/example.html",
+            "relPath": "example.html",
+            "rawPath": "files/design-templates/blog-post/example.html",
+            "sha256": "da6c835e942a8cb4ce3609c0e61f367edefdc3b23dc2c117981313ff5f9fa5c0",
+            "bytes": 6738,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/blog-post/example.html"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "design-templates/clinical-case-report/SKILL.md",
@@ -69,7 +163,52 @@
       "sha256": "997d0745f61c4a5f33e22b964c1d09d24522a7729323cf7dd86a021619a2ab77",
       "bytes": 8855,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/SKILL.md"
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "design-templates/clinical-case-report/example.html",
+            "relPath": "example.html",
+            "rawPath": "files/design-templates/clinical-case-report/example.html",
+            "sha256": "bd4485df16c7c9f61e36de6c3b2f9d03ad5786ada4ec92f3e9faa4fa36f962d8",
+            "bytes": 27679,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/example.html"
+          },
+          {
+            "path": "design-templates/clinical-case-report/examples/example-stemi.html",
+            "relPath": "examples/example-stemi.html",
+            "rawPath": "files/design-templates/clinical-case-report/examples/example-stemi.html",
+            "sha256": "bd4485df16c7c9f61e36de6c3b2f9d03ad5786ada4ec92f3e9faa4fa36f962d8",
+            "bytes": 27679,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/examples/example-stemi.html"
+          },
+          {
+            "path": "design-templates/clinical-case-report/references/case-formats.md",
+            "relPath": "references/case-formats.md",
+            "rawPath": "files/design-templates/clinical-case-report/references/case-formats.md",
+            "sha256": "c9557439bca95f9a56a0c97bbc09cdeeb4f2af9ce7f3de82e63d7b6f6a955985",
+            "bytes": 2878,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/references/case-formats.md"
+          },
+          {
+            "path": "design-templates/clinical-case-report/references/checklist.md",
+            "relPath": "references/checklist.md",
+            "rawPath": "files/design-templates/clinical-case-report/references/checklist.md",
+            "sha256": "1890580329506031eeac35f46b21bb5cb2ad6f7375edca362b6f60d67307b653",
+            "bytes": 3137,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/clinical-case-report/references/checklist.md"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "design-templates/contact-widget/SKILL.md",
@@ -77,7 +216,22 @@
       "sha256": "dfa37f9b220327a96eab02634e1fef7c739d83f47dfcef3e181b675dd2e6a67b",
       "bytes": 6346,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md"
+      "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "design-templates/contact-widget/example.html",
+            "relPath": "example.html",
+            "rawPath": "files/design-templates/contact-widget/example.html",
+            "sha256": "741f7015cc2ac3438be2ecffa58e957b79acdfcf23c82cfde55d258b61b27f1f",
+            "bytes": 15367,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/example.html"
+          }
+        ],
+        "skipped": []
+      }
     }
   ]
 }

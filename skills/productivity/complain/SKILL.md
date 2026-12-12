@@ -9,7 +9,7 @@ source_path: "skills/complain/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "e7782ba1d01c0db56b81ae0070bb5750b0d4b82d9e438a4428af5fd5c0c07f0b"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["low:external-request"]
 ---
 # Complain
 

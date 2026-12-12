@@ -2,5 +2,8 @@
   "key": "paperclipai/paperclip:skills/agentmail/SKILL.md",
   "rawPath": "raw/paperclipai__paperclip/files/skills/agentmail/SKILL.md",
   "rawSha256": "f196c03d1d929b2e46711b372b2dc49620bf52f32ef6b414b2471e9f1ffdad10",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
 }

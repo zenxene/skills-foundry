@@ -9,7 +9,7 @@ source_path: "skills/hyperframes-registry/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` holds this skill's folder ([rules](../hyperframes/references/plugin-installation.md)).
 

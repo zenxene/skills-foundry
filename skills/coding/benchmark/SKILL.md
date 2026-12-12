@@ -9,9 +9,9 @@ source_path: "benchmark/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "d74b606a89497e79de383a3377019b74c6ac8b862bb5e52f18b4fd5d3f7b8442"
 curated_by: rules-v1
-safety_flags: ["medium:dangerous-command"]
+safety_flags: ["medium:dangerous-command","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec)
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec) (SKILL.md)
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->

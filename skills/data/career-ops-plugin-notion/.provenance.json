@@ -2,5 +2,11 @@
   "key": "career-ops-hq/career-ops:plugins/notion/skill.md",
   "rawPath": "raw/career-ops-hq__career-ops/files/plugins/notion/skill.md",
   "rawSha256": "e55045b4a64b92b700289eb4564641773a78abf7add2957b318da4b8246c5c33",
-  "generatedBy": "curate.mjs"
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "_notion.mjs",
+    "index.mjs",
+    "manifest.json"
+  ]
 }

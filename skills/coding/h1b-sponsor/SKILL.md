@@ -9,9 +9,9 @@ source_path: "plugins/h1b-sponsor/skill.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "17f318ca41a3f2dfa0571f6cf81a7c6094f6600d006e28803a96f6d0f003baae"
 curated_by: rules-v1
-safety_flags: ["medium:credential-access"]
+safety_flags: ["medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium touches credential file paths
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (check.mjs); medium touches credential file paths (index.mjs); medium touches credential file paths (lib/api.mjs); medium touches credential file paths (lib/index.mjs); medium touches credential file paths (README.md); medium touches credential file paths (SKILL.md); medium touches credential file paths (token.mjs)
 
 # H-1B sponsor check skill
 

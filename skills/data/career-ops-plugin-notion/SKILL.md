@@ -9,9 +9,9 @@ source_path: "plugins/notion/skill.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "e55045b4a64b92b700289eb4564641773a78abf7add2957b318da4b8246c5c33"
 curated_by: rules-v1
-safety_flags: ["medium:credential-access"]
+safety_flags: ["medium:credential-access","medium:credential-access","medium:credential-access","low:external-request","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium touches credential file paths
+> Safety flags (automated scan; review manually before use): medium touches credential file paths (_notion.mjs); medium touches credential file paths (index.mjs); medium touches credential file paths (SKILL.md)
 
 # notion plugin
 

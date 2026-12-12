@@ -9,7 +9,7 @@ source_path: ".agents/skills/rea-analysis-optimization/SKILL.md"
 collected_at: "2026-12-12T10:24:42.852Z"
 raw_sha256: "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["low:external-request"]
 ---
 # REA analysis optimization
 

@@ -2,8 +2,8 @@
   "fullName": "heygen-com/hyperframes",
   "htmlUrl": "https://github.com/heygen-com/hyperframes",
   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-  "stars": 98880,
-  "forks": 9480,
+  "stars": 98913,
+  "forks": 9484,
   "topics": [
     "agent-skills",
     "ai",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "skills/figma/SKILL.md",
@@ -45,7 +45,42 @@
       "sha256": "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab",
       "bytes": 6545,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md"
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/figma/scripts/lib/literal-media-input.mjs",
+            "relPath": "scripts/lib/literal-media-input.mjs",
+            "rawPath": "files/skills/figma/scripts/lib/literal-media-input.mjs",
+            "sha256": "4722a6864661fab65d46b76eb23c1342fe1bc493275a5c73eb63208bdb0d0016",
+            "bytes": 2185,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/scripts/lib/literal-media-input.mjs"
+          },
+          {
+            "path": "skills/figma/scripts/lib/windows-exe-search.mjs",
+            "relPath": "scripts/lib/windows-exe-search.mjs",
+            "rawPath": "files/skills/figma/scripts/lib/windows-exe-search.mjs",
+            "sha256": "6a301aa13e97d3e2e3ba7520c350ebec1b09ecafba24afd6a6866d5c3eb3b10f",
+            "bytes": 640,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/scripts/lib/windows-exe-search.mjs"
+          },
+          {
+            "path": "skills/figma/scripts/verify-motion.mjs",
+            "relPath": "scripts/verify-motion.mjs",
+            "rawPath": "files/skills/figma/scripts/verify-motion.mjs",
+            "sha256": "6821f8a917d2c3d323f4e0b80f442bbd154abcb6979890aa741625b739fe5a0a",
+            "bytes": 5558,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/figma/scripts/verify-motion.mjs"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "skills/hyperframes-cli/SKILL.md",
@@ -53,7 +88,142 @@
       "sha256": "7bdfa9cb3f94dccd3b58138d7f02221970c69e0ff0a26418500068fe56d4ea1b",
       "bytes": 8216,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md"
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/hyperframes-cli/references/beats.md",
+            "relPath": "references/beats.md",
+            "rawPath": "files/skills/hyperframes-cli/references/beats.md",
+            "sha256": "795f67b5c3fa680968a43e6482685fd55a0adb555d179643bfcb7989d251e69a",
+            "bytes": 992,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/beats.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/cloud.md",
+            "relPath": "references/cloud.md",
+            "rawPath": "files/skills/hyperframes-cli/references/cloud.md",
+            "sha256": "cec59ae911a7f6e1fae3492d460115fc2683b427c3850f258465ec84e2e352ec",
+            "bytes": 13359,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/cloud.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/cloudrun.md",
+            "relPath": "references/cloudrun.md",
+            "rawPath": "files/skills/hyperframes-cli/references/cloudrun.md",
+            "sha256": "55c9d6268aef573f08d09521c6da74b147fd7698fcc002c75945d6970ebce9ce",
+            "bytes": 3665,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/cloudrun.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/compare-and-batch.md",
+            "relPath": "references/compare-and-batch.md",
+            "rawPath": "files/skills/hyperframes-cli/references/compare-and-batch.md",
+            "sha256": "d17fa5a16707d981fa6473b99a28aa45abf41bca0fd96c5157c632abd0bfc222",
+            "bytes": 4378,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/compare-and-batch.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/conventions.md",
+            "relPath": "references/conventions.md",
+            "rawPath": "files/skills/hyperframes-cli/references/conventions.md",
+            "sha256": "f4d94cfbc5862063815331b0bab62c94f24289bcd2152eb096d85dd9aec0ad50",
+            "bytes": 2238,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/conventions.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/doctor-browser.md",
+            "relPath": "references/doctor-browser.md",
+            "rawPath": "files/skills/hyperframes-cli/references/doctor-browser.md",
+            "sha256": "b7fe93401b1230b3c5a44a7b9decfa9db3b89bf8a40ee443b301ae61539a8f61",
+            "bytes": 4510,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/doctor-browser.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/feedback.md",
+            "relPath": "references/feedback.md",
+            "rawPath": "files/skills/hyperframes-cli/references/feedback.md",
+            "sha256": "d429363f8e7a88ecc2cc1001618b7358f22436537f2fc2c76c16b7a0813ecbf5",
+            "bytes": 2569,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/feedback.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/init-and-scaffold.md",
+            "relPath": "references/init-and-scaffold.md",
+            "rawPath": "files/skills/hyperframes-cli/references/init-and-scaffold.md",
+            "sha256": "3932ea29b3604dd76f9e6f93642e4e180999ecb7b3fdf4499443bfc38db82c9f",
+            "bytes": 6792,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/init-and-scaffold.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/lambda.md",
+            "relPath": "references/lambda.md",
+            "rawPath": "files/skills/hyperframes-cli/references/lambda.md",
+            "sha256": "39afd65cdc7a8e50badbf55d2b5ab091b30c24846d1e1c99b2bee598dc7e440b",
+            "bytes": 18270,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/lambda.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/lint-validate-inspect.md",
+            "relPath": "references/lint-validate-inspect.md",
+            "rawPath": "files/skills/hyperframes-cli/references/lint-validate-inspect.md",
+            "sha256": "c3178e11791b2ee160e54091c3fc5c0336756aca24b080cf6e714c5259bfce6e",
+            "bytes": 20941,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/lint-validate-inspect.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/preview-render.md",
+            "relPath": "references/preview-render.md",
+            "rawPath": "files/skills/hyperframes-cli/references/preview-render.md",
+            "sha256": "f828aa487197dcd01aa5f59982f3004b07ff9f85865ca1fea05b6b6662ab4778",
+            "bytes": 36735,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/preview-render.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/unattended.md",
+            "relPath": "references/unattended.md",
+            "rawPath": "files/skills/hyperframes-cli/references/unattended.md",
+            "sha256": "37d0fdda467582a3a8d8cd9d173d1f0012d6b7ce7c9d4f4ed1ea635587870217",
+            "bytes": 2748,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/unattended.md"
+          },
+          {
+            "path": "skills/hyperframes-cli/references/upgrade-info-misc.md",
+            "relPath": "references/upgrade-info-misc.md",
+            "rawPath": "files/skills/hyperframes-cli/references/upgrade-info-misc.md",
+            "sha256": "b9322860f0bb48b06cee9c0232e308a1e08a151f8847e3c8a0555fba67ef876f",
+            "bytes": 11913,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/upgrade-info-misc.md"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "skills/hyperframes-registry/SKILL.md",
@@ -61,7 +231,132 @@
       "sha256": "dc17b1d44ad2cf992e5ab7e3edb83ce0d7ad847ebc660ec513b0c40e660abf09",
       "bytes": 4761,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md"
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/hyperframes-registry/examples/add-block.md",
+            "relPath": "examples/add-block.md",
+            "rawPath": "files/skills/hyperframes-registry/examples/add-block.md",
+            "sha256": "4e244daefc958fc24b86507867607ea0b33a8b21377bf476ecf87ea1067c9958",
+            "bytes": 1245,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/examples/add-block.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/examples/add-component.md",
+            "relPath": "examples/add-component.md",
+            "rawPath": "files/skills/hyperframes-registry/examples/add-component.md",
+            "sha256": "ec9262c06c3a3b2c392827a11d0e4c0b5e5ab02054c66856928f6ddf2fd60b26",
+            "bytes": 1486,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/examples/add-component.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/component-quality-bar.md",
+            "relPath": "references/component-quality-bar.md",
+            "rawPath": "files/skills/hyperframes-registry/references/component-quality-bar.md",
+            "sha256": "f0d4c3c44131bc0791f8a8cc3d2d7478d38045451775af7d20b2dd47cf5f91ac",
+            "bytes": 16390,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/component-quality-bar.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/contributing.md",
+            "relPath": "references/contributing.md",
+            "rawPath": "files/skills/hyperframes-registry/references/contributing.md",
+            "sha256": "8af0585345d69e97adcde2ed2dc1a9fb862a366428e23e1ddd0886b80180231e",
+            "bytes": 7464,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/contributing.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/demo-html-pattern.md",
+            "relPath": "references/demo-html-pattern.md",
+            "rawPath": "files/skills/hyperframes-registry/references/demo-html-pattern.md",
+            "sha256": "dfc50cd33eff2c2be75437786fc3e851ab0085f7d453fb35b3380ecf9a6e9f04",
+            "bytes": 1884,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/demo-html-pattern.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/discovery.md",
+            "relPath": "references/discovery.md",
+            "rawPath": "files/skills/hyperframes-registry/references/discovery.md",
+            "sha256": "ca82fcc1e0b2d824b72a8bda99b60d257b23d493fa1d28adbb0548a762cacd04",
+            "bytes": 16593,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/discovery.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/install-locations.md",
+            "relPath": "references/install-locations.md",
+            "rawPath": "files/skills/hyperframes-registry/references/install-locations.md",
+            "sha256": "83793e7d6aeea9a751755e4bd23ea48182ff9af082287b98a1192343d2571dd1",
+            "bytes": 1519,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/install-locations.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/placeholder-material.md",
+            "relPath": "references/placeholder-material.md",
+            "rawPath": "files/skills/hyperframes-registry/references/placeholder-material.md",
+            "sha256": "15adf4a40b26166f64df784aed065adb58051d9ccd5c0c52ad9b71e3b8367a09",
+            "bytes": 9006,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/placeholder-material.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/search.md",
+            "relPath": "references/search.md",
+            "rawPath": "files/skills/hyperframes-registry/references/search.md",
+            "sha256": "4997d28db94506e1c9dce40916c6bc464c73307bae3381f354ab244496af316d",
+            "bytes": 9362,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/search.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/templates.md",
+            "relPath": "references/templates.md",
+            "rawPath": "files/skills/hyperframes-registry/references/templates.md",
+            "sha256": "98e1ef62d3c1264b28139d85a1c9b5a8b7438209914aebef6d9890e3f4275805",
+            "bytes": 11451,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/templates.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/wiring-blocks.md",
+            "relPath": "references/wiring-blocks.md",
+            "rawPath": "files/skills/hyperframes-registry/references/wiring-blocks.md",
+            "sha256": "34bf92a4d98c2535f699c141f3df4de4697353e95067d5e6b14a4a6cbb1b651a",
+            "bytes": 2656,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/wiring-blocks.md"
+          },
+          {
+            "path": "skills/hyperframes-registry/references/wiring-components.md",
+            "relPath": "references/wiring-components.md",
+            "rawPath": "files/skills/hyperframes-registry/references/wiring-components.md",
+            "sha256": "6c8341c29fdae6de4f9fd1560a668d11cf34731b81fe5a06c9aeb4a000047b2a",
+            "bytes": 1723,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-registry/references/wiring-components.md"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "skills/hyperframes/SKILL.md",
@@ -69,7 +364,823 @@
       "sha256": "e59b7951d8812f5cbf9ef12b4401cdcb9c6b780f9690c34ba3a2ddf19e15af60",
       "bytes": 8227,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md"
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html",
+            "relPath": "assets/frame-presets/biennale-yellow/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html",
+            "sha256": "b0e4812d9cb5852969be276f8a98ffa2b293ba8cc902fababae3f3f6340088c3",
+            "bytes": 8131,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/biennale-yellow/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/biennale-yellow/frame-showcase.html",
+            "relPath": "assets/frame-presets/biennale-yellow/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/biennale-yellow/frame-showcase.html",
+            "sha256": "5ba04e47cf9897e023dcfa49e1ec26fe26bac0c5061097dc6e7cb1d9ed46d7d0",
+            "bytes": 34908,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/biennale-yellow/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md",
+            "relPath": "assets/frame-presets/biennale-yellow/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md",
+            "sha256": "2ce8978501afdc830ea2197395f627988641b9625fb316a40fab630b295f73b3",
+            "bytes": 18202,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/biennale-yellow/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html",
+            "relPath": "assets/frame-presets/blockframe/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html",
+            "sha256": "a1073a9910efb0bd146d9ee4513ef95bd72c4993db399ccb4decf2d10002faab",
+            "bytes": 8345,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/blockframe/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/blockframe/frame-showcase.html",
+            "relPath": "assets/frame-presets/blockframe/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/blockframe/frame-showcase.html",
+            "sha256": "8d2e4963713928b353d0aa28c2c83fce415df81b66a500c192b602c0aaf4ddf2",
+            "bytes": 38856,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/blockframe/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/blockframe/FRAME.md",
+            "relPath": "assets/frame-presets/blockframe/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/blockframe/FRAME.md",
+            "sha256": "ef8d9d47a209bed4ccc2d928c14a81cdaecb5129f5dc0cdc0dc40afc7ef92931",
+            "bytes": 16292,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/blockframe/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html",
+            "relPath": "assets/frame-presets/blue-professional/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html",
+            "sha256": "e2524d610d0c833f6b71355357c13b26e670ec581c28ce37d12ead15ce4297b4",
+            "bytes": 8257,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/blue-professional/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/blue-professional/frame-showcase.html",
+            "relPath": "assets/frame-presets/blue-professional/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/blue-professional/frame-showcase.html",
+            "sha256": "715b130d086977a48925a3c79bb079fbc7270274c9c9a7761bf275df3020b0ba",
+            "bytes": 39108,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/blue-professional/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/blue-professional/FRAME.md",
+            "relPath": "assets/frame-presets/blue-professional/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/blue-professional/FRAME.md",
+            "sha256": "62e9a445885f6057084493de385a8ce20c3b4a299ae36a553ef54884f06bad68",
+            "bytes": 17202,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/blue-professional/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html",
+            "relPath": "assets/frame-presets/bold-poster/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html",
+            "sha256": "a19c81d30377687605e2345601efabba5315d0d4db13c3ab4748d7004778c24a",
+            "bytes": 8720,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/bold-poster/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/bold-poster/frame-showcase.html",
+            "relPath": "assets/frame-presets/bold-poster/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/bold-poster/frame-showcase.html",
+            "sha256": "57bbc3374b6a8b37ce59e36ed784c22bbb88fd44d039955221913b3e1bacf159",
+            "bytes": 32385,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/bold-poster/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/bold-poster/FRAME.md",
+            "relPath": "assets/frame-presets/bold-poster/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/bold-poster/FRAME.md",
+            "sha256": "af756ef993099f9ac78328f676eb79a6572ff0e9c2aacf12787471cd4525b171",
+            "bytes": 15984,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/bold-poster/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/broadside/caption-skin.html",
+            "relPath": "assets/frame-presets/broadside/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/broadside/caption-skin.html",
+            "sha256": "f074e1a9662d48ec0008aff7fffa1bdeeda40c5c5e05db9bd0fa6dd2ecdc7a6b",
+            "bytes": 8431,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/broadside/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/broadside/frame-showcase.html",
+            "relPath": "assets/frame-presets/broadside/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/broadside/frame-showcase.html",
+            "sha256": "8d23a2cbeb898568a5626b38ffc864236fb4a09930d59b17c34c45f34c8e4161",
+            "bytes": 33899,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/broadside/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/broadside/FRAME.md",
+            "relPath": "assets/frame-presets/broadside/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/broadside/FRAME.md",
+            "sha256": "3af0a1e5e61bece19841671672d7732082f03d5699b713475e90323a21dbcc89",
+            "bytes": 16303,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/broadside/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/capsule/caption-skin.html",
+            "relPath": "assets/frame-presets/capsule/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/capsule/caption-skin.html",
+            "sha256": "0e62f725051213512566b6f615c438b893a3b39507a5a2666a52938c8dd74e46",
+            "bytes": 8374,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/capsule/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/capsule/frame-showcase.html",
+            "relPath": "assets/frame-presets/capsule/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/capsule/frame-showcase.html",
+            "sha256": "b3a642b5df3bbfb1ff227f1b82ee3ea02b51f20a0d7c5c46c97d72b180cddb4f",
+            "bytes": 43052,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/capsule/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/capsule/FRAME.md",
+            "relPath": "assets/frame-presets/capsule/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/capsule/FRAME.md",
+            "sha256": "f06dba67a3859f7c732b5177f7bcc58c94592caa5d6bbbcc6730a7876f5baa7a",
+            "bytes": 17214,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/capsule/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html",
+            "relPath": "assets/frame-presets/cartesian/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html",
+            "sha256": "e3e08147d1725d40576f4f97687ce0c6a4c32ee1b74dac2720f0ba652b9dfcfd",
+            "bytes": 8315,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/cartesian/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/cartesian/frame-showcase.html",
+            "relPath": "assets/frame-presets/cartesian/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/cartesian/frame-showcase.html",
+            "sha256": "d7867cee5e07c4f22345c566071f2ce0261b3fccca111a94dfbec5fde64f3e55",
+            "bytes": 35340,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/cartesian/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/cartesian/FRAME.md",
+            "relPath": "assets/frame-presets/cartesian/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/cartesian/FRAME.md",
+            "sha256": "3dc6a31813a333b2a7a1509ddbd3b4dabbbd7e12e6479b6cff10d69c185fec95",
+            "bytes": 17294,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/cartesian/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html",
+            "relPath": "assets/frame-presets/cobalt-grid/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html",
+            "sha256": "5cc71d8f0669e80d12ccb6bb83722870eecfeccade0bf64f8fb165e23fbadf3f",
+            "bytes": 8825,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/cobalt-grid/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/cobalt-grid/frame-showcase.html",
+            "relPath": "assets/frame-presets/cobalt-grid/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/cobalt-grid/frame-showcase.html",
+            "sha256": "b135214cd2e310273a01e3f72b2828149f022803954a22a13cbf27aa1c2f518a",
+            "bytes": 47020,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/cobalt-grid/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/cobalt-grid/FRAME.md",
+            "relPath": "assets/frame-presets/cobalt-grid/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/cobalt-grid/FRAME.md",
+            "sha256": "62a6c9e6e5188cc29b9c0098e9bb8e72c23f152d9a99dd92c58139d26b69b19f",
+            "bytes": 17286,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/cobalt-grid/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html",
+            "relPath": "assets/frame-presets/code-editorial/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html",
+            "sha256": "724a20adff3824e4d31d5d51cc094337209a896a5ef3ae1e4e28aa502ee980e4",
+            "bytes": 8322,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/code-editorial/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt",
+            "relPath": "assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt",
+            "sha256": "f03c8eda63076cd52317dcd40aa04db8472d4cb592dfaafa385129dfdafc7f9c",
+            "bytes": 4519,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-eb-garamond.txt"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt",
+            "relPath": "assets/frame-presets/code-editorial/fonts/OFL-inter.txt",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt",
+            "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+            "bytes": 4477,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-inter.txt"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt",
+            "relPath": "assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt",
+            "sha256": "403581b69dac5cff4079205e01c6b467e56af449ecbd7247693ddb1baafa005b",
+            "bytes": 4524,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/code-editorial/fonts/OFL-jetbrains-mono.txt"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/code-editorial/frame-showcase.html",
+            "relPath": "assets/frame-presets/code-editorial/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/code-editorial/frame-showcase.html",
+            "sha256": "08d711f5409a6af3fb6de05febe47fee77e4c8e85517bf2d087e2277b524e4ab",
+            "bytes": 43711,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/code-editorial/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/code-editorial/FRAME.md",
+            "relPath": "assets/frame-presets/code-editorial/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/code-editorial/FRAME.md",
+            "sha256": "c24f6925cf938b88a93368443091440648e715c75ac38bd90abdaab6130bb4ad",
+            "bytes": 20610,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/code-editorial/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/coral/caption-skin.html",
+            "relPath": "assets/frame-presets/coral/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/coral/caption-skin.html",
+            "sha256": "44904b0567292521391fb576f07de7d2f5d8bce81d0369460f1054d093a06877",
+            "bytes": 8330,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/coral/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/coral/frame-showcase.html",
+            "relPath": "assets/frame-presets/coral/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/coral/frame-showcase.html",
+            "sha256": "8ddf31ae13a4e57fe9730892fbbcb171cae67a204b5cb00b00374984f49b8f76",
+            "bytes": 36472,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/coral/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/coral/FRAME.md",
+            "relPath": "assets/frame-presets/coral/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/coral/FRAME.md",
+            "sha256": "8530ecb36d1bb2d53392d88d972df35beeba19a5bcb3260fc9b18a58de7cdfe8",
+            "bytes": 18950,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/coral/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html",
+            "relPath": "assets/frame-presets/creative-mode/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html",
+            "sha256": "2a45f759d64f5f6713ad2d529468df5bb345afe7d441d46c6316072348c1061b",
+            "bytes": 8389,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/creative-mode/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/creative-mode/frame-showcase.html",
+            "relPath": "assets/frame-presets/creative-mode/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/creative-mode/frame-showcase.html",
+            "sha256": "32c1371fcd526c56edb515e5b255ad736a3e330ba3ff2631c61576064b384ef0",
+            "bytes": 38750,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/creative-mode/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/creative-mode/FRAME.md",
+            "relPath": "assets/frame-presets/creative-mode/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/creative-mode/FRAME.md",
+            "sha256": "c1a1359502d9fc79ef267305291fe0f651219c72d88088cee32327dd933dead8",
+            "bytes": 19605,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/creative-mode/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html",
+            "relPath": "assets/frame-presets/daisy-days/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html",
+            "sha256": "5af839f607efb817d96956f3b016fd6fd065851f69ac1ac223a8634737bd497e",
+            "bytes": 8516,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/daisy-days/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/daisy-days/frame-showcase.html",
+            "relPath": "assets/frame-presets/daisy-days/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/daisy-days/frame-showcase.html",
+            "sha256": "4fb93e5fa3ba12367f303996b6ca8b62f8e18c721d02e8032274df12d49d96f3",
+            "bytes": 42293,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/daisy-days/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/daisy-days/FRAME.md",
+            "relPath": "assets/frame-presets/daisy-days/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/daisy-days/FRAME.md",
+            "sha256": "42d827dbd279990052e171d04380b5e6bbc111ae391dc283deb7a452e70b9b97",
+            "bytes": 17445,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/daisy-days/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html",
+            "relPath": "assets/frame-presets/editorial-forest/caption-skin.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html",
+            "sha256": "50427bf7fcec9c8ac22f195a0e7fc442ad85e733198837ee0b9b8050296a0fa5",
+            "bytes": 8356,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/editorial-forest/caption-skin.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html",
+            "relPath": "assets/frame-presets/editorial-forest/frame-showcase.html",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html",
+            "sha256": "bb87b88b91184f4fee7f02eea63ed35d9d378fa89fad8988326e31e82a43dbb1",
+            "bytes": 36847,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/editorial-forest/frame-showcase.html"
+          },
+          {
+            "path": "skills/hyperframes/assets/frame-presets/editorial-forest/FRAME.md",
+            "relPath": "assets/frame-presets/editorial-forest/FRAME.md",
+            "rawPath": "files/skills/hyperframes/assets/frame-presets/editorial-forest/FRAME.md",
+            "sha256": "ceeb2ab768367da1e1f3e1eca36ab9feeb3de3e4d15493319b0044c3d869329c",
+            "bytes": 17019,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/assets/frame-presets/editorial-forest/FRAME.md"
+          },
+          {
+            "path": "skills/hyperframes/references/captions.md",
+            "relPath": "references/captions.md",
+            "rawPath": "files/skills/hyperframes/references/captions.md",
+            "sha256": "112a08edd277c4f691685bc6f9d9616a15b560a9b57b166b8ce731a780189fd6",
+            "bytes": 5075,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/captions.md"
+          },
+          {
+            "path": "skills/hyperframes/references/film.md",
+            "relPath": "references/film.md",
+            "rawPath": "files/skills/hyperframes/references/film.md",
+            "sha256": "3993a441d2fdff60bb8a50516c7ece78c7d3e0c21de03254967d1dedd2f677b9",
+            "bytes": 7529,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/film.md"
+          },
+          {
+            "path": "skills/hyperframes/references/format.md",
+            "relPath": "references/format.md",
+            "rawPath": "files/skills/hyperframes/references/format.md",
+            "sha256": "632da3fcd6ed535072e3bf2b00abb7b7779dc49b5fcfa8b409fc3cf8bcdac630",
+            "bytes": 13731,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/format.md"
+          },
+          {
+            "path": "skills/hyperframes/references/look.md",
+            "relPath": "references/look.md",
+            "rawPath": "files/skills/hyperframes/references/look.md",
+            "sha256": "5128a54cdb75bca2f627170e4a3a9667f4f11cf1579301fc16c53862c29c3ad3",
+            "bytes": 6031,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/look.md"
+          },
+          {
+            "path": "skills/hyperframes/references/motion.md",
+            "relPath": "references/motion.md",
+            "rawPath": "files/skills/hyperframes/references/motion.md",
+            "sha256": "13b69e15235a44318a612f873fc5df802d38e6a751db7a8047e82350293c79af",
+            "bytes": 14278,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/motion.md"
+          },
+          {
+            "path": "skills/hyperframes/references/overlays.md",
+            "relPath": "references/overlays.md",
+            "rawPath": "files/skills/hyperframes/references/overlays.md",
+            "sha256": "dc055a8f60d1ed61ef6760a7dea651f08b7f4e54e6ef80e65d09b170e3af1d72",
+            "bytes": 2613,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/overlays.md"
+          },
+          {
+            "path": "skills/hyperframes/references/path-tracing.md",
+            "relPath": "references/path-tracing.md",
+            "rawPath": "files/skills/hyperframes/references/path-tracing.md",
+            "sha256": "c45284156bfb77b5151cf6e5b34d47cad8e7da871147e842b4ebe358b187c6b7",
+            "bytes": 5762,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/path-tracing.md"
+          },
+          {
+            "path": "skills/hyperframes/references/plugin-installation.md",
+            "relPath": "references/plugin-installation.md",
+            "rawPath": "files/skills/hyperframes/references/plugin-installation.md",
+            "sha256": "a3d5914bb226c969ada2eacafbffa51db2ba982c30c2c57e89a83b6ce6c1543c",
+            "bytes": 5009,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/plugin-installation.md"
+          },
+          {
+            "path": "skills/hyperframes/references/review.md",
+            "relPath": "references/review.md",
+            "rawPath": "files/skills/hyperframes/references/review.md",
+            "sha256": "36e6d73c08076aefbd7606a144623dfff1004bf337fb946ef17190b00329f4d1",
+            "bytes": 5400,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/review.md"
+          },
+          {
+            "path": "skills/hyperframes/references/runtimes.md",
+            "relPath": "references/runtimes.md",
+            "rawPath": "files/skills/hyperframes/references/runtimes.md",
+            "sha256": "1300406996cd01e3814a13571b1006dcf3bb2434da7a05146f2459ab6ee18de7",
+            "bytes": 4649,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/runtimes.md"
+          },
+          {
+            "path": "skills/hyperframes/references/skill-lifecycle.md",
+            "relPath": "references/skill-lifecycle.md",
+            "rawPath": "files/skills/hyperframes/references/skill-lifecycle.md",
+            "sha256": "4477242d85ed01eaf7d989ce82d2d833e33fc5654f7164e5b8546597d98ee48c",
+            "bytes": 5304,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/skill-lifecycle.md"
+          },
+          {
+            "path": "skills/hyperframes/references/sound.md",
+            "relPath": "references/sound.md",
+            "rawPath": "files/skills/hyperframes/references/sound.md",
+            "sha256": "a11f8142784c160ca8f41539f823da95979aa1a59a5c3641dc9e8b6c82b6704a",
+            "bytes": 3996,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/sound.md"
+          },
+          {
+            "path": "skills/hyperframes/references/spec.md",
+            "relPath": "references/spec.md",
+            "rawPath": "files/skills/hyperframes/references/spec.md",
+            "sha256": "6fa0658c5cf5c23058f70a6549cc952d683979052a0934760ba748bbec88fbc0",
+            "bytes": 6055,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/spec.md"
+          },
+          {
+            "path": "skills/hyperframes/references/story.md",
+            "relPath": "references/story.md",
+            "rawPath": "files/skills/hyperframes/references/story.md",
+            "sha256": "3c2b96bb7f262652f4bf5efdef1ae806b47fd259c6704cb131938c5254965f22",
+            "bytes": 11486,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/story.md"
+          },
+          {
+            "path": "skills/hyperframes/references/storyboard-format.md",
+            "relPath": "references/storyboard-format.md",
+            "rawPath": "files/skills/hyperframes/references/storyboard-format.md",
+            "sha256": "f79e3be44cf2e506cdd2d1c46926319a0067f11889fe8aaf3a55759a9c61fb86",
+            "bytes": 6696,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/storyboard-format.md"
+          },
+          {
+            "path": "skills/hyperframes/references/storyboard.md",
+            "relPath": "references/storyboard.md",
+            "rawPath": "files/skills/hyperframes/references/storyboard.md",
+            "sha256": "5f26984a065417203c82636c1f179c2b7f154976ab636e26f0653552294262f0",
+            "bytes": 4493,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/storyboard.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/3d.md",
+            "relPath": "references/types/3d.md",
+            "rawPath": "files/skills/hyperframes/references/types/3d.md",
+            "sha256": "1194492ec496e2146ae1e772fd5de6e23d850d25523f80ea61540331d748291e",
+            "bytes": 1805,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/3d.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/character.md",
+            "relPath": "references/types/character.md",
+            "rawPath": "files/skills/hyperframes/references/types/character.md",
+            "sha256": "e8b4f6fd622acff593e2d7e478aa4e18ace1f9f785d16e42db5faf57ed525498",
+            "bytes": 1635,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/character.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/data.md",
+            "relPath": "references/types/data.md",
+            "rawPath": "files/skills/hyperframes/references/types/data.md",
+            "sha256": "c5fda22433aca573b871eeff956cd57e3773d6b16ffd9b3cc5726937912c1b7a",
+            "bytes": 1322,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/data.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/explainer.md",
+            "relPath": "references/types/explainer.md",
+            "rawPath": "files/skills/hyperframes/references/types/explainer.md",
+            "sha256": "ef2bd945bd347e760fd483515189c58e8000bd2cbc5f4b1c2d3e5d34e4d81f4e",
+            "bytes": 3045,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/explainer.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/launch.md",
+            "relPath": "references/types/launch.md",
+            "rawPath": "files/skills/hyperframes/references/types/launch.md",
+            "sha256": "1405b663227018d3dd7bfef895bcea3d3dd6c596078316bec30e8686d014f661",
+            "bytes": 4738,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/launch.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/music.md",
+            "relPath": "references/types/music.md",
+            "rawPath": "files/skills/hyperframes/references/types/music.md",
+            "sha256": "868df2814d2a8e8f2bc884372d674320aee43c995fc67d25a109ebfdecb58b4a",
+            "bytes": 1606,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/music.md"
+          },
+          {
+            "path": "skills/hyperframes/references/types/vertical.md",
+            "relPath": "references/types/vertical.md",
+            "rawPath": "files/skills/hyperframes/references/types/vertical.md",
+            "sha256": "d722f9c42153fb299fcec756e3b0e9f76837370cdaed52d1af81d66707c2127a",
+            "bytes": 1909,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/references/types/vertical.md"
+          },
+          {
+            "path": "skills/hyperframes/scripts/bake-basemap.mjs",
+            "relPath": "scripts/bake-basemap.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/bake-basemap.mjs",
+            "sha256": "ebe64fafabbe153851f4bf121affff640972774ba68fd26c187326a9695785f1",
+            "bytes": 19727,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/bake-basemap.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/bake-basemap.test.mjs",
+            "relPath": "scripts/bake-basemap.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/bake-basemap.test.mjs",
+            "sha256": "f6b7058ece6cc5e72fcacfc77b2df5b15733bbfb8fd9862913579e4b886463fd",
+            "bytes": 11656,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/bake-basemap.test.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/link-safe-write.mjs",
+            "relPath": "scripts/lib/link-safe-write.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/link-safe-write.mjs",
+            "sha256": "9e66d32e1d13c6b72a5c6eb9a2b667a63b052546b1b46c75518e79ee94b9d793",
+            "bytes": 2945,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/link-safe-write.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/link-safe-write.test.mjs",
+            "relPath": "scripts/lib/link-safe-write.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/link-safe-write.test.mjs",
+            "sha256": "218db19236609f04a8f410dbe85492b5327f2f00d0c77bdecbaa4b3a495e7dbe",
+            "bytes": 2640,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/link-safe-write.test.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/literal-media-input.mjs",
+            "relPath": "scripts/lib/literal-media-input.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/literal-media-input.mjs",
+            "sha256": "4722a6864661fab65d46b76eb23c1342fe1bc493275a5c73eb63208bdb0d0016",
+            "bytes": 2185,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/literal-media-input.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/main-module.mjs",
+            "relPath": "scripts/lib/main-module.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/main-module.mjs",
+            "sha256": "61811e09110856e1439c29875e4a4ad7701ae45d4045f9d1dcb6a7929698e4c0",
+            "bytes": 479,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/main-module.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/main-module.test.mjs",
+            "relPath": "scripts/lib/main-module.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/main-module.test.mjs",
+            "sha256": "3d0ee22dd8b7acbdf8997c11449f29f13bafe6b20668a478ba504f66ec1ef151",
+            "bytes": 1943,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/main-module.test.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/trusted-package.mjs",
+            "relPath": "scripts/lib/trusted-package.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/trusted-package.mjs",
+            "sha256": "11e8595eae0a1b22a7a1b214f1d2bf3a9d78c49cc716f4b3f951e75c47dc066b",
+            "bytes": 9044,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/trusted-package.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/windows-exe-search.mjs",
+            "relPath": "scripts/lib/windows-exe-search.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/windows-exe-search.mjs",
+            "sha256": "6a301aa13e97d3e2e3ba7520c350ebec1b09ecafba24afd6a6866d5c3eb3b10f",
+            "bytes": 640,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/windows-exe-search.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/lib/windows-exe-search.test.mjs",
+            "relPath": "scripts/lib/windows-exe-search.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/lib/windows-exe-search.test.mjs",
+            "sha256": "11b83c0772e2021fe775ed616ec15418dd155d9c2d377624d0dbc36d0a1db681",
+            "bytes": 5699,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/lib/windows-exe-search.test.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/literal-media-paths.test.mjs",
+            "relPath": "scripts/literal-media-paths.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/literal-media-paths.test.mjs",
+            "sha256": "c5d2c7538feb4fc2d6b99a84aee95f979df974ed81286dbc5d89acea066178fb",
+            "bytes": 16797,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/literal-media-paths.test.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/locate.mjs",
+            "relPath": "scripts/locate.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/locate.mjs",
+            "sha256": "f929932186ddd826dba17d2102a4824d3a1766196816f73b270864e8391033d4",
+            "bytes": 9168,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/locate.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/locate.test.mjs",
+            "relPath": "scripts/locate.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/locate.test.mjs",
+            "sha256": "08885694cfb4fca8dd6562d5fca4c28be4720bcdc8703ccc728ca97b4c2b65f7",
+            "bytes": 3561,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/locate.test.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/plugin-cli.mjs",
+            "relPath": "scripts/plugin-cli.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/plugin-cli.mjs",
+            "sha256": "f58e45e6966b16163cdbb27508097643b07e706fa41d4b1f9f03c2be695c9119",
+            "bytes": 8984,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/plugin-cli.mjs"
+          },
+          {
+            "path": "skills/hyperframes/scripts/plugin-cli.test.mjs",
+            "relPath": "scripts/plugin-cli.test.mjs",
+            "rawPath": "files/skills/hyperframes/scripts/plugin-cli.test.mjs",
+            "sha256": "b88dadbd76c2f446879a53d6edef8dd9938cf2c54fe7a9e80e3284a1771a7857",
+            "bytes": 24114,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes/scripts/plugin-cli.test.mjs"
+          }
+        ],
+        "skipped": [
+          {
+            "relPath": "assets/",
+            "reason": "binary-extension",
+            "count": 6,
+            "examples": [
+              "assets/frame-presets/code-editorial/fonts/EBGaramond-400.woff2",
+              "assets/frame-presets/code-editorial/fonts/EBGaramond-700.woff2",
+              "assets/frame-presets/code-editorial/fonts/Inter-400.woff2"
+            ]
+          }
+        ]
+      }
     },
     {
       "path": "skills/media-use/SKILL.md",
@@ -77,7 +1188,1041 @@
       "sha256": "c000156054dfac90cf6f23ca79c30fd50f6392b39675d2a59bc35a9cb76203ad",
       "bytes": 5488,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md"
+      "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/media-use/audio/assets/sfx/CREDITS.md",
+            "relPath": "audio/assets/sfx/CREDITS.md",
+            "rawPath": "files/skills/media-use/audio/assets/sfx/CREDITS.md",
+            "sha256": "79590c7738b0427b10f362f76b02cfd2643158a40e1d5fd787f9ac6b33bcf4ce",
+            "bytes": 1183,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/assets/sfx/CREDITS.md"
+          },
+          {
+            "path": "skills/media-use/audio/assets/sfx/manifest.json",
+            "relPath": "audio/assets/sfx/manifest.json",
+            "rawPath": "files/skills/media-use/audio/assets/sfx/manifest.json",
+            "sha256": "1b1aae06c6e25412e1d217ebf1e646a0ed36410c0fcad11acdb8f5d5e5b7dc10",
+            "bytes": 3721,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/assets/sfx/manifest.json"
+          },
+          {
+            "path": "skills/media-use/audio/references/bgm.md",
+            "relPath": "audio/references/bgm.md",
+            "rawPath": "files/skills/media-use/audio/references/bgm.md",
+            "sha256": "698dd795e092b061d65317464892c9636726e0f6450bcaacbdff54b5058bd2f9",
+            "bytes": 8436,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/bgm.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/captions/authoring.md",
+            "relPath": "audio/references/captions/authoring.md",
+            "rawPath": "files/skills/media-use/audio/references/captions/authoring.md",
+            "sha256": "c1f159e6a99b5ed65812fbc777fabdbf8cb82dec7fcb2e970b9524653d96bb59",
+            "bytes": 9422,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/captions/authoring.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/captions/motion.md",
+            "relPath": "audio/references/captions/motion.md",
+            "rawPath": "files/skills/media-use/audio/references/captions/motion.md",
+            "sha256": "ee1b89fc53e7433e1c1192c24e09365a3894bae653d8061c2bbc4202c097250f",
+            "bytes": 5480,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/captions/motion.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/captions/transcript-handling.md",
+            "relPath": "audio/references/captions/transcript-handling.md",
+            "rawPath": "files/skills/media-use/audio/references/captions/transcript-handling.md",
+            "sha256": "84c4d5181749022c00b6de62ffe95fe257598fb5f9111d9e8541d25a13836287",
+            "bytes": 5439,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/captions/transcript-handling.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/remove-background.md",
+            "relPath": "audio/references/remove-background.md",
+            "rawPath": "files/skills/media-use/audio/references/remove-background.md",
+            "sha256": "fb6b38a25c6535c57a461bbe2ca681b38f18e5f09b1e904e4a0b5f6eca7a5b98",
+            "bytes": 8472,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/remove-background.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/requirements.md",
+            "relPath": "audio/references/requirements.md",
+            "rawPath": "files/skills/media-use/audio/references/requirements.md",
+            "sha256": "0059756615715c3120716ea5346d1f49687b70e21727aa9da78cc5ed87f25b07",
+            "bytes": 4836,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/requirements.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/sfx.md",
+            "relPath": "audio/references/sfx.md",
+            "rawPath": "files/skills/media-use/audio/references/sfx.md",
+            "sha256": "01193313f38942b98c7318ebe11da321df040c26c4757f77eb2d5d2a29d8a2ea",
+            "bytes": 4200,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/sfx.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/transcribe.md",
+            "relPath": "audio/references/transcribe.md",
+            "rawPath": "files/skills/media-use/audio/references/transcribe.md",
+            "sha256": "5525a555f5356766a5e3333a945b5f90af51f63b2b98210d23e3a605a5de8703",
+            "bytes": 2847,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/transcribe.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/tts-to-captions.md",
+            "relPath": "audio/references/tts-to-captions.md",
+            "rawPath": "files/skills/media-use/audio/references/tts-to-captions.md",
+            "sha256": "15453b0400d145da7467c951b23c21ca01bfaa9339017516b731fed36cd663dd",
+            "bytes": 1750,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/tts-to-captions.md"
+          },
+          {
+            "path": "skills/media-use/audio/references/tts.md",
+            "relPath": "audio/references/tts.md",
+            "rawPath": "files/skills/media-use/audio/references/tts.md",
+            "sha256": "5f98d50c756f60dd834509772fc0fc6de1223acf860a07bb1316f2c3e12eb277",
+            "bytes": 14856,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/references/tts.md"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/audio.mjs",
+            "relPath": "audio/scripts/audio.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/audio.mjs",
+            "sha256": "34a015c06d42daca47f791bf317679e5e5303b370e8f87092c0026219c8f3fd7",
+            "bytes": 19631,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/audio.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/audio.test.mjs",
+            "relPath": "audio/scripts/audio.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/audio.test.mjs",
+            "sha256": "d993d5121c1410e84431421d2a05c4d79e6a19de548d260ceac2b0cfb6ea5020",
+            "bytes": 17734,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/audio.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/carve.mjs",
+            "relPath": "audio/scripts/carve.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/carve.mjs",
+            "sha256": "fe85ed38b0176f158c77b74f10aedee6c7c1229173bc5e0c9c9082bc9f82e81d",
+            "bytes": 26790,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/carve.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/carve.test.mjs",
+            "relPath": "audio/scripts/carve.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/carve.test.mjs",
+            "sha256": "bee16868cc730311b18fec0c04ca11d96a07c8f141e8827f1e5fb9865bbbdcfc",
+            "bytes": 29875,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/carve.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/extract-audio-data.py",
+            "relPath": "audio/scripts/extract-audio-data.py",
+            "rawPath": "files/skills/media-use/audio/scripts/extract-audio-data.py",
+            "sha256": "04e35ac64774addee4854db92e4a3bc331b056d76f73788a6f4f10e118887c7e",
+            "bytes": 8925,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/extract-audio-data.py"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/extract-audio-data.test.mjs",
+            "relPath": "audio/scripts/extract-audio-data.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/extract-audio-data.test.mjs",
+            "sha256": "666f19603fb89233851fe54ae3a0f1dab463be481bb503190c2a5dc0688a7662",
+            "bytes": 2309,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/extract-audio-data.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/gemini-pipeline.test.mjs",
+            "relPath": "audio/scripts/gemini-pipeline.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/gemini-pipeline.test.mjs",
+            "sha256": "994d02861e3822ee9ec389778351eb681f21a662b920cb6e787e035df6fbff09",
+            "bytes": 4942,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/gemini-pipeline.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/heygen-tts.mjs",
+            "relPath": "audio/scripts/heygen-tts.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/heygen-tts.mjs",
+            "sha256": "b1112e8eb563d242520defbb4b346e475cb45ad7ba5f364400f9bf20f654c281",
+            "bytes": 7262,
+            "executable": true,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/heygen-tts.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/heygen-tts.test.mjs",
+            "relPath": "audio/scripts/heygen-tts.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/heygen-tts.test.mjs",
+            "sha256": "3a8892db4663c8bf9d2376006e36c41cd0600db250ea454c6d15e2446b83a61f",
+            "bytes": 11506,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/heygen-tts.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/heygen-voice.mjs",
+            "relPath": "audio/scripts/heygen-voice.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/heygen-voice.mjs",
+            "sha256": "1ab6d29860c106b49ca0c3dec408d99a8d3297a5bbc953d21f1148c3d8568064",
+            "bytes": 3859,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/heygen-voice.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/heygen-voice.test.mjs",
+            "relPath": "audio/scripts/heygen-voice.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/heygen-voice.test.mjs",
+            "sha256": "d0920895246ee7679a424ffa36ed13d3f1bb7c03b8641c8bbb4a4efd4ede320b",
+            "bytes": 8536,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/heygen-voice.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/audio-carve.mjs",
+            "relPath": "audio/scripts/lib/audio-carve.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/audio-carve.mjs",
+            "sha256": "71bf36927961f5e8d1ab594b338fc05bdb0c624fe2ef08505de1f76a0ea98d09",
+            "bytes": 20158,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/audio-carve.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/audio-meta.mjs",
+            "relPath": "audio/scripts/lib/audio-meta.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/audio-meta.mjs",
+            "sha256": "94e1b4cf242362eeb52bb8a5665b5b50fe4ffdc7854f4366b82e290c33d03890",
+            "bytes": 1166,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/audio-meta.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/audio-meta.test.mjs",
+            "relPath": "audio/scripts/lib/audio-meta.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/audio-meta.test.mjs",
+            "sha256": "e6627824e12aec0c19c7d6f28cd8445ed6a341c846b873f467337e1af96e0e7a",
+            "bytes": 4591,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/audio-meta.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/bgm-volume.mjs",
+            "relPath": "audio/scripts/lib/bgm-volume.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/bgm-volume.mjs",
+            "sha256": "bb9debebdbd09724f6d07cd10b3982a076639664420ff8caf5f5a36ae7429a8c",
+            "bytes": 236,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/bgm-volume.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/bgm.launch.test.mjs",
+            "relPath": "audio/scripts/lib/bgm.launch.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/bgm.launch.test.mjs",
+            "sha256": "a8445f4631563c1728c8e94049bef86ef5ea3152b079d0cd151275b7042a5a60",
+            "bytes": 7803,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/bgm.launch.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/bgm.mjs",
+            "relPath": "audio/scripts/lib/bgm.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/bgm.mjs",
+            "sha256": "5ca10156135e61de142bc6ab517652076e840acfec0392e77fde22ec6dc6de10",
+            "bytes": 14194,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/bgm.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/bgm.test.mjs",
+            "relPath": "audio/scripts/lib/bgm.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/bgm.test.mjs",
+            "sha256": "c1d226f0891ad066745c3f6e44b9e101c89f9d06bebe45512250cac5e7530155",
+            "bytes": 13494,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/bgm.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/concurrency.mjs",
+            "relPath": "audio/scripts/lib/concurrency.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/concurrency.mjs",
+            "sha256": "36a28dc1a0528b5605cba29a593dd54a786ad6283611b09a634946b12a5ed32e",
+            "bytes": 527,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/concurrency.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/concurrency.test.mjs",
+            "relPath": "audio/scripts/lib/concurrency.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/concurrency.test.mjs",
+            "sha256": "daf0b162a9c3fc1a20cc22dff19566530e198459a10afcdf42ad39bec2426f55",
+            "bytes": 1654,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/concurrency.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/gemini-auth_test.py",
+            "relPath": "audio/scripts/lib/gemini-auth_test.py",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/gemini-auth_test.py",
+            "sha256": "5f524492aa5d4fa77c45bfed0002a33045677bd1c28027ff80554c9911f32b66",
+            "bytes": 4430,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/gemini-auth_test.py"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/gemini-auth.mjs",
+            "relPath": "audio/scripts/lib/gemini-auth.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/gemini-auth.mjs",
+            "sha256": "e549d41642c0e13881d70fccb885ca0bf9a41e4db53a29a7d12443ef6413503f",
+            "bytes": 1890,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/gemini-auth.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/gemini-auth.py",
+            "relPath": "audio/scripts/lib/gemini-auth.py",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/gemini-auth.py",
+            "sha256": "5ba85af3b5b46bfa04013f5d24b2c5b72dc7677b6cc5ef5ef926de82be4f8542",
+            "bytes": 1981,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/gemini-auth.py"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/gemini-auth.test.mjs",
+            "relPath": "audio/scripts/lib/gemini-auth.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/gemini-auth.test.mjs",
+            "sha256": "c63b96606de89bfa98309511d28938b8349341fd85de6138a73881f1a5e0e98a",
+            "bytes": 4675,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/gemini-auth.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/gemini-tts.mjs",
+            "relPath": "audio/scripts/lib/gemini-tts.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/gemini-tts.mjs",
+            "sha256": "560961701f6cf68e366be75218cc454711da7b3ee92f98f8a3322a24a7ecc3f1",
+            "bytes": 5190,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/gemini-tts.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/gemini-tts.test.mjs",
+            "relPath": "audio/scripts/lib/gemini-tts.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/gemini-tts.test.mjs",
+            "sha256": "a0d062e9ae1165e290f1612f29564b18a8f947feaa0682b64d06f916bd04f4d6",
+            "bytes": 10386,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/gemini-tts.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lib/heygen.mjs",
+            "relPath": "audio/scripts/lib/heygen.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lib/heygen.mjs",
+            "sha256": "bc2ec18650658c4dea990e65c458d91210cf73a61a96bbf642fc92b4e446e032",
+            "bytes": 25246,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/heygen.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lyria-recipe.py",
+            "relPath": "audio/scripts/lyria-recipe.py",
+            "rawPath": "files/skills/media-use/audio/scripts/lyria-recipe.py",
+            "sha256": "69ee05c2072732b2523a097306550591ffd6df9d2c7b870a1ca10bebc3f20533",
+            "bytes": 7353,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lyria-recipe.py"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/lyria-recipe.test.mjs",
+            "relPath": "audio/scripts/lyria-recipe.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/lyria-recipe.test.mjs",
+            "sha256": "27594d5fb15781a98c2a98f4dab6fa5d5cbd5bb2ee8d1cad92b58797d1a973c0",
+            "bytes": 5077,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lyria-recipe.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/media-input.test.mjs",
+            "relPath": "audio/scripts/media-input.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/media-input.test.mjs",
+            "sha256": "86629a7b03b2ceab1137457aa310c506ade174dbf5b7ad61bebb32ec061b4f50",
+            "bytes": 5574,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/media-input.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/recording.test.mjs",
+            "relPath": "audio/scripts/recording.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/recording.test.mjs",
+            "sha256": "754a1ca2507ccae30840c931468f905fd9da25de76743cc85fdfa6d53bf5c91d",
+            "bytes": 9625,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/recording.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/trusted_program.py",
+            "relPath": "audio/scripts/trusted_program.py",
+            "rawPath": "files/skills/media-use/audio/scripts/trusted_program.py",
+            "sha256": "9f73bb01cb9a85ec9968d7b4868338725d19592d347401e65d595bbce4e38f33",
+            "bytes": 2829,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/trusted_program.py"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/trusted-program.test.mjs",
+            "relPath": "audio/scripts/trusted-program.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/trusted-program.test.mjs",
+            "sha256": "00187804c173b1325ac1a7c30e3834bb9fe73d0f75f9516d3de4abb5f201baea",
+            "bytes": 3436,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/trusted-program.test.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/wait-bgm.mjs",
+            "relPath": "audio/scripts/wait-bgm.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/wait-bgm.mjs",
+            "sha256": "be67cbb1c7a02f8a122858ba0c1e9b2be63f514dcd2b67a89c0a410943748865",
+            "bytes": 8924,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/wait-bgm.mjs"
+          },
+          {
+            "path": "skills/media-use/audio/scripts/wait-bgm.test.mjs",
+            "relPath": "audio/scripts/wait-bgm.test.mjs",
+            "rawPath": "files/skills/media-use/audio/scripts/wait-bgm.test.mjs",
+            "sha256": "38000fdd8a2e26534d5330ed6cb8023b7153b6d3ed9d844c131a73e82fe523c9",
+            "bytes": 19140,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/wait-bgm.test.mjs"
+          },
+          {
+            "path": "skills/media-use/luts/index.json",
+            "relPath": "luts/index.json",
+            "rawPath": "files/skills/media-use/luts/index.json",
+            "sha256": "988ac83c14bc3a9ef09aa6ab64459a0aa9e766e96361738136970ec89df1675a",
+            "bytes": 1997,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/luts/index.json"
+          },
+          {
+            "path": "skills/media-use/luts/README.md",
+            "relPath": "luts/README.md",
+            "rawPath": "files/skills/media-use/luts/README.md",
+            "sha256": "c06cbbf2aab80cbf8aa25c83497202a63107a61e083b6c199a89d513e8096a3b",
+            "bytes": 1087,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/luts/README.md"
+          },
+          {
+            "path": "skills/media-use/references/audio.md",
+            "relPath": "references/audio.md",
+            "rawPath": "files/skills/media-use/references/audio.md",
+            "sha256": "3611ca8d4b711586320e984baa803a001f73753dc05d78b1a0b051beb787ab75",
+            "bytes": 4069,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/audio.md"
+          },
+          {
+            "path": "skills/media-use/references/grading.md",
+            "relPath": "references/grading.md",
+            "rawPath": "files/skills/media-use/references/grading.md",
+            "sha256": "430e2b57dfb64c3acfbdd02317ba967ebb580d42b348686ccffbc175d3de8392",
+            "bytes": 7150,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/grading.md"
+          },
+          {
+            "path": "skills/media-use/references/heygen.md",
+            "relPath": "references/heygen.md",
+            "rawPath": "files/skills/media-use/references/heygen.md",
+            "sha256": "df534822ba1f3b40df1320c1aba6a855e2b13f855ba7545c56b852f7176b6b19",
+            "bytes": 13525,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/heygen.md"
+          },
+          {
+            "path": "skills/media-use/references/local.md",
+            "relPath": "references/local.md",
+            "rawPath": "files/skills/media-use/references/local.md",
+            "sha256": "659271d787fe3bdd39f0bc32b1eeb03860b9c76c2672cb71b6bb8d4a88fe4385",
+            "bytes": 2626,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/local.md"
+          },
+          {
+            "path": "skills/media-use/references/media-treatment-recipes.md",
+            "relPath": "references/media-treatment-recipes.md",
+            "rawPath": "files/skills/media-use/references/media-treatment-recipes.md",
+            "sha256": "852e7e978af56c9e99ba14f19009da974cd78f99b399ca194dc416c31c49bda5",
+            "bytes": 35868,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/media-treatment-recipes.md"
+          },
+          {
+            "path": "skills/media-use/references/media-treatments.md",
+            "relPath": "references/media-treatments.md",
+            "rawPath": "files/skills/media-use/references/media-treatments.md",
+            "sha256": "4737913cdfa6c66289ba55716939e6797ac84465174035aa8982f0730b8eeb27",
+            "bytes": 15020,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/media-treatments.md"
+          },
+          {
+            "path": "skills/media-use/references/memory.md",
+            "relPath": "references/memory.md",
+            "rawPath": "files/skills/media-use/references/memory.md",
+            "sha256": "55477edafb7f9c8294cafd3f1633b7a1820d538695c0868f9c3ddb6b418dadbc",
+            "bytes": 3828,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/memory.md"
+          },
+          {
+            "path": "skills/media-use/references/meta.md",
+            "relPath": "references/meta.md",
+            "rawPath": "files/skills/media-use/references/meta.md",
+            "sha256": "d4a72f37d7db10db5d481aad70541710f3a7292b3b8d1d70b495d863e7678779",
+            "bytes": 7281,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/meta.md"
+          },
+          {
+            "path": "skills/media-use/references/mixing.md",
+            "relPath": "references/mixing.md",
+            "rawPath": "files/skills/media-use/references/mixing.md",
+            "sha256": "fc2a104b99fbb41e5c071e7a52e9265eacd265a7118feb120cee9077005e3dd4",
+            "bytes": 4819,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/mixing.md"
+          },
+          {
+            "path": "skills/media-use/references/operations.md",
+            "relPath": "references/operations.md",
+            "rawPath": "files/skills/media-use/references/operations.md",
+            "sha256": "3f1bbb1d0bb73243eb02dfd5e47b0432e726b342850b59d66b2e095bed4433ff",
+            "bytes": 15053,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/operations.md"
+          },
+          {
+            "path": "skills/media-use/references/resolve.md",
+            "relPath": "references/resolve.md",
+            "rawPath": "files/skills/media-use/references/resolve.md",
+            "sha256": "fe92df686b7a52a23c1928fbca3748c78cbdf11c6b90ce4de13e2c08fa451ae4",
+            "bytes": 11419,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/resolve.md"
+          },
+          {
+            "path": "skills/media-use/references/setup-providers.md",
+            "relPath": "references/setup-providers.md",
+            "rawPath": "files/skills/media-use/references/setup-providers.md",
+            "sha256": "c322f7f6ade7e5e5ef1f6d31c0e9a47781b6f82648fdc83e145bb9100a5c3273",
+            "bytes": 11111,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/setup-providers.md"
+          },
+          {
+            "path": "skills/media-use/references/telemetry-dashboard.md",
+            "relPath": "references/telemetry-dashboard.md",
+            "rawPath": "files/skills/media-use/references/telemetry-dashboard.md",
+            "sha256": "bdc30ad1ff84ebe7f5ca835acb9f47b33717e041ea79b41c6f0db489b86094a7",
+            "bytes": 4200,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/references/telemetry-dashboard.md"
+          },
+          {
+            "path": "skills/media-use/scripts/audio-duck.mjs",
+            "relPath": "scripts/audio-duck.mjs",
+            "rawPath": "files/skills/media-use/scripts/audio-duck.mjs",
+            "sha256": "829ec336c53c25b2629ef551cb990264e478a3a131a43a90d50f474de47ed741",
+            "bytes": 4189,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/audio-duck.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/compatibility.test.mjs",
+            "relPath": "scripts/compatibility.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/compatibility.test.mjs",
+            "sha256": "3263a2e82b06560d2c0ea9f7e41b3fe46bec624b70c539ccb121b880dae2250e",
+            "bytes": 1610,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/compatibility.test.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/dither.mjs",
+            "relPath": "scripts/dither.mjs",
+            "rawPath": "files/skills/media-use/scripts/dither.mjs",
+            "sha256": "5c8f8e70d5f94f1022a0da92265ebcb9cb8f3178a841dbeca6a30f263ac9fcb8",
+            "bytes": 10676,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/dither.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/dither.test.mjs",
+            "relPath": "scripts/dither.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/dither.test.mjs",
+            "sha256": "9a1e3c6ce0d9544bcf191e7fbbd5457c21b3a663da35eb4d06aa859f78f24b2f",
+            "bytes": 6786,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/dither.test.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/eval.mjs",
+            "relPath": "scripts/eval.mjs",
+            "rawPath": "files/skills/media-use/scripts/eval.mjs",
+            "sha256": "7627a734cad20cbe2c66af1c7530feac3f7152e7eb70b41aef0aee1ac7e4eb7f",
+            "bytes": 14930,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/eval.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/config-lock.mjs",
+            "relPath": "scripts/lib/config-lock.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/config-lock.mjs",
+            "sha256": "a9d1679e2039be38cd1756a1011f813ae4be0577c2ff77b9ed411b99b1c94275",
+            "bytes": 1520,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/config-lock.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/credit-limit.mjs",
+            "relPath": "scripts/lib/credit-limit.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/credit-limit.mjs",
+            "sha256": "99a43d9a4609c64d07ea5af39ad0a74c23f356b38baff78755a2145a77a13a8c",
+            "bytes": 2850,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/credit-limit.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/cutlist.mjs",
+            "relPath": "scripts/lib/cutlist.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/cutlist.mjs",
+            "sha256": "c395f49bdb602b29dfc1ea98b7f6d0d5d8781f00eca1c16d009d10e7ef0205be",
+            "bytes": 6381,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/cutlist.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/duck.mjs",
+            "relPath": "scripts/lib/duck.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/duck.mjs",
+            "sha256": "0930aea672a8cb204d344902cb90442491a8979f9f554f9c7c61cd13666a6846",
+            "bytes": 3849,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/duck.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/error-diffusion.mjs",
+            "relPath": "scripts/lib/error-diffusion.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/error-diffusion.mjs",
+            "sha256": "aa718fe95f98087979bab5ea31d68b8e45fbde0c5b874c6888ad21923fb45936",
+            "bytes": 6631,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/error-diffusion.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/index-gen.mjs",
+            "relPath": "scripts/lib/index-gen.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/index-gen.mjs",
+            "sha256": "a837b5319a2e916682293509b1665681479868cf37c222c7014fad071d7d7514",
+            "bytes": 2018,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/index-gen.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/link-safe-write.mjs",
+            "relPath": "scripts/lib/link-safe-write.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/link-safe-write.mjs",
+            "sha256": "9e66d32e1d13c6b72a5c6eb9a2b667a63b052546b1b46c75518e79ee94b9d793",
+            "bytes": 2945,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/link-safe-write.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/literal-media-input.mjs",
+            "relPath": "scripts/lib/literal-media-input.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/literal-media-input.mjs",
+            "sha256": "4722a6864661fab65d46b76eb23c1342fe1bc493275a5c73eb63208bdb0d0016",
+            "bytes": 2185,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/literal-media-input.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/manifest.mjs",
+            "relPath": "scripts/lib/manifest.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/manifest.mjs",
+            "sha256": "cfe3fce374b728ec1b409be0ea853f65c19fe5f5258a3bfaa9a75cb17892d87b",
+            "bytes": 10847,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/manifest.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/media-fetch.mjs",
+            "relPath": "scripts/lib/media-fetch.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/media-fetch.mjs",
+            "sha256": "2e7bdca4fa97e183091fdacd6c45a450f2d23a8c30522025b0666fba04503619",
+            "bytes": 4855,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/media-fetch.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/media-home.mjs",
+            "relPath": "scripts/lib/media-home.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/media-home.mjs",
+            "sha256": "7f69890d7b822f202b44ddec0d8176c767cd8b1da4dfc4d918599c6a05cfecb1",
+            "bytes": 730,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/media-home.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/npx-sync.mjs",
+            "relPath": "scripts/lib/npx-sync.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/npx-sync.mjs",
+            "sha256": "03346ebeb0e70153050dc5f36f5bafa63807d8e9d823ebf95a4250e9858de6d4",
+            "bytes": 3318,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/npx-sync.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/parakeet-words.mjs",
+            "relPath": "scripts/lib/parakeet-words.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/parakeet-words.mjs",
+            "sha256": "d5b66efe6cb8975beab2f523503113c3be3117e687ebc20695e7ab08c2ba1b4d",
+            "bytes": 1149,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/parakeet-words.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/prefs-store.mjs",
+            "relPath": "scripts/lib/prefs-store.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/prefs-store.mjs",
+            "sha256": "b72353cefa76f90c720dd35585b2f63c7f464f31edf2cc71e501a8b0e1a001d5",
+            "bytes": 6944,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/prefs-store.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/received-env.mjs",
+            "relPath": "scripts/lib/received-env.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/received-env.mjs",
+            "sha256": "41ce139c9756bfd2d873322412fb3880cb5792e42efbc3ebd6185744ba5043c7",
+            "bytes": 19644,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/received-env.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/recipe-store.mjs",
+            "relPath": "scripts/lib/recipe-store.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/recipe-store.mjs",
+            "sha256": "3edf99f5d57e55036f46d1904b2dee41866fa296de71b62c54033dfae25a3706",
+            "bytes": 17310,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/recipe-store.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/telemetry-opt-out.mjs",
+            "relPath": "scripts/lib/telemetry-opt-out.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/telemetry-opt-out.mjs",
+            "sha256": "53fe0cf3ace7a4e2a6be46d994b37938b93b5c4531026fbae97a288afbb6d06f",
+            "bytes": 728,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/telemetry-opt-out.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/telemetry.mjs",
+            "relPath": "scripts/lib/telemetry.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/telemetry.mjs",
+            "sha256": "a3fe425655981a23e345e1f6b94c1d0d4a74e783d6be47e8dc9570e9966a6b46",
+            "bytes": 9004,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/telemetry.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/telemetry.test.mjs",
+            "relPath": "scripts/lib/telemetry.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/telemetry.test.mjs",
+            "sha256": "6891b763999b03ee751359d82cb4daa2db33a2d6e91b5545157de6d6697832cf",
+            "bytes": 3588,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/telemetry.test.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/terminal-text.mjs",
+            "relPath": "scripts/lib/terminal-text.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/terminal-text.mjs",
+            "sha256": "5db8ae7e6b49a64a5b9cf14112074c6a52c14fb2f44e6cfffb883379fbea3054",
+            "bytes": 833,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/terminal-text.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/transcriptCutFade.mjs",
+            "relPath": "scripts/lib/transcriptCutFade.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/transcriptCutFade.mjs",
+            "sha256": "ee9c7ec28650cf0f6a0f1f21f1c6a1faa5e152337163cccc0cc9a109b3c99805",
+            "bytes": 911,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/transcriptCutFade.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/walk-budget.mjs",
+            "relPath": "scripts/lib/walk-budget.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/walk-budget.mjs",
+            "sha256": "c1464fbb5cc6cacac9ed691556feed48e4a8bd6e6bb094d6e791786bcc0d2d75",
+            "bytes": 385,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/walk-budget.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/windows-exe-search.mjs",
+            "relPath": "scripts/lib/windows-exe-search.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/windows-exe-search.mjs",
+            "sha256": "6a301aa13e97d3e2e3ba7520c350ebec1b09ecafba24afd6a6866d5c3eb3b10f",
+            "bytes": 640,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/windows-exe-search.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/lib/words.mjs",
+            "relPath": "scripts/lib/words.mjs",
+            "rawPath": "files/skills/media-use/scripts/lib/words.mjs",
+            "sha256": "bfc1f93523d2fc8ce55580b262efcca537c7feabaf029c1c6f33433591377adb",
+            "bytes": 728,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/words.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/memory-output.test.mjs",
+            "relPath": "scripts/memory-output.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/memory-output.test.mjs",
+            "sha256": "a0c6f53ac97ce71034f6bb397d1f1a359f042be668e28a479af31b2961fb3e1f",
+            "bytes": 7350,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/memory-output.test.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/prefs.mjs",
+            "relPath": "scripts/prefs.mjs",
+            "rawPath": "files/skills/media-use/scripts/prefs.mjs",
+            "sha256": "11f00db875882d60af0ad8719bb913bcbf0b08ef5f1b32738276806237f51dcd",
+            "bytes": 2469,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/prefs.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/recipe.mjs",
+            "relPath": "scripts/recipe.mjs",
+            "rawPath": "files/skills/media-use/scripts/recipe.mjs",
+            "sha256": "2c5dfe9649ac6d01ba20e2e5aae33dcb4dcadbd7d8300ec97038feb85b63758e",
+            "bytes": 4170,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/recipe.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/resolve-plugin.test.mjs",
+            "relPath": "scripts/resolve-plugin.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/resolve-plugin.test.mjs",
+            "sha256": "e80c1cc31f95d43f82fc27ddb056f7af52612a325793b75347299c5f46f834c8",
+            "bytes": 4508,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/resolve-plugin.test.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/resolve.mjs",
+            "relPath": "scripts/resolve.mjs",
+            "rawPath": "files/skills/media-use/scripts/resolve.mjs",
+            "sha256": "e9a38245675017a9ea5cf1893fbbec9288c6f6ae8dd531c602959a1a5ddd6f36",
+            "bytes": 786,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/resolve.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/transcribe.mjs",
+            "relPath": "scripts/transcribe.mjs",
+            "rawPath": "files/skills/media-use/scripts/transcribe.mjs",
+            "sha256": "31a6df767bb8fedb93fe82a948bd8c3501b776c096d760c81cfaef5901f35374",
+            "bytes": 8465,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/transcribe.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/transcribe.test.mjs",
+            "relPath": "scripts/transcribe.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/transcribe.test.mjs",
+            "sha256": "0bd7ea1262c543c751dbf744a3887902da2fa72cf6cee9626dfd8123027f12b9",
+            "bytes": 9725,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/transcribe.test.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/transcript-cut.mjs",
+            "relPath": "scripts/transcript-cut.mjs",
+            "rawPath": "files/skills/media-use/scripts/transcript-cut.mjs",
+            "sha256": "386672114ee6d845f1f9057ea58ca7e904983f80e8b3c463901e8673fae48cb4",
+            "bytes": 12643,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/transcript-cut.mjs"
+          },
+          {
+            "path": "skills/media-use/scripts/transcript-cut.test.mjs",
+            "relPath": "scripts/transcript-cut.test.mjs",
+            "rawPath": "files/skills/media-use/scripts/transcript-cut.test.mjs",
+            "sha256": "8deb7addc714e7612ba65aca0e89025c8e2f2482192c5a4afc4123c00615bcf9",
+            "bytes": 15075,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/transcript-cut.test.mjs"
+          }
+        ],
+        "skipped": [
+          {
+            "relPath": "(top-level files)",
+            "reason": "hidden-file",
+            "count": 1,
+            "examples": [
+              ".gitignore"
+            ]
+          },
+          {
+            "relPath": "audio/",
+            "reason": "binary-extension",
+            "count": 19,
+            "examples": [
+              "audio/assets/sfx/chime.mp3",
+              "audio/assets/sfx/click-soft.mp3",
+              "audio/assets/sfx/click.mp3"
+            ]
+          },
+          {
+            "relPath": "audio/",
+            "reason": "over-bundle-cap",
+            "count": 19,
+            "examples": [
+              "audio/scripts/lib/heygen.test.mjs",
+              "audio/scripts/lib/main-module.mjs",
+              "audio/scripts/lib/media-input.mjs"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 121230,
-  "forks": 20248,
+  "stars": 121236,
+  "forks": 20250,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T10:24:42.852Z",
+  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -45,7 +45,11 @@
       "sha256": "f196c03d1d929b2e46711b372b2dc49620bf52f32ef6b414b2471e9f1ffdad10",
       "bytes": 3946,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md"
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/complain/SKILL.md",
@@ -53,7 +57,22 @@
       "sha256": "e7782ba1d01c0db56b81ae0070bb5750b0d4b82d9e438a4428af5fd5c0c07f0b",
       "bytes": 4101,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md"
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/complain/LICENSE",
+            "relPath": "LICENSE",
+            "rawPath": "files/skills/complain/LICENSE",
+            "sha256": "d975cae6d31d9cf1c52574e5b900cfff05490f43654b0f415ab0c553e0217529",
+            "bytes": 1326,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/LICENSE"
+          }
+        ],
+        "skipped": []
+      }
     },
     {
       "path": "skills/paperclip-board/SKILL.md",
@@ -61,7 +80,11 @@
       "sha256": "d58c369091e54e266528c20ade62778f6562b9ed0e1a6fc0c3f50e5fec53c13f",
       "bytes": 25368,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md"
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/paperclip-converting-plans-to-tasks/SKILL.md",
@@ -69,7 +92,11 @@
       "sha256": "a58770b215d802d3810252c4ecf2020d29ac1d93fb2415694003281e15db76be",
       "bytes": 1528,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md"
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
     },
     {
       "path": "skills/paperclip-create-agent/SKILL.md",
@@ -77,7 +104,92 @@
       "sha256": "590f6dadc2fb46b3c75837ea58737059f0247a410b4a6364b91673cd34dc0704",
       "bytes": 10141,
       "fetchedAt": "2026-12-12T10:24:42.852Z",
-      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md"
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/paperclip-create-agent/references/agent-instruction-templates.md",
+            "relPath": "references/agent-instruction-templates.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/agent-instruction-templates.md",
+            "sha256": "9ce87fc420b41e951cab664655886d0ee50fa253cb5b8647b4a7afa4a6082d2d",
+            "bytes": 1305,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/agent-instruction-templates.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/agents/coder.md",
+            "relPath": "references/agents/coder.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/agents/coder.md",
+            "sha256": "e04a25fbc8bb29910b2f4a3719730b8840553b0524ce1ec570617701aca20650",
+            "bytes": 746,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/agents/coder.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/agents/qa.md",
+            "relPath": "references/agents/qa.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/agents/qa.md",
+            "sha256": "2f1fc8f4c082ccac9f0a0428c8fba8e12fc50405dc39f3d3976da0afd2f25676",
+            "bytes": 672,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/agents/qa.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/agents/securityengineer.md",
+            "relPath": "references/agents/securityengineer.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/agents/securityengineer.md",
+            "sha256": "9eecf981844ab1f5896dd1bae6b76acce8471c448841608c5655497d691ba1a0",
+            "bytes": 1576,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/agents/securityengineer.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/agents/uxdesigner.md",
+            "relPath": "references/agents/uxdesigner.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/agents/uxdesigner.md",
+            "sha256": "f6341c7dd4ce19b7f90e613ad1b46b3f4ba2b5ac19bde1b7b3b4a60ec0376b43",
+            "bytes": 735,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/agents/uxdesigner.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/api-reference.md",
+            "relPath": "references/api-reference.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/api-reference.md",
+            "sha256": "f43bd2f74d60a9f019af1c037584f2cb4bb2b1f66f503a60eca80278676bded1",
+            "bytes": 3187,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/api-reference.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/baseline-role-guide.md",
+            "relPath": "references/baseline-role-guide.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/baseline-role-guide.md",
+            "sha256": "0841c5c483526d8d64c7217df7164bca7f3f03edcf4578f2baefcca01cd156b0",
+            "bytes": 1087,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/baseline-role-guide.md"
+          },
+          {
+            "path": "skills/paperclip-create-agent/references/draft-review-checklist.md",
+            "relPath": "references/draft-review-checklist.md",
+            "rawPath": "files/skills/paperclip-create-agent/references/draft-review-checklist.md",
+            "sha256": "1cbe0577a9888f31467f5c7beea01d0aa6435da2a0f577b5fdd3b5fe773984ad",
+            "bytes": 1837,
+            "executable": false,
+            "fetchedAt": "2026-12-12T12:21:51.408Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/draft-review-checklist.md"
+          }
+        ],
+        "skipped": []
+      }
     }
   ]
 }
