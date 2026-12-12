@@ -1,20 +1,27 @@
-# skills-foundry 每日自动化：收集 → 规则改造 →（可选 LLM 改造）→ 校验 → 回提交
-# 用法：把本文件内容粘贴到仓库的 .github/workflows/daily.yml（见 docs/OPERATIONS.md）
+# skills-foundry daily automation: collect -> rule curation -> (optional LLM
+# curation) -> validate -> commit back -> build catalog site -> deploy Pages.
+# Pages prerequisite (one time): repository Settings -> Pages -> Build and
+# deployment -> Source: GitHub Actions.
+# Usage: paste this file's contents into .github/workflows/daily.yml in the
+# repository (see docs/OPERATIONS.md).
 name: daily-skills-foundry
 
 on:
   schedule:
-    # 每日 01:17 UTC = 北京时间 09:17（避开整点，GitHub 整点调度易延迟/丢弃）
+    # Daily 01:17 UTC = 09:17 Beijing time (off the hour; GitHub on-the-hour
+    # schedules are prone to delay/drop)
     - cron: "17 1 * * *"
   workflow_dispatch:
     inputs:
       limit:
-        description: "本次收集仓库上限"
+        description: "Max repos to collect in this run"
         required: false
         default: "10"
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: daily-skills-foundry
@@ -31,15 +38,15 @@ jobs:
         with:
           node-version: 22
 
-      - name: 收集（raw/ 原样存档，限量）
+      - name: Collect (archive originals under raw/, rate-limited)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/collect.mjs --limit=${{ inputs.limit || '10' }}
 
-      - name: 规则改造（分类/frontmatter/安全扫描 → skills/ + catalog）
+      - name: Rule curation (classify/frontmatter/safety scan -> skills/ + catalog)
         run: node scripts/curate.mjs
 
-      - name: LLM 改造（可选，配置 LLM_API_KEY secret 后启用）
+      - name: LLM curation (optional, enabled by the LLM_API_KEY secret)
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
@@ -49,20 +56,39 @@ jobs:
             node scripts/llm-curate.mjs --limit=5
             node scripts/curate.mjs
           else
-            echo "未配置 LLM_API_KEY，跳过 LLM 改造"
+            echo "LLM_API_KEY not configured; skipping LLM curation"
           fi
 
-      - name: 校验（raw hash / catalog / 分发门禁）
+      - name: Validate (raw hashes / catalog / distribution gates)
         run: node scripts/check.mjs
 
-      - name: 回提交变更
+      - name: Commit changes back
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add raw skills catalog.json README.md data/overrides.json
+          git add raw skills catalog.json INDEX.md README.md data/overrides.json
           if git diff --cached --quiet; then
-            echo "无变更，不提交"
+            echo "No changes; nothing to commit"
           else
-            git commit -m "chore: 每日收集与改造 $(date -u +%F)"
+            git commit -m "chore: daily collect and curate $(date -u +%F)"
             git push
           fi
+
+      - name: Build catalog site (dist-site/)
+        run: node scripts/site.mjs
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-site
+
+  deploy-pages:
+    needs: collect-curate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
