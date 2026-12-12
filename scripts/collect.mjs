@@ -1,28 +1,39 @@
 #!/usr/bin/env node
-// skills-foundry collection layer: fetches SKILL.md files from popular agent-skills
-// repos on GitHub and archives them as-is under raw/ (immutable archive plus
-// source/license/time/hash metadata).
+// skills-foundry collection layer: fetches skill directory bundles (SKILL.md plus
+// same-directory companion text files: references/, scripts/, assets/,
+// templates/, ...) from popular agent-skills repos on GitHub and archives them
+// as-is under raw/ (immutable archive plus source/license/time/hash metadata).
+// A SKILL.md alone is often incomplete; the bundle is the collection unit.
+// References escaping the skill directory (../other-skill/...) are not followed
+// here; curate records them as catalog dependencies.
 //
 // Candidate logic matches the repo-of-the-day Skills chart: topic:agent-skills /
 // claude-skills plus the keywords "agent skills" / "claude skills", active within
 // activeDays, ranked by the same lifetime score (velocity/stars/forks/recency/
 // license/description/topics, out of 100).
 //
-// Safety red line: collected content is untrusted input. Text only (SKILL.md and
-// root LICENSE), with size limits, UTF-8 validation, and path validation; nothing
-// is ever executed, checked out, or run. The git transport is a blobless clone
-// with ls-tree/show read-only extraction, no working-tree checkout.
+// Safety red line: collected content is untrusted input. Text only (SKILL.md,
+// bundle companion files, root LICENSE), with per-file/per-bundle size and count
+// limits, UTF-8 validation, and path validation; binary, symlink, hidden, and
+// credential-named files are skipped and recorded in meta, never archived.
+// Nothing is ever executed, checked out, or run. The git transport is a blobless
+// clone with ls-tree/show read-only extraction, no working-tree checkout.
 //
 // Usage: node scripts/collect.mjs [--limit=10] [--max-candidates=40]
-//        [--transport=auto|api|git] [--seed=<data.json>] [--dry-run]
+//        [--transport=auto|api|git] [--seed=<data.json>] [--only-existing]
+//        [--dry-run]
+// --only-existing re-collects only repos already archived under raw/ (bundle
+// backfill / refresh), bypassing candidate search.
 // Env: GITHUB_TOKEN optional (the built-in Actions token works); without a token
 // the git transport is used as fallback.
 import { execFile } from 'node:child_process';
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { promisify } from 'node:util';
-import { ROOT, loadConfig, sha256, slugify } from './lib.mjs';
+import {
+  BUNDLE_DIRS, ROOT, extractBundleReferences, loadConfig, sha256, slugify,
+} from './lib.mjs';
 
 const execFileP = promisify(execFile);
 const args = Object.fromEntries(process.argv.slice(2).map((a) => {
@@ -31,10 +42,15 @@ const args = Object.fromEntries(process.argv.slice(2).map((a) => {
 }));
 const config = await loadConfig();
 const cfg = { ...config.collect };
+cfg.bundle = {
+  maxFilesPerSkill: 100, maxFileBytes: 262144, maxTotalBytesPerSkill: 2097152,
+  ...(config.collect.bundle ?? {}),
+};
 if (args.limit) cfg.limit = +args.limit;
 if (args['max-candidates']) cfg.maxCandidates = +args['max-candidates'];
 const transport = args.transport ?? 'auto';
 const dryRun = !!args['dry-run'];
+const onlyExisting = !!args['only-existing'];
 const DAY = 86_400_000;
 const now = new Date();
 
@@ -78,6 +94,41 @@ const licenseOf = (r) => {
 };
 
 async function candidates() {
+  if (onlyExisting) {
+    // Bundle backfill / refresh: re-collect exactly the repos already in raw/,
+    // keeping their archived score; no candidate search, no new repos.
+    const ranked = [];
+    let slugs = [];
+    try {
+      slugs = (await readdir(join(ROOT, 'raw'), { withFileTypes: true }))
+        .filter((e) => e.isDirectory()).map((e) => e.name).sort();
+    } catch { /* no raw/ yet */ }
+    for (const slug of slugs) {
+      let meta;
+      try { meta = JSON.parse(await readFile(join(ROOT, 'raw', slug, 'meta.json'), 'utf8')); }
+      catch { continue; }
+      ranked.push({
+        score: meta.score ?? 0,
+        repo: {
+          full_name: meta.fullName,
+          name: meta.fullName.split('/')[1],
+          description: meta.description ?? '',
+          stargazers_count: meta.stars ?? 0,
+          forks_count: meta.forks ?? 0,
+          topics: meta.topics ?? [],
+          license: meta.license ? { spdx_id: meta.license } : null,
+          html_url: meta.htmlUrl,
+          created_at: meta.firstCollectedAt,
+          pushed_at: meta.lastCollectedAt,
+          default_branch: meta.defaultBranch ?? null,
+          fork: false, archived: false,
+        },
+      });
+    }
+    ranked.sort((a, b) => b.score - a.score);
+    console.log(`only-existing: ${ranked.length} archived repos to re-collect`);
+    return ranked;
+  }
   const byName = new Map();
   if (args.seed) {
     // optional: seed directly from repo-of-the-day dist/data.json skillsTop
@@ -117,38 +168,230 @@ async function candidates() {
   return ranked;
 }
 
-// ---------- repo file listing and content extraction (api / git transports) ----------
+// ---------- repo file listing and bundle extraction (api / git transports) ----------
 const isSkillPath = (p) => /(^|\/)SKILL\.md$/i.test(p);
 const isLicensePath = (p) => /^(LICENSE|LICENCE|COPYING)(\.(md|txt))?$/i.test(p);
 const safePath = (p) => !p.startsWith('/') && !p.split('/').includes('..') && !p.includes('\\') && !p.includes('\0');
+const skillDirOf = (p) => (p.includes('/') ? p.slice(0, p.lastIndexOf('/')) : '');
 
-function pickFiles(entries) {
-  // entries: [{path, size}] -> pick SKILL.md files (shallow paths first) + root LICENSE
+// Bundle companion rules. The skill directory is the bundle; nested skill
+// directories are separate units and excluded. For a repo-root SKILL.md the
+// bundle is only the well-known companion subdirs plus top-level text files
+// (the rest of the repo is not part of the skill).
+const EXCLUDED_DIRS = new Set([
+  'node_modules', '.git', '.github', 'dist', 'build', 'out', 'target',
+  'vendor', 'coverage', '__pycache__', '.venv', 'venv', '.next', '.cache', 'tmp',
+]);
+const BINARY_EXTS = new Set([
+  'png', 'jpg', 'jpeg', 'gif', 'webp', 'avif', 'ico', 'bmp', 'tif', 'tiff',
+  'pdf', 'zip', 'tar', 'gz', 'bz2', 'xz', '7z', 'rar', 'mp3', 'wav', 'ogg',
+  'flac', 'm4a', 'mp4', 'mov', 'webm', 'avi', 'mkv', 'woff', 'woff2', 'ttf',
+  'otf', 'eot', 'exe', 'dll', 'so', 'dylib', 'bin', 'dat', 'db', 'sqlite',
+  'pyc', 'class', 'jar', 'war', 'wasm', 'psd', 'ai', 'sketch', 'fig',
+  'blend', 'glb', 'gltf', 'usd', 'obj', 'fbx', 'hdr', 'exr',
+]);
+const CREDENTIAL_NAME = /(^|[._-])(credentials?|secrets?|private[-_]?key)([._-]|$)/i;
+const isCredentialName = (base) => CREDENTIAL_NAME.test(base)
+  || /\.(pem|key|p12|pfx)$/i.test(base) || /^id_(rsa|ed25519|ecdsa)/i.test(base);
+const extOf = (p) => {
+  const base = p.split('/').pop();
+  return base.includes('.') ? base.split('.').pop().toLowerCase() : '';
+};
+
+function pickSkills(entries) {
   const skills = entries
-    .filter((e) => isSkillPath(e.path) && safePath(e.path) && e.size > 0 && e.size <= cfg.maxFileBytes)
+    .filter((e) => e.type === 'blob' && e.mode !== '120000'
+      && isSkillPath(e.path) && safePath(e.path) && e.size > 0 && e.size <= cfg.maxFileBytes)
     .sort((a, b) => a.path.split('/').length - b.path.split('/').length || a.path.localeCompare(b.path))
     .slice(0, cfg.maxSkillsPerRepo);
-  const license = entries.find((e) => isLicensePath(e.path) && e.size > 0 && e.size <= cfg.maxFileBytes) ?? null;
+  const license = entries.find((e) => e.type === 'blob' && e.mode !== '120000'
+    && isLicensePath(e.path) && e.size > 0 && e.size <= cfg.maxFileBytes) ?? null;
   return { skills, license };
+}
+
+// Companion candidates for one skill. Returns { include, skipped } where
+// skipped records why each non-archived file was left out (binary / oversize /
+// symlink / hidden / credential-named / excluded or nested-skill directory).
+// Directory-level exclusions are aggregated so node_modules/ cannot flood meta.
+function pickBundle(entries, skill, skillText) {
+  const dir = skillDirOf(skill.path);
+  const nestedDirs = [...new Set(entries.filter((e) => isSkillPath(e.path))
+    .map((e) => skillDirOf(e.path)))].filter((d) => d !== dir);
+  const include = [];
+  const skipped = [];
+  const aggregated = new Map();
+  const aggregate = (relDir, reason) => {
+    const key = `${relDir}|${reason}`;
+    const prev = aggregated.get(key);
+    if (prev) prev.count++;
+    else {
+      const entry = { relPath: `${relDir}/`, reason, count: 1 };
+      aggregated.set(key, entry);
+      skipped.push(entry);
+    }
+  };
+  for (const e of entries) {
+    if (e.type === 'tree') continue; // directory entries are not bundle files
+    if (e.path === skill.path || isSkillPath(e.path) || !safePath(e.path)) continue;
+    let rel;
+    if (dir === '') {
+      rel = e.path;
+      const first = rel.split('/')[0];
+      // root skill: runtime companion subdirs only (docs/ and data/ trees at
+      // repo root are project material, not skill bundle, and would fill the cap)
+      const rootDirs = BUNDLE_DIRS.filter((d) => d !== 'docs' && d !== 'data');
+      if (rel.includes('/') && !rootDirs.includes(first)) continue; // not part of a root skill
+      if (!rel.includes('/') && isLicensePath(rel)) continue; // archived separately
+    } else {
+      if (!e.path.startsWith(`${dir}/`)) continue;
+      rel = e.path.slice(dir.length + 1);
+    }
+    const segs = rel.split('/');
+    const nested = nestedDirs.find((d) => d && (e.path === d || e.path.startsWith(`${d}/`)));
+    if (nested) { aggregate(rel.slice(0, rel.length - (e.path.length - nested.length)) || segs[0], 'nested-skill-directory'); continue; }
+    const excludedSeg = segs.slice(0, -1).find((s) => EXCLUDED_DIRS.has(s));
+    if (excludedSeg) { aggregate(segs.slice(0, segs.indexOf(excludedSeg) + 1).join('/'), 'excluded-directory'); continue; }
+    const hiddenSeg = segs.find((s) => s.startsWith('.'));
+    if (hiddenSeg) {
+      if (segs.length > 1 && hiddenSeg !== segs[segs.length - 1]) {
+        aggregate(segs.slice(0, segs.indexOf(hiddenSeg) + 1).join('/'), 'hidden-directory');
+      } else skipped.push({ relPath: rel, reason: 'hidden-file', bytes: e.size });
+      continue;
+    }
+    if (e.type !== 'blob') { skipped.push({ relPath: rel, reason: `not-a-file (${e.type})`, bytes: e.size }); continue; }
+    if (e.mode === '120000') { skipped.push({ relPath: rel, reason: 'symlink', bytes: e.size }); continue; }
+    if (isCredentialName(segs[segs.length - 1])) { skipped.push({ relPath: rel, reason: 'credential-named-file', bytes: e.size }); continue; }
+    if (BINARY_EXTS.has(extOf(rel))) { skipped.push({ relPath: rel, reason: 'binary-extension', bytes: e.size }); continue; }
+    if (e.size > cfg.bundle.maxFileBytes) { skipped.push({ relPath: rel, reason: 'oversize', bytes: e.size }); continue; }
+    include.push({ ...e, relPath: rel, executable: e.mode === '100755' });
+  }
+  // Priority under the caps: files the SKILL.md actually references first, then
+  // reference/template/section material, scripts, examples, assets, the rest.
+  const referenced = extractBundleReferences(skillText);
+  // also honor install-path references like ~/.claude/skills/<name>/bin/run
+  // and <skill-dir>/bin/run, which name this bundle from outside it
+  for (const m of skillText.matchAll(new RegExp(
+    `(?:skills/[^/\\s]+|${(dir.split('/').pop() || '(?!)').replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})/((?:${BUNDLE_DIRS.join('|')})/[A-Za-z0-9._\\-/]+)`, 'g'))) {
+    if (!referenced.includes(m[1])) referenced.push(m[1]);
+  }
+  const refRank = new Map(referenced.map((r, i) => [r, i]));
+  const dirPriority = [
+    'references', 'reference', 'templates', 'template', 'sections', 'prompts',
+    'prompt', 'scripts', 'script', 'bin', 'lib', 'agents', 'commands',
+    'hooks', 'docs', 'examples', 'example', 'evals', 'eval', 'data', 'assets', 'asset',
+  ];
+  const rank = (f) => {
+    if (refRank.has(f.relPath)) return [0, refRank.get(f.relPath), f.relPath];
+    const first = f.relPath.split('/')[0];
+    const dp = f.relPath.includes('/') ? dirPriority.indexOf(first) : -1;
+    return [1, dp === -1 ? dirPriority.length : dp, f.relPath.split('/').length, f.relPath];
+  };
+  include.sort((a, b) => {
+    const ra = rank(a); const rb = rank(b);
+    for (let i = 0; i < Math.max(ra.length, rb.length); i++) {
+      if (ra[i] === rb[i]) continue;
+      return typeof ra[i] === 'string' ? String(ra[i]).localeCompare(String(rb[i])) : (ra[i] ?? 0) - (rb[i] ?? 0);
+    }
+    return 0;
+  });
+  skipped.sort((a, b) => a.relPath.localeCompare(b.relPath) || a.reason.localeCompare(b.reason));
+  return { include, skipped };
+}
+
+async function mapLimit(items, limit, fn) {
+  const out = new Array(items.length);
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) {
+      const i = next++;
+      out[i] = await fn(items[i], i);
+    }
+  }));
+  return out;
+}
+
+// Shared assembly: fetch SKILL.md files, then each skill's bundle companions
+// under the caps, validating text. Non-text companions are skipped + recorded,
+// never fatal to the repo. fetchRaw(path) -> Buffer, supplied by the transport.
+async function assemble(entries, fetchRaw, branch, truncated) {
+  const { skills, license } = pickSkills(entries);
+  const cache = new Map();
+  const fetchCached = (p) => {
+    if (!cache.has(p)) {
+      cache.set(p, (async () => {
+        try { return await fetchRaw(p); }
+        catch { return fetchRaw(p); } // one retry for transient failures
+      })());
+    }
+    return cache.get(p);
+  };
+  const files = await mapLimit(skills, 4, async (s) => {
+    const content = await fetchCached(s.path);
+    const text = decodeText(content, s.path); // SKILL.md must be text; fatal otherwise
+    const { include, skipped } = pickBundle(entries, s, text);
+    const bundle = [];
+    let totalBytes = 0;
+    for (const f of include) {
+      if (bundle.length >= cfg.bundle.maxFilesPerSkill
+        || totalBytes + f.size > cfg.bundle.maxTotalBytesPerSkill) {
+        skipped.push({ relPath: f.relPath, reason: 'over-bundle-cap', bytes: f.size });
+        continue;
+      }
+      let buf;
+      try { buf = await fetchCached(f.path); }
+      catch (e) { skipped.push({ relPath: f.relPath, reason: `fetch-failed: ${e.message}`, bytes: f.size }); continue; }
+      if (buf.length > cfg.bundle.maxFileBytes) {
+        skipped.push({ relPath: f.relPath, reason: 'oversize', bytes: buf.length });
+        continue;
+      }
+      try { decodeText(buf, f.path, cfg.bundle.maxFileBytes); }
+      catch { skipped.push({ relPath: f.relPath, reason: 'not-text', bytes: buf.length }); continue; }
+      totalBytes += buf.length;
+      bundle.push({ path: f.path, relPath: f.relPath, size: buf.length, executable: f.executable, content: buf });
+    }
+    // Aggregate bulk skips (hundreds of binary/over-cap files) by top directory
+    // + reason, keeping exact entries for files the SKILL.md references so
+    // missing-reference reporting stays precise.
+    const referencedSet = new Set(extractBundleReferences(text));
+    const exact = [];
+    const groups = new Map();
+    for (const sk of skipped) {
+      if (referencedSet.has(sk.relPath) || sk.count !== undefined) { exact.push(sk); continue; }
+      const top = sk.relPath.includes('/') ? sk.relPath.split('/')[0] : '(top-level)';
+      const key = `${top}|${sk.reason}`;
+      const g = groups.get(key) ?? {
+        relPath: top === '(top-level)' ? '(top-level files)' : `${top}/`,
+        reason: sk.reason, count: 0, examples: [],
+      };
+      g.count++;
+      if (g.examples.length < 3) g.examples.push(sk.relPath);
+      groups.set(key, g);
+    }
+    const bundleSkipped = [...exact, ...groups.values()]
+      .sort((a, b) => a.relPath.localeCompare(b.relPath) || a.reason.localeCompare(b.reason));
+    return { ...s, content, bundle, bundleSkipped };
+  });
+  return {
+    branch,
+    truncated,
+    files,
+    licenseFile: license ? { ...license, content: await fetchCached(license.path) } : null,
+  };
 }
 
 async function viaApi(r) {
   const branch = r.default_branch ?? (await ghJson(`https://api.github.com/repos/${r.full_name}`)).default_branch;
   const tree = await ghJson(`https://api.github.com/repos/${r.full_name}/git/trees/${encodeURIComponent(branch)}?recursive=1`);
-  const entries = (tree.tree ?? []).filter((e) => e.type === 'blob').map((e) => ({ path: e.path, size: e.size ?? 0 }));
-  const { skills, license } = pickFiles(entries);
+  const entries = (tree.tree ?? []).map((e) => ({
+    path: e.path, size: e.size ?? 0, mode: e.mode ?? '100644', type: e.type,
+  }));
   const fetchRaw = async (p) => {
     const url = `https://raw.githubusercontent.com/${r.full_name}/${branch}/${p.split('/').map(encodeURIComponent).join('/')}`;
     const res = await fetch(url, { headers: { 'User-Agent': 'skills-foundry' } });
     if (!res.ok) throw new Error(`raw ${res.status} ${p}`);
     return Buffer.from(await res.arrayBuffer());
   };
-  return {
-    branch,
-    truncated: !!tree.truncated,
-    files: await Promise.all(skills.map(async (s) => ({ ...s, content: await fetchRaw(s.path) }))),
-    licenseFile: license ? { ...license, content: await fetchRaw(license.path) } : null,
-  };
+  return assemble(entries, fetchRaw, branch, !!tree.truncated);
 }
 
 async function viaGit(r) {
@@ -163,18 +406,15 @@ async function viaGit(r) {
     const { stdout } = await execFileP('git', ['-C', dir, 'ls-tree', '-r', '-l', '-z', 'HEAD'],
       { env, timeout: 60_000, maxBuffer: 64 * 1024 * 1024 });
     const entries = stdout.split('\0').filter(Boolean).map((line) => {
-      const m = line.match(/^\d+ blob [0-9a-f]+\s+(\d+|-)\t(.+)$/s);
-      return m ? { size: m[1] === '-' ? 0 : +m[1], path: m[2] } : null;
+      const m = line.match(/^(\d+) (\w+) [0-9a-f]+\s+(\d+|-)\t(.+)$/s);
+      return m ? { mode: m[1], type: m[2], size: m[3] === '-' ? 0 : +m[3], path: m[4] } : null;
     }).filter(Boolean);
-    const { skills, license } = pickFiles(entries);
     const show = async (p) => {
       const { stdout: buf } = await execFileP('git', ['-C', dir, 'show', `HEAD:${p}`],
-        { env, timeout: 60_000, maxBuffer: cfg.maxFileBytes + 1024, encoding: 'buffer' });
+        { env, timeout: 60_000, maxBuffer: Math.max(cfg.maxFileBytes, cfg.bundle.maxFileBytes) + 1024, encoding: 'buffer' });
       return buf;
     };
-    const files = [];
-    for (const s of skills) files.push({ ...s, content: await show(s.path) });
-    return { branch, truncated: false, files, licenseFile: license ? { ...license, content: await show(license.path) } : null };
+    return await assemble(entries, show, branch, false);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
@@ -192,10 +432,39 @@ async function fetchRepo(r) {
 }
 
 // ---------- raw/ as-is archive (immutable: same hash not rewritten, changes versioned) ----------
-function decodeText(buf, path) {
-  if (buf.length > cfg.maxFileBytes) throw new Error(`${path} exceeds size limit ${cfg.maxFileBytes}`);
+function decodeText(buf, path, maxBytes = cfg.maxFileBytes) {
+  if (buf.length > maxBytes) throw new Error(`${path} exceeds size limit ${maxBytes}`);
   if (buf.includes(0)) throw new Error(`${path} contains NUL bytes; not text, rejected`);
   return new TextDecoder('utf-8', { fatal: true }).decode(buf); // throws on invalid UTF-8
+}
+
+const versionedRel = (sourcePath, hash) => {
+  const dir = dirname(sourcePath);
+  const base = sourcePath.split('/').pop();
+  const dot = base.lastIndexOf('.');
+  const name = dot > 0 ? `${base.slice(0, dot)}.${hash.slice(0, 12)}${base.slice(dot)}`
+    : `${base}.${hash.slice(0, 12)}`;
+  return join('files', dir === '.' ? '' : dir, name);
+};
+
+// Write content into the archive without ever modifying an existing file:
+// identical existing content is left untouched; different content at the
+// canonical path goes to a hash-versioned sibling, old version kept.
+async function storeImmutable(repoDir, sourcePath, content, hash) {
+  const canonical = join('files', sourcePath);
+  for (const rel of [canonical, versionedRel(sourcePath, hash)]) {
+    try {
+      const existing = await readFile(join(repoDir, rel));
+      if (sha256(existing) === hash) return rel.split('\\').join('/');
+      continue; // occupied by different content; try the versioned name
+    } catch { /* not present yet */ }
+    if (!dryRun) {
+      await mkdir(join(repoDir, dirname(rel)), { recursive: true });
+      await writeFile(join(repoDir, rel), content);
+    }
+    return rel.split('\\').join('/');
+  }
+  throw new Error(`archive path collision for ${sourcePath}`);
 }
 
 async function storeRepo(r, score, fetched) {
@@ -207,29 +476,59 @@ async function storeRepo(r, score, fetched) {
   const license = licenseOf(r);
   const skills = [];
   let changed = false;
+  let bundleFiles = 0;
+  let bundleSkipped = 0;
 
   for (const f of fetched.files) {
     decodeText(f.content, f.path); // validate text; store original bytes as-is
     const hash = sha256(f.content);
     const prev = prevByPath.get(f.path);
-    if (prev && prev.sha256 === hash) { skills.push(prev); continue; }
-    // new file or changed content: changes go to a versioned file, old version kept
-    const rel = prev
-      ? join('files', dirname(f.path), `SKILL.${hash.slice(0, 12)}.md`)
-      : join('files', f.path);
-    if (!dryRun) {
-      await mkdir(join(repoDir, dirname(rel)), { recursive: true });
-      await writeFile(join(repoDir, rel), f.content);
+    const skillChanged = !prev || prev.sha256 !== hash;
+    const rawPath = skillChanged
+      ? await storeImmutable(repoDir, f.path, f.content, hash)
+      : prev.rawPath;
+    if (skillChanged) changed = true;
+
+    // bundle companions: same immutable rules, keyed by source path
+    const prevBundleByPath = new Map((prev?.bundle?.files ?? []).map((b) => [b.path, b]));
+    const bundleFileEntries = [];
+    for (const b of f.bundle ?? []) {
+      const bHash = sha256(b.content);
+      const bPrev = prevBundleByPath.get(b.path);
+      if (bPrev && bPrev.sha256 === bHash) {
+        bundleFileEntries.push({ ...bPrev, relPath: b.relPath, executable: b.executable });
+        continue;
+      }
+      const bRawPath = await storeImmutable(repoDir, b.path, b.content, bHash);
+      changed = true;
+      bundleFileEntries.push({
+        path: b.path,
+        relPath: b.relPath,
+        rawPath: bRawPath,
+        sha256: bHash,
+        bytes: b.content.length,
+        executable: b.executable,
+        fetchedAt: now.toISOString(),
+        sourceUrl: `https://github.com/${r.full_name}/blob/${fetched.branch}/${b.path}`,
+        ...(bPrev ? { previousSha256: bPrev.sha256 } : {}),
+      });
     }
-    changed = true;
+    bundleFileEntries.sort((a, b) => a.relPath.localeCompare(b.relPath));
+    const skipped = f.bundleSkipped ?? [];
+    bundleFiles += bundleFileEntries.length;
+    bundleSkipped += skipped.length;
+    if (JSON.stringify(prev?.bundle?.skipped ?? null) !== JSON.stringify(skipped)) changed = true;
+    if ((prev?.bundle?.files?.length ?? 0) !== bundleFileEntries.length) changed = true;
+
     skills.push({
       path: f.path,
-      rawPath: rel.split('\\').join('/'),
+      rawPath,
       sha256: hash,
       bytes: f.content.length,
-      fetchedAt: now.toISOString(),
+      fetchedAt: skillChanged ? now.toISOString() : prev.fetchedAt,
       sourceUrl: `https://github.com/${r.full_name}/blob/${fetched.branch}/${f.path}`,
-      ...(prev ? { previousSha256: prev.sha256 } : {}),
+      ...(skillChanged && prev ? { previousSha256: prev.sha256 } : {}),
+      bundle: { files: bundleFileEntries, skipped },
     });
   }
 
@@ -238,12 +537,8 @@ async function storeRepo(r, score, fetched) {
     decodeText(fetched.licenseFile.content, fetched.licenseFile.path);
     const hash = sha256(fetched.licenseFile.content);
     if (!licenseFile || licenseFile.sha256 !== hash) {
-      const rel = join('files', fetched.licenseFile.path);
-      if (!dryRun) {
-        await mkdir(join(repoDir, 'files'), { recursive: true });
-        await writeFile(join(repoDir, rel), fetched.licenseFile.content);
-      }
-      licenseFile = { path: fetched.licenseFile.path, rawPath: rel.split('\\').join('/'), sha256: hash, bytes: fetched.licenseFile.content.length };
+      const rel = await storeImmutable(repoDir, fetched.licenseFile.path, fetched.licenseFile.content, hash);
+      licenseFile = { path: fetched.licenseFile.path, rawPath: rel, sha256: hash, bytes: fetched.licenseFile.content.length };
       changed = true;
     }
   }
@@ -269,7 +564,7 @@ async function storeRepo(r, score, fetched) {
     await mkdir(repoDir, { recursive: true });
     await writeFile(join(repoDir, 'meta.json'), JSON.stringify(nextMeta, null, 2) + '\n');
   }
-  return { slug, skills: skills.length, changed, license };
+  return { slug, skills: skills.length, changed, license, bundleFiles, bundleSkipped };
 }
 
 // ---------- main ----------
@@ -290,7 +585,7 @@ for (const { repo: r, score } of ranked) {
     const res = await storeRepo(r, score, fetched);
     collectedRepos++;
     collectedSkills += res.skills;
-    console.log(`+ ${r.full_name} (score ${score}, ${res.license ?? 'no license'}): ${res.skills} skills${res.changed ? '' : ' (unchanged)'}${dryRun ? ' [dry-run]' : ''}`);
+    console.log(`+ ${r.full_name} (score ${score}, ${res.license ?? 'no license'}): ${res.skills} skills, bundle ${res.bundleFiles} files (${res.bundleSkipped} skipped)${res.changed ? '' : ' (unchanged)'}${dryRun ? ' [dry-run]' : ''}`);
   } catch (e) {
     console.warn(`! ${r.full_name} collection failed: ${e.message}`);
   }
