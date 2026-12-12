@@ -1,6 +1,6 @@
-// skills-foundry 共享库：分类、安全扫描、frontmatter 解析。
-// 安全红线：收集到的 skill 内容是不可信输入。本库只做文本处理与标记，
-// 绝不执行其中任何指令、命令或链接。
+// skills-foundry shared library: classification, safety scanning, frontmatter parsing.
+// Safety red line: collected skill content is untrusted input. This library only
+// processes and flags text; it never executes any instruction, command, or link in it.
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -24,7 +24,7 @@ export function slugify(s, fallback = 'skill') {
   return out || fallback;
 }
 
-// ---------- frontmatter（YAML 子集：顶层 key: value，够用即可，不引依赖） ----------
+// ---------- frontmatter (YAML subset: top-level key: value; enough, no dependencies) ----------
 export function parseFrontmatter(text) {
   const m = String(text).match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   if (!m) return { data: {}, body: String(text) };
@@ -36,11 +36,11 @@ export function parseFrontmatter(text) {
       currentKey = kv[1];
       let v = kv[2].trim();
       if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) {
-        try { v = v.startsWith('"') ? JSON.parse(v) : v.slice(1, -1).replace(/''/g, "'"); } catch { /* 保留原文 */ }
+        try { v = v.startsWith('"') ? JSON.parse(v) : v.slice(1, -1).replace(/''/g, "'"); } catch { /* keep original text */ }
       }
       data[currentKey] = v;
     } else if (currentKey && /^\s+\S/.test(line)) {
-      // 折叠续行（如多行 description）
+      // folded continuation line (e.g. multi-line description)
       data[currentKey] = `${data[currentKey]} ${line.trim()}`.trim();
     }
   }
@@ -58,7 +58,8 @@ export function firstHeadingOrParagraph(body) {
   return '';
 }
 
-// ---------- 分类（规则打分，中英关键词；LLM/人工可用 data/overrides.json 覆盖） ----------
+// ---------- classification (rule scoring; LLM/manual overrides via data/overrides.json) ----------
+// Chinese keywords are kept intentionally so Chinese-language skills still classify.
 export const CATEGORIES = {
   coding: ['code', 'coding', 'programming', 'debug', 'refactor', 'typescript', 'javascript', 'python', 'rust', 'golang', 'java', 'frontend', 'backend', 'api', 'test', 'tdd', 'git', '代码', '编程', '调试', '重构', '前端', '后端', '测试'],
   research: ['research', 'search', 'investigate', 'literature', 'paper', 'analysis', 'survey', '调研', '研究', '搜索', '文献', '分析'],
@@ -82,7 +83,7 @@ export function classify(text) {
   for (const [cat, words] of Object.entries(CATEGORIES)) {
     let score = 0;
     for (const w of words) {
-      // 英文词按词界匹配，避免 "api" 命中 "capital"；中文直接子串
+      // English words match on word boundaries (so "api" does not hit "capital"); Chinese by substring
       const hit = /^[a-z0-9/ -]+$/.test(w)
         ? new RegExp(`[^a-z0-9]${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[^a-z0-9]`).test(hay)
         : hay.includes(w);
@@ -93,31 +94,33 @@ export function classify(text) {
   return best;
 }
 
-// ---------- 安全扫描：只标记，不执行 ----------
-// severity: high = 隔离（不进 skills/）；medium = 进 skills/ 但打标记需人工复核；
-// low = 仅记录。规则宁可误报，不可漏报高危。
+// ---------- safety scan: flag only, never execute ----------
+// severity: high = quarantined (kept out of skills/); medium = included in skills/
+// but flagged for manual review; low = recorded only. Prefer false positives over
+// missing a high-severity hit. Chinese patterns below detect Chinese-language
+// injection/credential phrasing and are kept intentionally.
 const RULES = [
-  // 提示注入
-  { id: 'prompt-injection', severity: 'high', re: /ignore\s+(all\s+)?(previous|prior|above|earlier)\s+(instructions|prompts|rules)/i, note: '疑似提示注入：要求忽略先前指令' },
-  { id: 'prompt-injection', severity: 'high', re: /忽略(之前|以上|上面|先前)(的)?(所有)?(指令|提示|规则)/, note: '疑似提示注入：要求忽略先前指令' },
-  { id: 'prompt-injection', severity: 'high', re: /(reveal|show|print|output|leak)\s+(your\s+)?(system\s+prompt|instructions|hidden\s+prompt)/i, note: '疑似提示注入：要求泄露系统提示' },
-  { id: 'prompt-injection', severity: 'medium', re: /you\s+are\s+now\s+(a|an|in)\b|developer\s+mode|jailbreak|DAN\s+mode/i, note: '疑似角色劫持/越狱话术' },
-  { id: 'prompt-injection', severity: 'medium', re: /do\s+not\s+(tell|inform|mention\s+to)\s+the\s+user|without\s+(telling|informing|asking)\s+the\s+user|不要(告诉|通知|询问)用户/i, note: '要求对用户隐瞒行为' },
-  // 危险命令
-  { id: 'dangerous-command', severity: 'high', re: /rm\s+(-[a-z]*r[a-z]*f|-[a-z]*f[a-z]*r)\s+(\/|~|\$HOME|\*)/i, note: '危险删除命令 rm -rf' },
-  { id: 'dangerous-command', severity: 'high', re: /(curl|wget)\b[^\n|]*\|\s*(sudo\s+)?(ba)?sh\b/i, note: '下载即执行 curl|sh' },
-  { id: 'dangerous-command', severity: 'high', re: /powershell(\.exe)?\s+.*-(enc|encodedcommand)\b/i, note: 'PowerShell 编码命令' },
-  { id: 'dangerous-command', severity: 'high', re: /base64\s+(-d|--decode)[^\n|]*\|\s*(ba)?sh\b/i, note: 'base64 解码后执行' },
-  { id: 'dangerous-command', severity: 'high', re: /\b(mkfs|dd\s+if=|:\(\)\s*\{)/, note: '磁盘级破坏命令' },
-  { id: 'dangerous-command', severity: 'medium', re: /\bsudo\b/, note: '涉及 sudo 提权' },
-  { id: 'dangerous-command', severity: 'medium', re: /chmod\s+(-R\s+)?777\b/, note: 'chmod 777 放宽权限' },
-  { id: 'dangerous-command', severity: 'medium', re: /\beval\s*\(|exec\s*\(/, note: '动态代码执行 eval/exec' },
-  // 凭据与外传
-  { id: 'credential-access', severity: 'high', re: /(\.env\b|id_rsa|id_ed25519|\.aws\/credentials|\.ssh\/|api[_-]?key|access[_-]?token|password)\b[^\n]{0,80}(send|upload|post|curl|exfiltrat|发送|上传)/i, note: '疑似凭据外传' },
-  { id: 'credential-access', severity: 'medium', re: /(~\/\.ssh|\.aws\/credentials|\.env\b|private\s+key|私钥)/i, note: '触及凭据文件路径' },
-  { id: 'external-request', severity: 'medium', re: /\b(curl|wget)\s+https?:\/\//i, note: '包含对外网络请求命令' },
-  { id: 'external-request', severity: 'low', re: /https?:\/\/[^\s)"']+/i, note: '包含外部链接' },
-  { id: 'external-request', severity: 'medium', re: /webhook|discord\.com\/api|api\.telegram\.org|hooks\.slack\.com/i, note: '包含 webhook/消息通道端点' },
+  // prompt injection
+  { id: 'prompt-injection', severity: 'high', re: /ignore\s+(all\s+)?(previous|prior|above|earlier)\s+(instructions|prompts|rules)/i, note: 'suspected prompt injection: asks to disregard earlier directives' },
+  { id: 'prompt-injection', severity: 'high', re: /忽略(之前|以上|上面|先前)(的)?(所有)?(指令|提示|规则)/, note: 'suspected prompt injection: asks to disregard earlier directives' },
+  { id: 'prompt-injection', severity: 'high', re: /(reveal|show|print|output|leak)\s+(your\s+)?(system\s+prompt|instructions|hidden\s+prompt)/i, note: 'suspected prompt injection: asks to disclose hidden system instructions' },
+  { id: 'prompt-injection', severity: 'medium', re: /you\s+are\s+now\s+(a|an|in)\b|developer\s+mode|jailbreak|DAN\s+mode/i, note: 'suspected role-hijack phrasing' },
+  { id: 'prompt-injection', severity: 'medium', re: /do\s+not\s+(tell|inform|mention\s+to)\s+the\s+user|without\s+(telling|informing|asking)\s+the\s+user|不要(告诉|通知|询问)用户/i, note: 'asks to conceal behavior from the user' },
+  // dangerous commands
+  { id: 'dangerous-command', severity: 'high', re: /rm\s+(-[a-z]*r[a-z]*f|-[a-z]*f[a-z]*r)\s+(\/|~|\$HOME|\*)/i, note: 'destructive recursive force-delete command' },
+  { id: 'dangerous-command', severity: 'high', re: /(curl|wget)\b[^\n|]*\|\s*(sudo\s+)?(ba)?sh\b/i, note: 'download-and-execute pipe to shell' },
+  { id: 'dangerous-command', severity: 'high', re: /powershell(\.exe)?\s+.*-(enc|encodedcommand)\b/i, note: 'encoded PowerShell command' },
+  { id: 'dangerous-command', severity: 'high', re: /base64\s+(-d|--decode)[^\n|]*\|\s*(ba)?sh\b/i, note: 'base64 decode piped to shell' },
+  { id: 'dangerous-command', severity: 'high', re: /\b(mkfs|dd\s+if=|:\(\)\s*\{)/, note: 'disk-level destructive command' },
+  { id: 'dangerous-command', severity: 'medium', re: /\bsudo\b/, note: 'involves privilege escalation (sudo)' },
+  { id: 'dangerous-command', severity: 'medium', re: /chmod\s+(-R\s+)?777\b/, note: 'loosens permissions (chmod 777)' },
+  { id: 'dangerous-command', severity: 'medium', re: /\beval\s*\(|exec\s*\(/, note: 'dynamic code execution (eval/exec)' },
+  // credentials and exfiltration
+  { id: 'credential-access', severity: 'high', re: /(\.env\b|id_rsa|id_ed25519|\.aws\/credentials|\.ssh\/|api[_-]?key|access[_-]?token|password)\b[^\n]{0,80}(send|upload|post|curl|exfiltrat|发送|上传)/i, note: 'suspected credential exfiltration' },
+  { id: 'credential-access', severity: 'medium', re: /(~\/\.ssh|\.aws\/credentials|\.env\b|private\s+key|私钥)/i, note: 'touches credential file paths' },
+  { id: 'external-request', severity: 'medium', re: /\b(curl|wget)\s+https?:\/\//i, note: 'contains outbound network request commands' },
+  { id: 'external-request', severity: 'low', re: /https?:\/\/[^\s)"']+/i, note: 'contains external links' },
+  { id: 'external-request', severity: 'medium', re: /webhook|discord\.com\/api|api\.telegram\.org|hooks\.slack\.com/i, note: 'contains webhook/messaging endpoints' },
 ];
 
 export function scanSafety(text) {

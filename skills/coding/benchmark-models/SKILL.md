@@ -193,4 +193,4 @@ If A: re-run with `--output json` and tee to the dated file. Print the path so t
 
 ---
 
-来源：[garrytan/gstack](https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [garrytan/gstack](https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

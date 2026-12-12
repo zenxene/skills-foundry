@@ -11,7 +11,7 @@ raw_sha256: "c26acb34343652f411cc0b0ea9641f70b963f765e9f1459ad4a2cef08f5ba5fa"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","low:external-request"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 包含 webhook/消息通道端点
+> Safety flags (automated scan; review manually before use): medium contains webhook/messaging endpoints
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->
@@ -194,4 +194,4 @@ core` restores the default (the four core skills only).
 
 ---
 
-来源：[garrytan/gstack](https://github.com/garrytan/gstack/blob/main/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [garrytan/gstack](https://github.com/garrytan/gstack/blob/main/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

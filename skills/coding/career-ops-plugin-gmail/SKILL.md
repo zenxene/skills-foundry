@@ -11,7 +11,7 @@ raw_sha256: "c2cf57219638df1b923863a95c65eb9bd809180ec66f790963bf3feb78f232da"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 触及凭据文件路径
+> Safety flags (automated scan; review manually before use): medium touches credential file paths
 
 # gmail plugin
 
@@ -42,4 +42,4 @@ emails.
 
 ---
 
-来源：[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/skill.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/gmail/skill.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

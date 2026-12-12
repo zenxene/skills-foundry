@@ -1,29 +1,51 @@
-# 操作说明
+# Operations
 
-## 首次上 GitHub
+## First-time GitHub setup
 
-1. 在 GitHub 新建仓库（建议名 `skills-foundry`），不要勾选初始化 README/license（本地已有）。
-2. 把本地目录推送上去：
+1. Create a new GitHub repository (suggested name `skills-foundry`); do not
+   initialize it with a README/license (both already exist locally).
+2. Push the local directory:
    ```bash
    cd skills-foundry
-   git init && git add -A && git commit -m "feat: skills-foundry 骨架（收集/改造/校验/自动化）"
+   git init && git add -A && git commit -m "feat: skills-foundry skeleton (collect/curate/check/automation)"
    git branch -M main
-   git remote add origin https://github.com/<你的账号>/skills-foundry.git
+   git remote add origin https://github.com/<your-account>/skills-foundry.git
    git push -u origin main
    ```
-3. 启用每日自动化：在仓库网页新建文件 `.github/workflows/daily.yml`，把 `docs/workflow-daily.yml` 的内容整段粘贴进去提交。此后每日北京时间 09:17 自动收集+改造+回提交，也可在 Actions 页手动 Run workflow（可调本次收集上限）。
-4. （可选）LLM 改造：仓库 Settings → Secrets and variables → Actions → New repository secret，建 `LLM_API_KEY`；如用非 OpenAI 端点，再在 Variables 建 `LLM_BASE_URL`（OpenAI 兼容地址）和 `LLM_MODEL`。key 只进 Secrets，绝不写进代码或聊天。
+3. Enable daily automation: in the repository web UI, create the file
+   `.github/workflows/daily.yml` and paste in the full contents of
+   `docs/workflow-daily.yml`. From then on it collects, curates, and commits back
+   daily at 01:17 UTC (09:17 Beijing time); you can also run it manually from the
+   Actions tab (Run workflow, with an adjustable collection limit for that run).
+4. (Optional) LLM curation: repository Settings -> Secrets and variables -> Actions
+   -> New repository secret, create `LLM_API_KEY`; for a non-OpenAI endpoint also
+   add the variables `LLM_BASE_URL` (OpenAI-compatible base URL) and `LLM_MODEL`.
+   The key goes only into Secrets, never into code or chat.
 
-## 日常
+## Day to day
 
-- 看新技能：README 目录段或 `catalog.json`；`status: curated` 的在 `skills/<category>/<name>/`，整目录复制到 agent 技能目录使用。
-- ⚠ 待复核（medium 标记）：使用前人工看正文，确认命令/外链可接受。
-- `quarantined`（high 标记）/ `raw-only`（无 license 或非宽松 license）：不分发。人工确认是误报后，调整 `scripts/lib.mjs` 扫描规则或 `config.json` 的 license 白名单，再重跑 curate——门禁不设单条后门。
-- 修正分类/描述：编辑 `data/overrides.json`（键 `"owner/repo:路径"`），重跑 `npm run curate`。
-- 调收集口径：`config.json` 的 `collect` 段（活跃天数、最低 stars、每日上限、单文件大小等）。
+- Browse new skills in the README catalog section or `catalog.json`;
+  `status: curated` skills live in `skills/<category>/<name>/` — copy the whole
+  directory into your agent's skills directory to use one.
+- Flagged skills (medium safety flags): read the body manually before use and
+  confirm the commands/links are acceptable.
+- `quarantined` (high flags) / `raw-only` (no license or non-permissive license):
+  not distributed. After confirming a false positive manually, adjust the scan
+  rules in `scripts/lib.mjs` or the license allowlist in `config.json`, then re-run
+  curate — the gates have no per-item backdoor.
+- Fix a classification/description: edit `data/overrides.json`
+  (key `"owner/repo:path"`), then re-run `npm run curate`.
+- Tune collection criteria: the `collect` section of `config.json` (active days,
+  minimum stars, daily limit, per-file size cap, etc.).
 
-## 故障排查
+## Troubleshooting
 
-- 收集报 API 403/限流：无 token 时正常现象，脚本自动降级 git 通道；Actions 内有内置 token，不受影响。
-- 某仓库收集失败被跳过：不影响其余仓库，看日志 `! owner/repo 收集失败` 原因（超时/无合格 SKILL.md/超大小上限）。
-- check 失败：按 ERROR 行处理；raw hash 不一致说明 raw/ 被手动改动——raw 是不可变存档，应恢复原文，修正走 overrides 或重跑 collect。
+- Collection hits API 403/rate limits: normal without a token; the script falls
+  back to the git transport automatically. Inside Actions the built-in token
+  avoids this.
+- A repo is skipped after a collection failure: other repos are unaffected; check
+  the `! owner/repo collection failed` log line for the reason (timeout / no
+  qualifying SKILL.md / over the size cap).
+- check fails: follow the ERROR lines. A raw hash mismatch means `raw/` was edited
+  by hand — raw is an immutable archive, so restore the original text and make
+  fixes via overrides or by re-running collect.

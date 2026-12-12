@@ -130,4 +130,4 @@ yourself in step 3 and which findings to lead with in the verdict.
 
 ---
 
-来源：[obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

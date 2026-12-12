@@ -11,7 +11,7 @@ raw_sha256: "9ac8f38f9a5ea7f05713a3dd4bee08e22385dea6b931f2da3fdf6d7ca90b9e5d"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 动态代码执行 eval/exec
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec)
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->
@@ -393,4 +393,4 @@ Read the section below before using a `$B` command the table lacks.
 
 ---
 
-来源：[garrytan/gstack](https://github.com/garrytan/gstack/blob/main/browse/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [garrytan/gstack](https://github.com/garrytan/gstack/blob/main/browse/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

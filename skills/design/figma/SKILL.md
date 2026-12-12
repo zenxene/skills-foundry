@@ -11,7 +11,7 @@ raw_sha256: "af8c3893a1dc775baee7d86815ae4f7dbded62675d81f2aee4b09406dbb236ab"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 触及凭据文件路径
+> Safety flags (automated scan; review manually before use): medium touches credential file paths
 
 **Running the CLI:** every `npx hyperframes <command>` here, the beacon included, means `node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command>` run in the project, where `<SKILLS>` holds this skill's folder ([rules](../hyperframes/references/plugin-installation.md)).
 
@@ -68,4 +68,4 @@ Never leave a Figma URL in the composition.
 
 ---
 
-来源：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md) · license Apache-2.0 · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/figma/SKILL.md) · license Apache-2.0 · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

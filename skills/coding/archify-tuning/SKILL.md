@@ -78,4 +78,4 @@ The collector does not establish semantic correctness or complete elapsed time; 
 
 ---
 
-来源：[tt-a1i/archify](https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md) · license Apache-2.0 · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [tt-a1i/archify](https://github.com/tt-a1i/archify/blob/main/.agents/skills/archify-tuning/SKILL.md) · license Apache-2.0 · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

@@ -165,4 +165,4 @@ For an `offer` reply, end with a single sentence in the user's language, for exa
 
 ---
 
-来源：[tt-a1i/archify](https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md) · license Apache-2.0 · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [tt-a1i/archify](https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md) · license Apache-2.0 · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

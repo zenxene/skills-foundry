@@ -11,7 +11,7 @@ raw_sha256: "5650fae413029c90ff40044eec60378507b46f70e18a8e12be8e24490aea2f79"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 动态代码执行 eval/exec
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec)
 
 # career-ops: open-source AI job search agent
 
@@ -306,4 +306,4 @@ Execute the instructions from the loaded mode file.
 
 ---
 
-来源：[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/.agents/skills/career-ops/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/.agents/skills/career-ops/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.
