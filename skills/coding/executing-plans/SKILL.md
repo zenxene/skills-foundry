@@ -355,4 +355,4 @@ Use superpowers:finishing-a-development-branch.
 
 ---
 
-来源：[obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [obra/superpowers](https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

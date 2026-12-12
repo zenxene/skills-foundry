@@ -1,19 +1,22 @@
 #!/usr/bin/env node
-// skills-foundry 收集层：从 GitHub 拉取流行 agent skills 仓库的 SKILL.md，
-// 原样存入 raw/（不可变存档 + 来源/license/时间/hash 元数据）。
+// skills-foundry collection layer: fetches SKILL.md files from popular agent-skills
+// repos on GitHub and archives them as-is under raw/ (immutable archive plus
+// source/license/time/hash metadata).
 //
-// 候选逻辑与 repo-of-the-day Skills 榜一致：topic:agent-skills /
-// claude-skills + 关键词 "agent skills" / "claude skills"，近 activeDays
-// 天活跃，同一终身评分排序（velocity/stars/forks/recency/license/
-// description/topics，满分 100）。
+// Candidate logic matches the repo-of-the-day Skills chart: topic:agent-skills /
+// claude-skills plus the keywords "agent skills" / "claude skills", active within
+// activeDays, ranked by the same lifetime score (velocity/stars/forks/recency/
+// license/description/topics, out of 100).
 //
-// 安全红线：收集内容是不可信输入。只抓文本（SKILL.md 与根目录 LICENSE），
-// 大小上限、UTF-8 校验、路径校验；绝不执行、checkout 或运行其中任何东西。
-// git 通道仅 blobless 克隆 + ls-tree/show 只读提取，不 checkout 工作区。
+// Safety red line: collected content is untrusted input. Text only (SKILL.md and
+// root LICENSE), with size limits, UTF-8 validation, and path validation; nothing
+// is ever executed, checked out, or run. The git transport is a blobless clone
+// with ls-tree/show read-only extraction, no working-tree checkout.
 //
-// 用法：node scripts/collect.mjs [--limit=10] [--max-candidates=40]
-//       [--transport=auto|api|git] [--seed=<data.json>] [--dry-run]
-// 环境：GITHUB_TOKEN 可选（Actions 内置 token 即可），无 token 自动降级 git 通道。
+// Usage: node scripts/collect.mjs [--limit=10] [--max-candidates=40]
+//        [--transport=auto|api|git] [--seed=<data.json>] [--dry-run]
+// Env: GITHUB_TOKEN optional (the built-in Actions token works); without a token
+// the git transport is used as fallback.
 import { execFile } from 'node:child_process';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -48,7 +51,7 @@ async function ghJson(url) {
   return res.json();
 }
 
-// ---------- 候选池（与 repo-of-the-day Skills 榜同口径） ----------
+// ---------- candidate pool (same criteria as the repo-of-the-day Skills chart) ----------
 const SKILL_TOPICS = new Set(['agent-skills', 'claude-skills', 'ai-skills', 'agent-skill', 'claude-skill']);
 const isSkillRepo = (r) => (r.topics ?? []).some((t) => SKILL_TOPICS.has(t))
   || /skill/i.test(`${r.name} ${r.description ?? ''}`);
@@ -77,7 +80,7 @@ const licenseOf = (r) => {
 async function candidates() {
   const byName = new Map();
   if (args.seed) {
-    // 可选：直接用 repo-of-the-day 的 dist/data.json skillsTop 作种子
+    // optional: seed directly from repo-of-the-day dist/data.json skillsTop
     const seed = JSON.parse(await readFile(args.seed, 'utf8'));
     for (const r of seed.skillsTop ?? []) {
       byName.set(r.fullName, {
@@ -88,7 +91,7 @@ async function candidates() {
         default_branch: null,
       });
     }
-    console.log(`种子候选 ${byName.size} 个（${args.seed}）`);
+    console.log(`seed candidates: ${byName.size} (${args.seed})`);
   }
   const since = new Date(now - cfg.activeDays * DAY).toISOString().slice(0, 10);
   let failures = 0;
@@ -97,7 +100,7 @@ async function candidates() {
     try {
       const data = await ghJson(`https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=${cfg.perQuery}`);
       for (const r of data.items ?? []) if (!byName.has(r.full_name)) byName.set(r.full_name, r);
-    } catch (e) { failures++; console.warn(`查询失败（${e.message}）`); }
+    } catch (e) { failures++; console.warn(`query failed (${e.message})`); }
   }
   const exclRepos = new Set((cfg.exclude?.repos ?? []).map((s) => s.toLowerCase()));
   const exclOwners = new Set((cfg.exclude?.owners ?? []).map((s) => s.toLowerCase()));
@@ -110,17 +113,17 @@ async function candidates() {
       && /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(r.full_name))
     .map((r) => ({ repo: r, score: scoreRepo(r) }))
     .sort((a, b) => b.score - a.score);
-  console.log(`候选池 ${byName.size} 个，达标 ${ranked.length} 个（${failures} 路查询失败）`);
+  console.log(`candidate pool: ${byName.size}, qualified: ${ranked.length} (${failures} queries failed)`);
   return ranked;
 }
 
-// ---------- 仓库文件清单与内容提取（api / git 双通道） ----------
+// ---------- repo file listing and content extraction (api / git transports) ----------
 const isSkillPath = (p) => /(^|\/)SKILL\.md$/i.test(p);
 const isLicensePath = (p) => /^(LICENSE|LICENCE|COPYING)(\.(md|txt))?$/i.test(p);
 const safePath = (p) => !p.startsWith('/') && !p.split('/').includes('..') && !p.includes('\\') && !p.includes('\0');
 
 function pickFiles(entries) {
-  // entries: [{path, size}] → 选 SKILL.md（浅路径优先）+ 根目录 LICENSE
+  // entries: [{path, size}] -> pick SKILL.md files (shallow paths first) + root LICENSE
   const skills = entries
     .filter((e) => isSkillPath(e.path) && safePath(e.path) && e.size > 0 && e.size <= cfg.maxFileBytes)
     .sort((a, b) => a.path.split('/').length - b.path.split('/').length || a.path.localeCompare(b.path))
@@ -153,7 +156,7 @@ async function viaGit(r) {
   await rm(dir, { recursive: true, force: true });
   const env = { ...process.env, GIT_TERMINAL_PROMPT: '0', GIT_CONFIG_NOSYSTEM: '1' };
   try {
-    // blobless + no-checkout：只拿树结构，不落工作区、不跑任何仓库代码/钩子
+    // blobless + no-checkout: tree structure only, no working tree, no repo code/hooks run
     await execFileP('git', ['clone', '--depth', '1', '--filter=blob:none', '--no-checkout', '--single-branch',
       `https://github.com/${r.full_name}.git`, dir], { env, timeout: 90_000, maxBuffer: 8 * 1024 * 1024 });
     const branch = (await execFileP('git', ['-C', dir, 'rev-parse', '--abbrev-ref', 'HEAD'], { env })).stdout.trim();
@@ -183,34 +186,34 @@ async function fetchRepo(r) {
     return await viaApi(r);
   } catch (e) {
     if (transport === 'api') throw e;
-    console.warn(`  API 通道失败（${e.message}），降级 git 通道`);
+    console.warn(`  API transport failed (${e.message}); falling back to git transport`);
     return viaGit(r);
   }
 }
 
-// ---------- raw/ 原样存档（不可变：同 hash 不重写，变化写新版本文件） ----------
+// ---------- raw/ as-is archive (immutable: same hash not rewritten, changes versioned) ----------
 function decodeText(buf, path) {
-  if (buf.length > cfg.maxFileBytes) throw new Error(`${path} 超过大小上限 ${cfg.maxFileBytes}`);
-  if (buf.includes(0)) throw new Error(`${path} 含 NUL 字节，非文本，拒绝`);
-  return new TextDecoder('utf-8', { fatal: true }).decode(buf); // 非法 UTF-8 抛错
+  if (buf.length > cfg.maxFileBytes) throw new Error(`${path} exceeds size limit ${cfg.maxFileBytes}`);
+  if (buf.includes(0)) throw new Error(`${path} contains NUL bytes; not text, rejected`);
+  return new TextDecoder('utf-8', { fatal: true }).decode(buf); // throws on invalid UTF-8
 }
 
 async function storeRepo(r, score, fetched) {
   const slug = `${slugify(r.full_name.split('/')[0])}__${slugify(r.full_name.split('/')[1])}`;
   const repoDir = join(ROOT, 'raw', slug);
   let meta = null;
-  try { meta = JSON.parse(await readFile(join(repoDir, 'meta.json'), 'utf8')); } catch { /* 首次收集 */ }
+  try { meta = JSON.parse(await readFile(join(repoDir, 'meta.json'), 'utf8')); } catch { /* first collection */ }
   const prevByPath = new Map((meta?.skills ?? []).map((s) => [s.path, s]));
   const license = licenseOf(r);
   const skills = [];
   let changed = false;
 
   for (const f of fetched.files) {
-    decodeText(f.content, f.path); // 校验文本性，内容原样存字节
+    decodeText(f.content, f.path); // validate text; store original bytes as-is
     const hash = sha256(f.content);
     const prev = prevByPath.get(f.path);
     if (prev && prev.sha256 === hash) { skills.push(prev); continue; }
-    // 新文件或内容变化：变化时写版本文件，旧版保留不动
+    // new file or changed content: changes go to a versioned file, old version kept
     const rel = prev
       ? join('files', dirname(f.path), `SKILL.${hash.slice(0, 12)}.md`)
       : join('files', f.path);
@@ -253,7 +256,7 @@ async function storeRepo(r, score, fetched) {
     forks: r.forks_count ?? null,
     topics: r.topics ?? [],
     score,
-    // 无 license（或 NOASSERTION）→ license=null，curate 标记 raw-only，不改造分发
+    // no license (or NOASSERTION) -> license=null; curate marks raw-only, not redistributed
     license,
     licenseFile,
     defaultBranch: fetched.branch,
@@ -269,7 +272,7 @@ async function storeRepo(r, score, fetched) {
   return { slug, skills: skills.length, changed, license };
 }
 
-// ---------- 主流程 ----------
+// ---------- main ----------
 const ranked = await candidates();
 let collectedRepos = 0;
 let collectedSkills = 0;
@@ -281,16 +284,16 @@ for (const { repo: r, score } of ranked) {
   try {
     const fetched = await fetchRepo(r);
     if (!fetched.files.length) {
-      console.log(`- ${r.full_name}（评分 ${score}）：无合格 SKILL.md，跳过`);
+      console.log(`- ${r.full_name} (score ${score}): no qualifying SKILL.md, skipping`);
       continue;
     }
     const res = await storeRepo(r, score, fetched);
     collectedRepos++;
     collectedSkills += res.skills;
-    console.log(`+ ${r.full_name}（评分 ${score}，${res.license ?? '无 license'}）：${res.skills} 个 skill${res.changed ? '' : '（无变化）'}${dryRun ? ' [dry-run]' : ''}`);
+    console.log(`+ ${r.full_name} (score ${score}, ${res.license ?? 'no license'}): ${res.skills} skills${res.changed ? '' : ' (unchanged)'}${dryRun ? ' [dry-run]' : ''}`);
   } catch (e) {
-    console.warn(`! ${r.full_name} 收集失败：${e.message}`);
+    console.warn(`! ${r.full_name} collection failed: ${e.message}`);
   }
 }
-console.log(`收集完成：考察 ${examined} 个候选，存档 ${collectedRepos} 个仓库 / ${collectedSkills} 个 skill（上限 ${cfg.limit} 仓库）`);
+console.log(`collection done: examined ${examined} candidates, archived ${collectedRepos} repos / ${collectedSkills} skills (limit ${cfg.limit} repos)`);
 if (!collectedRepos) process.exitCode = 1;

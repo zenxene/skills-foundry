@@ -72,4 +72,4 @@ Scan a piece you build or review once for concrete gaps (on-screen text with no 
 
 ---
 
-来源：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md) · license Apache-2.0 · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/SKILL.md) · license Apache-2.0 · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

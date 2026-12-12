@@ -11,7 +11,7 @@ raw_sha256: "ca874badb2496f058df2d23d94ddc0f8489d70d6a923b5531193215b242b8879"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 触及凭据文件路径
+> Safety flags (automated scan; review manually before use): medium touches credential file paths
 
 # apify plugin
 
@@ -42,4 +42,4 @@ JD locally under `jds/`.
 
 ---
 
-来源：[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/skill.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/apify/skill.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

@@ -11,7 +11,7 @@ raw_sha256: "dfa37f9b220327a96eab02634e1fef7c739d83f47dfcef3e181b675dd2e6a67b"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","low:external-request"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 包含 webhook/消息通道端点
+> Safety flags (automated scan; review manually before use): medium contains webhook/messaging endpoints
 
 # Contact Widget
 
@@ -93,4 +93,4 @@ Do not auto-inject any `<script>` into the generated output — only add backend
 
 ---
 
-来源：[nexu-io/open-design](https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md) · license Apache-2.0 · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [nexu-io/open-design](https://github.com/nexu-io/open-design/blob/main/design-templates/contact-widget/SKILL.md) · license Apache-2.0 · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

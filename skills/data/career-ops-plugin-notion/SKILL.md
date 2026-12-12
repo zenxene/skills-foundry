@@ -11,7 +11,7 @@ raw_sha256: "e55045b4a64b92b700289eb4564641773a78abf7add2957b318da4b8246c5c33"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 触及凭据文件路径
+> Safety flags (automated scan; review manually before use): medium touches credential file paths
 
 # notion plugin
 
@@ -42,4 +42,4 @@ have a job URL; the engine writes them to the pipeline. `export` returns
 
 ---
 
-来源：[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/skill.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/notion/skill.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

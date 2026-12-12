@@ -120,4 +120,4 @@ After reading that section, write `$_AP/gate.json`, present `gstack-owner-brief 
 
 ---
 
-来源：[garrytan/gstack](https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [garrytan/gstack](https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

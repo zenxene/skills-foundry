@@ -11,7 +11,7 @@ raw_sha256: "d74b606a89497e79de383a3377019b74c6ac8b862bb5e52f18b4fd5d3f7b8442"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 动态代码执行 eval/exec
+> Safety flags (automated scan; review manually before use): medium dynamic code execution (eval/exec)
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->
@@ -382,4 +382,4 @@ Write `.gstack/benchmark-reports/{UTC-timestamp}-benchmark.md` (the Phase 5–8 
 
 ---
 
-来源：[garrytan/gstack](https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [garrytan/gstack](https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

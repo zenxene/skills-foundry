@@ -11,7 +11,7 @@ raw_sha256: "17f318ca41a3f2dfa0571f6cf81a7c6094f6600d006e28803a96f6d0f003baae"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access"]
 ---
-> 安全标记（自动扫描，使用前请人工复核）：medium 触及凭据文件路径
+> Safety flags (automated scan; review manually before use): medium touches credential file paths
 
 # H-1B sponsor check skill
 
@@ -127,4 +127,4 @@ The same rule covers the certified count. A denial is USCIS's decision and a wit
 
 ---
 
-来源：[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/skill.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/blob/main/plugins/h1b-sponsor/skill.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

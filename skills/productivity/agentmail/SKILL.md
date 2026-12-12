@@ -79,4 +79,4 @@ Reuse the same payload and key on a retry. Task comments never directly send mai
 
 ---
 
-来源：[paperclipai/paperclip](https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [paperclipai/paperclip](https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

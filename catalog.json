@@ -49,7 +49,7 @@
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "https://archify.si"
         }
       ],
@@ -170,7 +170,7 @@
         {
           "id": "dangerous-command",
           "severity": "medium",
-          "note": "动态代码执行 eval/exec",
+          "note": "dynamic code execution (eval/exec)",
           "evidence": "exec("
         }
       ],
@@ -234,7 +234,7 @@
         {
           "id": "dangerous-command",
           "severity": "medium",
-          "note": "动态代码执行 eval/exec",
+          "note": "dynamic code execution (eval/exec)",
           "evidence": "exec("
         }
       ],
@@ -260,13 +260,13 @@
         {
           "id": "dangerous-command",
           "severity": "medium",
-          "note": "动态代码执行 eval/exec",
+          "note": "dynamic code execution (eval/exec)",
           "evidence": "eval ("
         },
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "https://github.com/career-ops-hq/career-ops"
         }
       ],
@@ -292,7 +292,7 @@
         {
           "id": "credential-access",
           "severity": "medium",
-          "note": "触及凭据文件路径",
+          "note": "touches credential file paths",
           "evidence": ".env"
         }
       ],
@@ -318,7 +318,7 @@
         {
           "id": "credential-access",
           "severity": "medium",
-          "note": "触及凭据文件路径",
+          "note": "touches credential file paths",
           "evidence": ".env"
         }
       ],
@@ -401,13 +401,13 @@
         {
           "id": "external-request",
           "severity": "medium",
-          "note": "包含 webhook/消息通道端点",
+          "note": "contains webhook/messaging endpoints",
           "evidence": "webhook"
         },
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "https://github.com/garrytan/gstack.git"
         }
       ],
@@ -433,7 +433,7 @@
         {
           "id": "credential-access",
           "severity": "medium",
-          "note": "触及凭据文件路径",
+          "note": "touches credential file paths",
           "evidence": ".env"
         }
       ],
@@ -649,7 +649,7 @@
         {
           "id": "credential-access",
           "severity": "medium",
-          "note": "触及凭据文件路径",
+          "note": "touches credential file paths",
           "evidence": ".env"
         }
       ],
@@ -713,13 +713,13 @@
         {
           "id": "external-request",
           "severity": "medium",
-          "note": "包含 webhook/消息通道端点",
+          "note": "contains webhook/messaging endpoints",
           "evidence": "webhook"
         },
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "https://trtc.io/solutions/knocket"
         }
       ],
@@ -745,7 +745,7 @@
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "http://localhost:5173/`"
         }
       ],
@@ -771,7 +771,7 @@
         {
           "id": "credential-access",
           "severity": "medium",
-          "note": "触及凭据文件路径",
+          "note": "touches credential file paths",
           "evidence": ".env"
         }
       ],
@@ -816,7 +816,7 @@
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "https://developers.heygen.com/cli"
         }
       ],
@@ -899,7 +899,7 @@
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "http://localhost:3100`"
         }
       ],
@@ -1001,7 +1001,7 @@
         {
           "id": "external-request",
           "severity": "low",
-          "note": "包含外部链接",
+          "note": "contains external links",
           "evidence": "https://github.com/DietrichGebert/ponytail"
         }
       ],

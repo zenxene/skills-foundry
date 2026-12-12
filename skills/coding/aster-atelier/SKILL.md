@@ -46,4 +46,4 @@ Start from `example.html`. It is the full runnable source, with embedded origina
 
 ---
 
-来源：[nexu-io/open-design](https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md) · license Apache-2.0 · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [nexu-io/open-design](https://github.com/nexu-io/open-design/blob/main/design-templates/aster-atelier/SKILL.md) · license Apache-2.0 · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.

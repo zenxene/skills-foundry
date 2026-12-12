@@ -1,1 +1,17 @@
-{"description":"持续收集流行 agent skills，原样存档（raw/），再分类、整合、改造为系统化技能库（skills/）","engines":{"node":">=20"},"name":"skills-foundry","private":true,"scripts":{"check":"node scripts/check.mjs","collect":"node scripts/collect.mjs","curate":"node scripts/curate.mjs","daily":"node scripts/collect.mjs && node scripts/curate.mjs && node scripts/check.mjs","llm-curate":"node scripts/llm-curate.mjs"},"type":"module","version":"0.1.0"}
+{
+  "name": "skills-foundry",
+  "version": "0.1.0",
+  "description": "Continuously collects popular agent skills, archives originals under raw/, then classifies, integrates, and curates them into a systematic library under skills/.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "collect": "node scripts/collect.mjs",
+    "curate": "node scripts/curate.mjs",
+    "daily": "node scripts/collect.mjs && node scripts/curate.mjs && node scripts/check.mjs",
+    "llm-curate": "node scripts/llm-curate.mjs"
+  }
+}

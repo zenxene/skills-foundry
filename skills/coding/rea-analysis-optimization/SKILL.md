@@ -133,4 +133,4 @@ or further benefit remains speculative.
 
 ---
 
-来源：[morluto/rea](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md) · license MIT · 由 skills-foundry 规则改造（frontmatter 统一/分类），正文未改写。
+Source: [morluto/rea](https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md) · license MIT · Curated by skills-foundry rules (unified frontmatter/classification); body unchanged.
