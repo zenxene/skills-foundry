@@ -2,8 +2,8 @@
   "fullName": "garrytan/gstack",
   "htmlUrl": "https://github.com/garrytan/gstack",
   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-  "stars": 143701,
-  "forks": 21343,
+  "stars": 143847,
+  "forks": 21360,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -22,7 +22,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
+  "lastCollectedAt": "2026-12-13T14:27:16.943Z",
   "skills": [
     {
       "path": "SKILL.md",
@@ -66,12 +66,13 @@
           {
             "path": "bin/gstack-skill-start",
             "relPath": "bin/gstack-skill-start",
-            "rawPath": "files/bin/gstack-skill-start",
-            "sha256": "c2cbdb4fa27387113c13e892b6c248ae92e8bd7643291d6ab07f79dae4df562d",
-            "bytes": 51777,
+            "rawPath": "files/bin/gstack-skill-start.87022999f2ba",
+            "sha256": "87022999f2ba2c231e42e743865e7c98ae1b367c0b3354cecb7ba932a12b798e",
+            "bytes": 55385,
             "executable": true,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/bin/gstack-skill-start"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/bin/gstack-skill-start",
+            "previousSha256": "c2cbdb4fa27387113c13e892b6c248ae92e8bd7643291d6ab07f79dae4df562d"
           },
           {
             "path": "bin/gstack-telemetry-log",
@@ -1092,7 +1093,7 @@
           {
             "relPath": "bin/",
             "reason": "over-bundle-cap",
-            "count": 226,
+            "count": 227,
             "examples": [
               "bin/dev-setup",
               "bin/dev-teardown",
@@ -1111,7 +1112,7 @@
           {
             "relPath": "lib/",
             "reason": "over-bundle-cap",
-            "count": 580,
+            "count": 583,
             "examples": [
               "lib/ablation-audit-blind.ts",
               "lib/ablation-audit-bounds.ts",
@@ -1844,6 +1845,16 @@
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/claude-bin.ts"
           },
           {
+            "path": "browse/src/clean-text.ts",
+            "relPath": "src/clean-text.ts",
+            "rawPath": "files/browse/src/clean-text.ts",
+            "sha256": "ef2f314630a6af52b573a8946230be7cb32eee199e82df1c6eeb40167b9b428f",
+            "bytes": 17882,
+            "executable": false,
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/clean-text.ts"
+          },
+          {
             "path": "browse/src/cli.ts",
             "relPath": "src/cli.ts",
             "rawPath": "files/browse/src/cli.ts",
@@ -1886,12 +1897,13 @@
           {
             "path": "browse/src/content-security.ts",
             "relPath": "src/content-security.ts",
-            "rawPath": "files/browse/src/content-security.ts",
-            "sha256": "e51e01416dbeec561187fcf52cb9ab10fbd4a563587e5937c8692418eb2d9e7a",
-            "bytes": 13273,
+            "rawPath": "files/browse/src/content-security.d1cd870c04bf.ts",
+            "sha256": "d1cd870c04bfbed16c992ea8989f4fde8160777791969a96069a8966eb593086",
+            "bytes": 12906,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/content-security.ts"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/content-security.ts",
+            "previousSha256": "e51e01416dbeec561187fcf52cb9ab10fbd4a563587e5937c8692418eb2d9e7a"
           },
           {
             "path": "browse/src/cookie-auth-verification.ts",
@@ -1976,12 +1988,13 @@
           {
             "path": "browse/src/cookie-import-operation.ts",
             "relPath": "src/cookie-import-operation.ts",
-            "rawPath": "files/browse/src/cookie-import-operation.ts",
-            "sha256": "2cf3446d205e3deeaaf55087da3032a5997655ba33af5ac4f6ea6a00b00f5651",
-            "bytes": 13256,
+            "rawPath": "files/browse/src/cookie-import-operation.d121f4eff181.ts",
+            "sha256": "d121f4eff18135c3b9928d32bd2d33dee3566270ea350e6a7a49da8cbab83bf6",
+            "bytes": 14125,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/cookie-import-operation.ts"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/cookie-import-operation.ts",
+            "previousSha256": "2cf3446d205e3deeaaf55087da3032a5997655ba33af5ac4f6ea6a00b00f5651"
           },
           {
             "path": "browse/src/cookie-picker-routes.ts",
@@ -1996,12 +2009,13 @@
           {
             "path": "browse/src/cookie-picker-ui.ts",
             "relPath": "src/cookie-picker-ui.ts",
-            "rawPath": "files/browse/src/cookie-picker-ui.ts",
-            "sha256": "a85f59167d4c1b3f58a199ae6003a943e874a5314b68f3f1f77b622fe3ec4189",
-            "bytes": 31413,
+            "rawPath": "files/browse/src/cookie-picker-ui.b24672a0b2c5.ts",
+            "sha256": "b24672a0b2c5911c918da4badecbcbf3322a7969fc2e717358b041f6ef5c5bf5",
+            "bytes": 31513,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/cookie-picker-ui.ts"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/cookie-picker-ui.ts",
+            "previousSha256": "a85f59167d4c1b3f58a199ae6003a943e874a5314b68f3f1f77b622fe3ec4189"
           },
           {
             "path": "browse/src/device-emulation.ts",
@@ -2176,12 +2190,13 @@
           {
             "path": "browse/src/project-slug.ts",
             "relPath": "src/project-slug.ts",
-            "rawPath": "files/browse/src/project-slug.ts",
-            "sha256": "9907c42542fb1601b2ab579fd7a52dabb011e3a3e4b5c294e664d3499cc141ba",
-            "bytes": 1763,
+            "rawPath": "files/browse/src/project-slug.6103193b12fd.ts",
+            "sha256": "6103193b12fdfd8bd1ee5e0aac3ff85cf4eb38b7490a2f869fabd0ddacf6caa7",
+            "bytes": 2387,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/project-slug.ts"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/project-slug.ts",
+            "previousSha256": "9907c42542fb1601b2ab579fd7a52dabb011e3a3e4b5c294e664d3499cc141ba"
           },
           {
             "path": "browse/src/proxy-config.ts",
@@ -2246,12 +2261,13 @@
           {
             "path": "browse/src/read-commands.ts",
             "relPath": "src/read-commands.ts",
-            "rawPath": "files/browse/src/read-commands.ts",
-            "sha256": "900032222902011357cb1f8db327cfb41880bfc1fcf04a8de565130b877061fd",
-            "bytes": 33360,
+            "rawPath": "files/browse/src/read-commands.22b84cf14f66.ts",
+            "sha256": "22b84cf14f66d5e2342db5cd8da57d5c8e7adf6d9a59933e73ff26fffc13f91a",
+            "bytes": 33023,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/read-commands.ts"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/read-commands.ts",
+            "previousSha256": "900032222902011357cb1f8db327cfb41880bfc1fcf04a8de565130b877061fd"
           },
           {
             "path": "browse/src/run-code-cdp-allowlist.ts",
@@ -2552,27 +2568,17 @@
             "executable": false,
             "fetchedAt": "2026-12-12T12:21:51.408Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/terminal-agent.ts"
-          },
-          {
-            "path": "browse/src/terminal-pty-lifecycle.ts",
-            "relPath": "src/terminal-pty-lifecycle.ts",
-            "rawPath": "files/browse/src/terminal-pty-lifecycle.ts",
-            "sha256": "bc19bc860a6aa8d197d77d8a7eb9f7ac02750402fa28f434cdd51539f285e896",
-            "bytes": 4651,
-            "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/terminal-pty-lifecycle.ts"
           }
         ],
         "skipped": [
           {
             "relPath": "src/",
             "reason": "over-bundle-cap",
-            "count": 19,
+            "count": 20,
             "examples": [
+              "src/terminal-pty-lifecycle.ts",
               "src/token-registry.ts",
-              "src/touch-commands.ts",
-              "src/tunnel-denial-log.ts"
+              "src/touch-commands.ts"
             ]
           },
           {
@@ -2586,7 +2592,7 @@
           {
             "relPath": "test/",
             "reason": "over-bundle-cap",
-            "count": 243,
+            "count": 244,
             "examples": [
               "test/activity.test.ts",
               "test/address-guard.test.ts",
