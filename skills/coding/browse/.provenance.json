@@ -33,6 +33,7 @@
     "src/chromium-profiles.ts",
     "src/chromium-sandbox.ts",
     "src/claude-bin.ts",
+    "src/clean-text.ts",
     "src/cli.ts",
     "src/cloud-sync.ts",
     "src/commands.ts",
@@ -103,7 +104,6 @@
     "src/tab-session.ts",
     "src/telemetry.ts",
     "src/terminal-agent-control.ts",
-    "src/terminal-agent.ts",
-    "src/terminal-pty-lifecycle.ts"
+    "src/terminal-agent.ts"
   ]
 }

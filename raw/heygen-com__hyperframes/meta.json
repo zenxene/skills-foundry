@@ -2,8 +2,8 @@
   "fullName": "heygen-com/hyperframes",
   "htmlUrl": "https://github.com/heygen-com/hyperframes",
   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-  "stars": 98913,
-  "forks": 9484,
+  "stars": 101417,
+  "forks": 9637,
   "topics": [
     "agent-skills",
     "ai",
@@ -26,7 +26,7 @@
     "video-editor",
     "video-generation"
   ],
-  "score": 88.1,
+  "score": 88.2,
   "license": "Apache-2.0",
   "licenseFile": {
     "path": "LICENSE",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
+  "lastCollectedAt": "2026-12-13T14:27:16.943Z",
   "skills": [
     {
       "path": "skills/figma/SKILL.md",
@@ -1574,12 +1574,13 @@
           {
             "path": "skills/media-use/audio/scripts/lib/heygen.mjs",
             "relPath": "audio/scripts/lib/heygen.mjs",
-            "rawPath": "files/skills/media-use/audio/scripts/lib/heygen.mjs",
-            "sha256": "bc2ec18650658c4dea990e65c458d91210cf73a61a96bbf642fc92b4e446e032",
-            "bytes": 25246,
+            "rawPath": "files/skills/media-use/audio/scripts/lib/heygen.11daa3c0531f.mjs",
+            "sha256": "11daa3c0531fbfb122457958a0d5cf439ba7037e1bad6ac9c1a11b4db8cc41a5",
+            "bytes": 25835,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/heygen.mjs"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/audio/scripts/lib/heygen.mjs",
+            "previousSha256": "bc2ec18650658c4dea990e65c458d91210cf73a61a96bbf642fc92b4e446e032"
           },
           {
             "path": "skills/media-use/audio/scripts/lyria-recipe.py",
@@ -1864,12 +1865,13 @@
           {
             "path": "skills/media-use/scripts/lib/config-lock.mjs",
             "relPath": "scripts/lib/config-lock.mjs",
-            "rawPath": "files/skills/media-use/scripts/lib/config-lock.mjs",
-            "sha256": "a9d1679e2039be38cd1756a1011f813ae4be0577c2ff77b9ed411b99b1c94275",
-            "bytes": 1520,
+            "rawPath": "files/skills/media-use/scripts/lib/config-lock.d61752f49204.mjs",
+            "sha256": "d61752f4920447a350d878293b59e9aa2b9bc59631b0f2ea8796ff2091b06292",
+            "bytes": 2344,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/config-lock.mjs"
+            "fetchedAt": "2026-12-13T14:27:16.943Z",
+            "sourceUrl": "https://github.com/heygen-com/hyperframes/blob/main/skills/media-use/scripts/lib/config-lock.mjs",
+            "previousSha256": "a9d1679e2039be38cd1756a1011f813ae4be0577c2ff77b9ed411b99b1c94275"
           },
           {
             "path": "skills/media-use/scripts/lib/credit-limit.mjs",
