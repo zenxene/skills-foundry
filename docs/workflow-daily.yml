@@ -11,6 +11,9 @@ on:
     # Daily 01:17 UTC = 09:17 Beijing time (off the hour; GitHub on-the-hour
     # schedules are prone to delay/drop)
     - cron: "17 1 * * *"
+    - cron: "47 1 * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       limit:
@@ -70,7 +73,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes; nothing to commit"
           else
-            git commit -m "chore: daily collect and curate $(date -u +%F)"
+            git commit -m "chore: daily collect and curate $(date -u +%F) [skip ci]"
             git push
           fi
 
