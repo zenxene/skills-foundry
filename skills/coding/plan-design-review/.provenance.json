@@ -1,0 +1,16 @@
+{
+  "key": "garrytan/gstack:plan-design-review/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/plan-design-review/SKILL.md",
+  "rawSha256": "0fefa8c550b67a29879326c9d357eed95a3a113fd1ce5d2bfcd2eeeea2f4706e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/checklist.md",
+    "sections/checklist.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/review-sections.md",
+    "sections/review-sections.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

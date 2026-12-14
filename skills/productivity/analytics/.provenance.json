@@ -1,0 +1,13 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/analytics/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/analytics/SKILL.md",
+  "rawSha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/event-library.md",
+    "references/ga4-implementation.md",
+    "references/gtm-implementation.md"
+  ]
+}

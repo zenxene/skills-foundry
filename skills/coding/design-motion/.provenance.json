@@ -1,0 +1,20 @@
+{
+  "key": "garrytan/gstack:design-motion/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/design-motion/SKILL.md",
+  "rawSha256": "c046723dd762e988fb3edb0b2a949f9d2065723dbac29f140b311f1de31dc22d",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/fidelity.md",
+    "sections/fidelity.md.tmpl",
+    "sections/figma.md",
+    "sections/figma.md.tmpl",
+    "sections/manifest.json",
+    "sections/motion.md",
+    "sections/motion.md.tmpl",
+    "sections/preamble.md",
+    "sections/product-motion.md",
+    "sections/product-motion.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

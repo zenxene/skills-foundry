@@ -1,0 +1,11 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/pr-report/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/pr-report/SKILL.md",
+  "rawSha256": "d4abb3074956daddc198a42fa7559c49e3fc16026a800eb0b32c85e7362159d6",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/html-report-starter.html",
+    "references/style-guide.md"
+  ]
+}

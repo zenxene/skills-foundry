@@ -1,0 +1,15 @@
+{
+  "key": "nexu-io/open-design:design-templates/live-dashboard/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/live-dashboard/SKILL.md",
+  "rawSha256": "e6220cd3fd28c097fffa56d1f9f8bc16a9f3523cc991c3e2ac389b97886ab3a7",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/checklist.md",
+    "references/components.md",
+    "references/connectors.md",
+    "references/layouts.md"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
+  "rawSha256": "6992047cc97b67211cc8c1183718ab9aa26b8afc34c70d54d20558c215daaf48",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/site-template.html",
+    "assets/template-mobile.svg",
+    "assets/template.svg",
+    "references/components.md",
+    "references/examples.md",
+    "references/grid-system.md"
+  ]
+}

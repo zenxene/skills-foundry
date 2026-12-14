@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-vellum/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-vellum/SKILL.md",
+  "rawSha256": "591be06f0e8c376ee6455a6de0cb24830cd7716c2f411c349fdcf4f29449e416",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

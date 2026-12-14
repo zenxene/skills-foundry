@@ -1,0 +1,599 @@
+{
+  "fullName": "google/elephant-goldfish-model",
+  "htmlUrl": "https://github.com/google/elephant-goldfish-model",
+  "description": "Open-source plugin for designing and reviewing software with agents",
+  "stars": 27124,
+  "forks": 2027,
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "codex",
+    "codex-plugin",
+    "coding-agents",
+    "context-engineering",
+    "developer-tools",
+    "gemini",
+    "llm",
+    "multi-agent",
+    "prompt-engineering",
+    "spec-driven-development"
+  ],
+  "score": 83.8,
+  "license": "Apache-2.0",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "bytes": 11358
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-14T15:39:19.267Z",
+  "lastCollectedAt": "2026-12-14T15:39:19.267Z",
+  "skills": [
+    {
+      "path": "skills/egm-bootstrap/SKILL.md",
+      "rawPath": "files/skills/egm-bootstrap/SKILL.md",
+      "sha256": "854608eadc334176f9eaf83ef38976ea45967b403161c2283fe29123fbf2262e",
+      "bytes": 14258,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-bootstrap/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-bootstrap/agents/openai.yaml",
+            "sha256": "e5f83ece63fce8c73329efedd990f912ab395e1e8339f89f83f9e6efef00fb27",
+            "bytes": 198,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-bootstrap/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-bootstrap/assets/icon.svg",
+            "sha256": "e1f021c3074bc22d982301bff8374cf1c2ff7c032d1834b66fed91a9ab57d370",
+            "bytes": 601,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-bootstrap/references/templates.md",
+            "relPath": "references/templates.md",
+            "rawPath": "files/skills/egm-bootstrap/references/templates.md",
+            "sha256": "f49793727cccbd72afdc4a0569a1d8e8138e943d2fc9b0df772b09deaca80437",
+            "bytes": 2064,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/references/templates.md"
+          },
+          {
+            "path": "skills/egm-bootstrap/references/worker-return.schema.json",
+            "relPath": "references/worker-return.schema.json",
+            "rawPath": "files/skills/egm-bootstrap/references/worker-return.schema.json",
+            "sha256": "f5fcc188feeb22a44ab6642f1102ac829f08bf41e779c854c28be55bb8748ccb",
+            "bytes": 906,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/references/worker-return.schema.json"
+          },
+          {
+            "path": "skills/egm-bootstrap/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-bootstrap/test_scenarios.yaml",
+            "sha256": "9f58f78aec9ceec62357b391ee7ba8f7bef93cab329fd93895a9e1de3b23b45e",
+            "bytes": 11012,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-bootstrap/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-bootstrap/TEST.md",
+            "sha256": "3eaab8391d63792f82f17259f3e14495f0c8cb54c6dcf03dcb54c7ab22896335",
+            "bytes": 1136,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-bootstrap/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-brainstorm/SKILL.md",
+      "rawPath": "files/skills/egm-brainstorm/SKILL.md",
+      "sha256": "0afbdb1d20defb7036ca1ea60f7a0927d9cd900a432e71d35a7a3b0774c8b9bd",
+      "bytes": 15183,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-brainstorm/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-brainstorm/agents/openai.yaml",
+            "sha256": "2b858c20f9d3b54cc1e02410a4fd6f7989b36d6d5d152cc87cd0d1082ce3bfc9",
+            "bytes": 199,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-brainstorm/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-brainstorm/assets/icon.svg",
+            "sha256": "89d894e7e9c10c2ad955ef1964049e508b718e96e8a177f547b240c774498b49",
+            "bytes": 496,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-brainstorm/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-brainstorm/test_scenarios.yaml",
+            "sha256": "db99fcf40a4fbc505ac95e231b21805b583c9c1675aee43eb8ec23ab0dc76769",
+            "bytes": 9102,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-brainstorm/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-brainstorm/TEST.md",
+            "sha256": "400a936f1b8a622a8ac461c8c21e5b48f28bc32be2b1c3484a9fb64440b1a1fa",
+            "bytes": 970,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-draft/SKILL.md",
+      "rawPath": "files/skills/egm-draft/SKILL.md",
+      "sha256": "3313ba8836a5c00b9d2fdf6c16b60b343adb990ead3a976981ecca85fed3f13a",
+      "bytes": 17292,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-draft/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-draft/agents/openai.yaml",
+            "sha256": "eafc643897b5a4ea7a849bd4211acaf8f3bc31a079f199ef5d04d08b410705b7",
+            "bytes": 198,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-draft/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-draft/assets/icon.svg",
+            "sha256": "0cca32ed85b4198fdf3566198f92a17c943ee3d9a72d38c2898132b67130aebd",
+            "bytes": 545,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-draft/references/design_doc.md",
+            "relPath": "references/design_doc.md",
+            "rawPath": "files/skills/egm-draft/references/design_doc.md",
+            "sha256": "309246562d1ffd801b3a2cd81f5cbc767d36f7530046f6ac681b6db40c6c7965",
+            "bytes": 5432,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/references/design_doc.md"
+          },
+          {
+            "path": "skills/egm-draft/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-draft/test_scenarios.yaml",
+            "sha256": "6558ddf2c4567bb26ea233bcff8eb1ec704d511a9497410d4041383d28ed57b3",
+            "bytes": 8592,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-draft/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-draft/TEST.md",
+            "sha256": "700b94b10584290280662e43caafa06363272d2711c131151c8fdbe6951adc0e",
+            "bytes": 595,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-drift-report/SKILL.md",
+      "rawPath": "files/skills/egm-drift-report/SKILL.md",
+      "sha256": "dfce3aba442debfd599320ad5d520dd0b92bb974cd82dec22d3535b172992a34",
+      "bytes": 4991,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-drift-report/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-drift-report/agents/openai.yaml",
+            "sha256": "b54c32c1badc9a73e507f097377324dc31f2839cfef9c426d4dba1c622d5673c",
+            "bytes": 204,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-drift-report/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-drift-report/assets/icon.svg",
+            "sha256": "47bc4ecbe493f4454f9b7642f42de9fe41f8a93cbb86aa3ffbb5d58532ea0e2d",
+            "bytes": 281,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-drift-report/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-drift-report/test_scenarios.yaml",
+            "sha256": "b21b126b8ec18d362b8f1db33ce2cac9620fc9dbc23e0c1f9ba3a4c551df1814",
+            "bytes": 3957,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-drift-report/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-drift-report/TEST.md",
+            "sha256": "2ea7bf6d3ca5dab25f65ba923a24cceb98ad33b231d210d79a6f869b69ab6699",
+            "bytes": 130,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-lite/SKILL.md",
+      "rawPath": "files/skills/egm-lite/SKILL.md",
+      "sha256": "a4401aa29c381a386951b2046147ef26f8a50437eb58fd5e9a13029fb1a3f7f2",
+      "bytes": 24516,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-lite/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-lite/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-lite/agents/openai.yaml",
+            "sha256": "f01b6d29d142a293ba3c4966e6894f892e29b47ff96e694bd37f3bc26ef9ac09",
+            "bytes": 194,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-lite/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-lite/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-lite/assets/icon.svg",
+            "sha256": "ca4569a1b5a8bd9eef3ab4f48acc26ce88c154eb2c420cd2ced70b5026d64d90",
+            "bytes": 477,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-lite/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-lite/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-lite/test_scenarios.yaml",
+            "sha256": "556dda1450cff6db766d417949ec3f52f6ee41fef553cd10684a93bad9b9179c",
+            "bytes": 34690,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-lite/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-lite/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-lite/TEST.md",
+            "sha256": "1a73c2149f65c64cfb3849a1aa42d9165dc552aa1d9f509503b8a4d7aec85815",
+            "bytes": 5454,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-lite/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-resolve/SKILL.md",
+      "rawPath": "files/skills/egm-resolve/SKILL.md",
+      "sha256": "c611f39a2442e6bde5fc73dd55300a987b23e24b22e744d4fb7b30c2baaa7a9a",
+      "bytes": 8611,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-resolve/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-resolve/agents/openai.yaml",
+            "sha256": "7ad63dc69777e6e8b2e3d33cf4105149043038ffb489e750b3f483be7836cf30",
+            "bytes": 193,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-resolve/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-resolve/assets/icon.svg",
+            "sha256": "14ac0ad863fc6ab83ba5fd5f7bd46fd11b609d65f9e482b3fcddd7a139834733",
+            "bytes": 506,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-resolve/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-resolve/test_scenarios.yaml",
+            "sha256": "6d667608097ff4c80fb861da2c7580cf7b7f5d01290895ea74422890254a0570",
+            "bytes": 1941,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-resolve/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-resolve/TEST.md",
+            "sha256": "e4e0723be01ade8a2cd270c5b49a2f1c35b36c28dccbc5ce9374d3b31604030a",
+            "bytes": 871,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-review-loop/SKILL.md",
+      "rawPath": "files/skills/egm-review-loop/SKILL.md",
+      "sha256": "998a9f5320edbcd576d2a815951a2099a476818f519643637faf7d5cb932cb5b",
+      "bytes": 10517,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-review-loop/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-review-loop/agents/openai.yaml",
+            "sha256": "2073f27ed2c084c8db710f72dac367d26cb8cbc16aa2195546feb732b47a23ce",
+            "bytes": 204,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-review-loop/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-review-loop/assets/icon.svg",
+            "sha256": "d6d5537843253fe634d248b6eadd5a5bcd2ef7742e016896eb11c583174eb530",
+            "bytes": 544,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-review-loop/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-review-loop/test_scenarios.yaml",
+            "sha256": "6dfa8d74a74f1a65d195cca0787b801e78e061f6517d1400c80bf9ab989ec0b8",
+            "bytes": 5179,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-review-loop/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-review-loop/TEST.md",
+            "sha256": "a7a56bd3b142f211da1aea5819f88eeccb3ec93c34a76b7528f886114861294e",
+            "bytes": 1235,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm-review/SKILL.md",
+      "rawPath": "files/skills/egm-review/SKILL.md",
+      "sha256": "584a9089f6ff448b0605a221dae264aa5a827b4162a089a471ae81a68621e673",
+      "bytes": 13792,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm-review/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm-review/agents/openai.yaml",
+            "sha256": "780d8877443f704ee27d504c13d08f304f0bca4c4418f5703f61ae40416fca74",
+            "bytes": 198,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm-review/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm-review/assets/icon.svg",
+            "sha256": "02154028864bd8547a45d7c9f55c59f95cb4ce3f57ecb3426f67034ab97d022f",
+            "bytes": 530,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm-review/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm-review/test_scenarios.yaml",
+            "sha256": "2ab5df607efb2ed8fab2ddc0217dfc31706ed488c213695a1f247266dfac5d5a",
+            "bytes": 13759,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm-review/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm-review/TEST.md",
+            "sha256": "db67291768c3e7d3205d71d54394701adc8c9fa25a4cd3252fb0a820d3364974",
+            "bytes": 1196,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/egm/SKILL.md",
+      "rawPath": "files/skills/egm/SKILL.md",
+      "sha256": "dd6f406883bdac9f17613374d1a463440f2bfbc1a31ad827f30de5355dea6ed4",
+      "bytes": 6018,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/egm/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/skills/egm/agents/openai.yaml",
+            "sha256": "5f46524d809f67f435326805bc69e056f639f9c385877e8b23caad027bfab705",
+            "bytes": 957,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/agents/openai.yaml"
+          },
+          {
+            "path": "skills/egm/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/skills/egm/assets/icon.svg",
+            "sha256": "224dfd77640ed4a3e85ff1d5f2378f13556407625456ceda625646fcaa765f24",
+            "bytes": 1003,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/assets/icon.svg"
+          },
+          {
+            "path": "skills/egm/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/skills/egm/test_scenarios.yaml",
+            "sha256": "f8003a0c35a97772e23cbfc3fcdddf8ff05eb1423c43f0ce362b0d5fb4aeaea3",
+            "bytes": 11705,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/test_scenarios.yaml"
+          },
+          {
+            "path": "skills/egm/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/skills/egm/TEST.md",
+            "sha256": "66a0a498d6e4ecb4054447c8ce8a8e7c7cc8b99698c49d1d6fc4a2f50d8bce5f",
+            "bytes": 1248,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "openai/skills/egm-in-chat/SKILL.md",
+      "rawPath": "files/openai/skills/egm-in-chat/SKILL.md",
+      "sha256": "1629f59b5523c93d106aa28d145bc5877406c24a9aea2d3ec46ed6f55333fa64",
+      "bytes": 4252,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "openai/skills/egm-in-chat/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/openai/skills/egm-in-chat/agents/openai.yaml",
+            "sha256": "bc9f1b54fcf24c5edf152e90f6d3e3f582839d604b6d2c7ffe6d53401848b412",
+            "bytes": 301,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/agents/openai.yaml"
+          },
+          {
+            "path": "openai/skills/egm-in-chat/assets/icon.svg",
+            "relPath": "assets/icon.svg",
+            "rawPath": "files/openai/skills/egm-in-chat/assets/icon.svg",
+            "sha256": "8c121425a7abb7ff9715a7017f76b2dfdc8a4edc2f87cc048e23c60bf9d770b9",
+            "bytes": 324,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/assets/icon.svg"
+          },
+          {
+            "path": "openai/skills/egm-in-chat/test_scenarios.yaml",
+            "relPath": "test_scenarios.yaml",
+            "rawPath": "files/openai/skills/egm-in-chat/test_scenarios.yaml",
+            "sha256": "3c41ad27eee9bf2ccd8240d45a470ba9ca47283feb9c6e31d227500a67e76096",
+            "bytes": 3690,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/test_scenarios.yaml"
+          },
+          {
+            "path": "openai/skills/egm-in-chat/TEST.md",
+            "relPath": "TEST.md",
+            "rawPath": "files/openai/skills/egm-in-chat/TEST.md",
+            "sha256": "363f4a8b35a830d32a9b3a9a9f96037d3ee7759e3ada62945cf73f3069a097e9",
+            "bytes": 1426,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/openai/skills/egm-in-chat/TEST.md"
+          }
+        ],
+        "skipped": []
+      }
+    }
+  ]
+}

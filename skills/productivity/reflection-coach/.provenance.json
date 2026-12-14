@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
+  "rawSha256": "db8c2cef617d54cc7c73e598429b085709b415471efe175f6ae1aaf808f1757f",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

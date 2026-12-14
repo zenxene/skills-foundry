@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
+  "rawSha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

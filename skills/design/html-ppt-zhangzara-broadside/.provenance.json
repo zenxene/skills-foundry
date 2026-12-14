@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-broadside/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-broadside/SKILL.md",
+  "rawSha256": "f79b05c53b608b8595168fa097be564699adb54838399befe568619c0db58e28",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

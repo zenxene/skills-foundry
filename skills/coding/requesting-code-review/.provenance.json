@@ -1,0 +1,10 @@
+{
+  "key": "obra/superpowers:skills/requesting-code-review/SKILL.md",
+  "rawPath": "raw/obra__superpowers/files/skills/requesting-code-review/SKILL.md",
+  "rawSha256": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "code-reviewer.md"
+  ]
+}

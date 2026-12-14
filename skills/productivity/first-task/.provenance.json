@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
+  "rawSha256": "9a30b88841b9b172527f09094356bdb77c37341444dedc5435dd2b9f17ba994f",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

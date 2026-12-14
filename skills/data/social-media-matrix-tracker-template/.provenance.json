@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/social-media-matrix-tracker-template/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/social-media-matrix-tracker-template/SKILL.md",
+  "rawSha256": "c8d319c0166074079e61f6afa1e790f721732db0f9183bb6410930ec0016028a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/checklist.md"
+  ]
+}

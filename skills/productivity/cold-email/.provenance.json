@@ -1,0 +1,23 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/cold-email/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/cold-email/SKILL.md",
+  "rawSha256": "813e883177135dc14b6418183355ab3b22bda105dd2bb8b91e7e1f2b0c7fed45",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/benchmarks.md",
+    "references/deliverability.md",
+    "references/experiment-design.md",
+    "references/follow-up-sequences.md",
+    "references/frameworks.md",
+    "references/linkedin-outreach.md",
+    "references/multichannel-cadence.md",
+    "references/outbound-plays.md",
+    "references/personalization.md",
+    "references/readout-and-sample-size.md",
+    "references/reply-handling.md",
+    "references/sending-ops.md",
+    "references/subject-lines.md"
+  ]
+}

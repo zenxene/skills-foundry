@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:skills/paperclip-lite/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-lite/SKILL.md",
+  "rawSha256": "889d4658baa426db9f762aa8f10619fd21c036e95ba700f804a1a7465abbfcf9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

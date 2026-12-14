@@ -1,0 +1,24 @@
+{
+  "key": "obra/superpowers:skills/subagent-driven-development/SKILL.md",
+  "rawPath": "raw/obra__superpowers/files/skills/subagent-driven-development/SKILL.md",
+  "rawSha256": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "implementer-prompt.md",
+    "re-review-prompt.md",
+    "references/batching.md",
+    "references/branch-guard.md",
+    "references/cannot-verify.md",
+    "references/final-review.md",
+    "references/fix-loop.md",
+    "references/handling-reports.md",
+    "references/preflight.md",
+    "references/resuming.md",
+    "scripts/review-package",
+    "scripts/sdd-repo",
+    "scripts/sdd-workspace",
+    "scripts/task-brief",
+    "task-reviewer-prompt.md"
+  ]
+}

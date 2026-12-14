@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/gamified-app/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/gamified-app/SKILL.md",
+  "rawSha256": "0fbc09046b5b94bdc20cb67d09489e13d6ad4bbc234bc7018099843f063eae12",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

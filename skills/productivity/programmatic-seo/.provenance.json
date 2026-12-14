@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/programmatic-seo/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/programmatic-seo/SKILL.md",
+  "rawSha256": "f59dcb0892fc615d6df8f6debedd6b08de910ad220d5ec4a18e62f076a934c00",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/implementation-platforms.md",
+    "references/playbooks.md"
+  ]
+}

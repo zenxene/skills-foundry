@@ -1,0 +1,11 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/maintain-verification-skill/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/maintain-verification-skill/SKILL.md",
+  "rawSha256": "188080b393cfc8373eee2de49989960f45af6cea39b490251269ec1bad87fd91",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "NOTICE.md"
+  ]
+}

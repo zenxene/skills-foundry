@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/prcheckloop/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/prcheckloop/SKILL.md",
+  "rawSha256": "ea5c63f5f8a888b3fb575abbd7982eac7e9d12062f538e0d67796ac36ca98261",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

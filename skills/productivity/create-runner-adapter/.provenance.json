@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/create-runner-adapter/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-runner-adapter/SKILL.md",
+  "rawSha256": "5d112873f396d4d953afb6eba3337bb2b30ecef8b18d07fc2d2e23abf3e2f26e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

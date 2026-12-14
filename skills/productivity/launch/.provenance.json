@@ -1,0 +1,13 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/launch/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/launch/SKILL.md",
+  "rawSha256": "217d9920634cefd4c1bcec9a39ad3bf9a3940563215fed714c21a67d69f312d3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/launch-week.md",
+    "references/shipped-changes.md",
+    "references/site-launch-qa.md"
+  ]
+}

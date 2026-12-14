@@ -1,0 +1,19 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/seo-audit/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/seo-audit/SKILL.md",
+  "rawSha256": "050b9f238dc28061f76dc6645cd43b628f3adbc9de53983d6cc1d55a9692fcde",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/ai-writing-detection.md",
+    "references/international-seo.md",
+    "references/local-seo-pages-and-measurement.md",
+    "references/local-seo-profile-and-citations.md",
+    "references/local-seo.md",
+    "references/on-page-and-content.md",
+    "references/rankings-push.md",
+    "references/technical-seo.md",
+    "references/title-tags.md"
+  ]
+}

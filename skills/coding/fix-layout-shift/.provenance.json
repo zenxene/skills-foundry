@@ -1,0 +1,10 @@
+{
+  "key": "emilkowalski/skills:skills/fix-layout-shift/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/fix-layout-shift/SKILL.md",
+  "rawSha256": "b94972d62d55869c9ca6c69bcc24f5f00f5d8bd21051f6f76fab54cf46c39d87",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "CATALOG.md"
+  ]
+}

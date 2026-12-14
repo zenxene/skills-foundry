@@ -1,0 +1,13 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/onboarding/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/onboarding/SKILL.md",
+  "rawSha256": "6553cd48e4a7c54df9c572163ccf82307f9d8625b5baa08c77cb40dfcf79bed3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/activation-models.md",
+    "references/experiments.md",
+    "references/minimum-path-to-value.md"
+  ]
+}

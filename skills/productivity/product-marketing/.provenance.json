@@ -1,0 +1,11 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/product-marketing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/product-marketing/SKILL.md",
+  "rawSha256": "8724160ff01c7d3738d5cd4b39ee23bddb23e040cc372d7fffb38c65cb483af0",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/brand-voice.md"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
+  "rawSha256": "062810ac34e9edc89efa701fec2eee60f16949d1944cc2cae49803cb91e8cbf4",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

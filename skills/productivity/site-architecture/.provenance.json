@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/site-architecture/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/site-architecture/SKILL.md",
+  "rawSha256": "0c71871aea12689012b4d85aaaf24a4752d3f0e985603c4992d5c0bf0fce57ea",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/mermaid-templates.md",
+    "references/navigation-patterns.md",
+    "references/platforms-and-migration.md",
+    "references/site-type-templates.md"
+  ]
+}

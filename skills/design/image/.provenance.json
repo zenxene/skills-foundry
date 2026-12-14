@@ -1,0 +1,11 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/image/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/image/SKILL.md",
+  "rawSha256": "78543fcccc274acb5046e78808895c7caf9e20a23b2ad93e9c74e2af6f558a74",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/ai-image-prompting.md"
+  ]
+}

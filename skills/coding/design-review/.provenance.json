@@ -1,0 +1,23 @@
+{
+  "key": "garrytan/gstack:design-review/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/design-review/SKILL.md",
+  "rawSha256": "a56627bdd6e77c29667727cd9fa99e65466cbadb2987a3fdcd98fa5c330be9b8",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/build-loop.md",
+    "sections/build-loop.md.tmpl",
+    "sections/craft-audit.md",
+    "sections/craft-audit.md.tmpl",
+    "sections/manifest.json",
+    "sections/motion-review.md",
+    "sections/motion-review.md.tmpl",
+    "sections/outside-voices.md",
+    "sections/outside-voices.md.tmpl",
+    "sections/preamble.md",
+    "sections/test-bootstrap.md",
+    "sections/test-bootstrap.md.tmpl",
+    "SKILL.md.tmpl",
+    "templates/preview-fixtures.mjs"
+  ]
+}

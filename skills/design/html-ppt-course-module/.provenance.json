@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-course-module/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-course-module/SKILL.md",
+  "rawSha256": "ee4d35bef08ff2787f42616cb8dfd951c9232749e8d1ae1aa66b16ef80fddaa5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

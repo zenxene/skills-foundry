@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:skills/suggestion-box/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/suggestion-box/SKILL.md",
+  "rawSha256": "27f806e5cc6d7da8b13889d91ad3bd7cebc97bb46160f3293145de78ae2a7440",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "LICENSE"
+  ]
+}

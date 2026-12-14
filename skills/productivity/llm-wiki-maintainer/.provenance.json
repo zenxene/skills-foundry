@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
+  "rawSha256": "9df088b7a6ac94e7a640461f0561c140188343053d03f6561cc9f86f771ab7db",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

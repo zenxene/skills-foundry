@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/orbit-github/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/orbit-github/SKILL.md",
+  "rawSha256": "c36d87e40e6b54df72078aac86de1a5a82acf27c848ce72ecfb3104abe28c1fb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

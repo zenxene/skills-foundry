@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-biennale-yellow/SKILL.md",
+  "rawSha256": "56341d6021ee63b4a6cf71d186ac6389e45638ea46da060d6b9fd48a0dfc394c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

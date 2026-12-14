@@ -1,0 +1,22 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/prospecting/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/prospecting/SKILL.md",
+  "rawSha256": "d8e9880a180c261ba570d0c3a3361e7c6495fd3dd219f551dab847e1e2951c4a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/account-research.md",
+    "references/b2b-prospecting.md",
+    "references/compliance.md",
+    "references/data-sources.md",
+    "references/demand-signals.md",
+    "references/enrichment-playbook.md",
+    "references/list-sizing-and-refill.md",
+    "references/local-prospecting.md",
+    "references/saas-prospecting.md",
+    "references/signal-plays.md",
+    "references/signal-testing.md",
+    "references/sourcing-and-enrichment.md"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/paperclip-create-plugin/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-create-plugin/SKILL.md",
+  "rawSha256": "6318d09f9d3aa64d583c577d1e5be2c75173a03d56d9b548db6d2318facf472a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

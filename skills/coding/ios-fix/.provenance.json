@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:ios-fix/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/ios-fix/SKILL.md",
+  "rawSha256": "7b960c1dda952d12e14bba84b92ec4cac5646cb6f7708100d47790e6dd6fb7ac",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

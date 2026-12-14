@@ -1,0 +1,29 @@
+{
+  "key": "garrytan/gstack:captain/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/captain/SKILL.md",
+  "rawSha256": "c8137288ba98b35670f58c34b23b8649cfcd5ab034202767c31332df45df6ffb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl",
+    "templates/AGENTS.md",
+    "templates/automation-flaky-pass.md",
+    "templates/automation-issue-intake.md",
+    "templates/brief.md",
+    "templates/CREW.md",
+    "templates/DIGEST.md",
+    "templates/flaky-ledger.md",
+    "templates/merge-ask.md",
+    "templates/merge-train-peer.md",
+    "templates/NOTES.md",
+    "templates/plan-ask.md",
+    "templates/postmortem.md",
+    "templates/READY.md",
+    "templates/report.md",
+    "templates/self-audit.md",
+    "templates/slot-call.md",
+    "templates/spend-audit.md",
+    "templates/spend-ceiling.md"
+  ]
+}

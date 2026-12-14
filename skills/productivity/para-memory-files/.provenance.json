@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:skills/para-memory-files/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/para-memory-files/SKILL.md",
+  "rawSha256": "51e8e591837fb8ab77c39be03d8b32b5e80124bb8af4cb88753f02c12ee05ed3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/schemas.md"
+  ]
+}

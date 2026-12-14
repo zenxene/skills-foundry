@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.claude/skills/design-guide/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.claude/skills/design-guide/SKILL.md",
+  "rawSha256": "07781469e7a386e6c87b4453fbbf2928e7d06e30a8a9818ea0ce2498ed9301d0",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/component-index.md"
+  ]
+}

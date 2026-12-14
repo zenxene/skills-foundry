@@ -1,0 +1,15 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/lead-magnets/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/lead-magnets/SKILL.md",
+  "rawSha256": "858b6c0735e7c79b191416344eb3bb57cfdc2743ddc9d50b4bcbef820a9e98e1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/benchmarks.md",
+    "references/content-to-skill-corpus-design.md",
+    "references/content-to-skill-release.md",
+    "references/content-to-skill.md",
+    "references/format-guide.md"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/garden-inbox/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/garden-inbox/SKILL.md",
+  "rawSha256": "654c623635faf67cd10ae5bbb4a9a2631a4dc28ce5443f745f141444ddee429c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "scripts/garden-inbox.mjs",
+    "scripts/garden-inbox.test.mjs"
+  ]
+}

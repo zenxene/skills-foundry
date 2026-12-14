@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/sms/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/sms/SKILL.md",
+  "rawSha256": "4ba2e90b0dc60a2ad2438db2b5215863a899eb4499a9ad938c0a195ac78146ef",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/compliance.md",
+    "references/platforms.md",
+    "references/sequence-templates.md",
+    "references/whatsapp.md"
+  ]
+}

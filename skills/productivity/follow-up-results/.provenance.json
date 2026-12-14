@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
+  "rawSha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

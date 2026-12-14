@@ -1,0 +1,18 @@
+{
+  "key": "garrytan/gstack:codex/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/codex/SKILL.md",
+  "rawSha256": "128b2505128ea16c960f28985b6bfcf408068e81be2f88d2d4f3b49e08ba922a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/challenge-mode.md",
+    "sections/challenge-mode.md.tmpl",
+    "sections/consult-mode.md",
+    "sections/consult-mode.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/review-mode.md",
+    "sections/review-mode.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

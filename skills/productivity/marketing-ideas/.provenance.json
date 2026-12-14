@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/marketing-ideas/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/marketing-ideas/SKILL.md",
+  "rawSha256": "b64d0d8125d272cc87ac25f5df4f0ea3c5dd5a58c3496007cb1ce3924f14cc7d",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/guerrilla-marketing.md",
+    "references/ideas-by-category.md"
+  ]
+}

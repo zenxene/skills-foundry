@@ -1,0 +1,14 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/pr-gardening/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/pr-gardening/SKILL.md",
+  "rawSha256": "6156f49728c84d169335b47ca98416245cdd755060508aff59edb6c6b1ef0451",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "scripts/check-readiness.mjs",
+    "scripts/find-candidates.mjs",
+    "scripts/lib.mjs",
+    "scripts/pr-gardening.test.mjs",
+    "scripts/render-report.mjs"
+  ]
+}

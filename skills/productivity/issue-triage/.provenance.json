@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
+  "rawSha256": "0eb9b1c74276f23d75859e727e33fbca7ba6cbf8859367e73c414b5491bc80b5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:guard/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/guard/SKILL.md",
+  "rawSha256": "af70e14eaacd891d03993acbefefaf16368dff507ce8b35dd57f88e5518a6b61",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

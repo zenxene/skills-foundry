@@ -1,0 +1,17 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/referrals/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/referrals/SKILL.md",
+  "rawSha256": "8ffb62c592ccbbc97bd7537bd91ff8a03b13b3a0cfe691bd220e02f83ec16923",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/affiliate-operations.md",
+    "references/affiliate-programs.md",
+    "references/program-examples.md",
+    "references/review-platform-rules.md",
+    "references/review-program-operations.md",
+    "references/review-programs.md",
+    "references/viral-mechanisms.md"
+  ]
+}

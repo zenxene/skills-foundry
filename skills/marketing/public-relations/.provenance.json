@@ -1,0 +1,19 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/public-relations/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/public-relations/SKILL.md",
+  "rawSha256": "e97ecd0ecb73a5f163086482a99cd9674e26162308a0f69e58c44d9c1787e3f9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/crisis-communications.md",
+    "references/journalist-pitching.md",
+    "references/media-outlets.md",
+    "references/newsjacking.md",
+    "references/podcast-guest-prep.md",
+    "references/press-platforms.md",
+    "references/press-releases.md",
+    "references/statement-templates.md",
+    "references/story-angles.md"
+  ]
+}

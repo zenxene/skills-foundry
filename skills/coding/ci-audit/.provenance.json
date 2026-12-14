@@ -1,0 +1,12 @@
+{
+  "key": "garrytan/gstack:ci-audit/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/ci-audit/SKILL.md",
+  "rawSha256": "51016e1668956bfd7ebe2979220d0c9f921c0e27210e95e293c52f67ea0eba61",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl",
+    "templates/ci-audit-pr.yml",
+    "templates/ci-audit-weekly.yml"
+  ]
+}

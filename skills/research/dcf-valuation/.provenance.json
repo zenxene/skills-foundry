@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/dcf-valuation/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/dcf-valuation/SKILL.md",
+  "rawSha256": "cc7af021a7036c8fbc5203165746964bb2325097098ad2250c251aada7e3292e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/sector-wacc.md"
+  ]
+}

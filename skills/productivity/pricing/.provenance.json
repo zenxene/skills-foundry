@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/pricing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/pricing/SKILL.md",
+  "rawSha256": "769d242b8337968c7dfaaae09406eb495669ad9931d37f11daeba9b763e102a0",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/pricing-models.md",
+    "references/pricing-page-teardown.md",
+    "references/research-methods.md",
+    "references/tier-structure.md"
+  ]
+}

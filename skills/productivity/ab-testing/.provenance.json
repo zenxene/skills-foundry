@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/ab-testing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/ab-testing/SKILL.md",
+  "rawSha256": "3565cf1e080c45df995d6c4dee9b6b778a682bbd4196a225652ce6c4df47019c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/sample-size-guide.md",
+    "references/test-templates.md"
+  ]
+}

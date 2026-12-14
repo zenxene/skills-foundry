@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/competitor-profiling/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/competitor-profiling/SKILL.md",
+  "rawSha256": "ebe96d2a92094b6da24b7b1be489302dcd547f4aabf5b820778605cbb4ef741d",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/templates.md",
+    "references/tool-reference.md"
+  ]
+}

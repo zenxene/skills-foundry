@@ -1,0 +1,28 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/ai-seo/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/ai-seo/SKILL.md",
+  "rawSha256": "7349f8b38c0b49b10e104b215b08c257ab225ca45c144feb8da6bb9ccb57961c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/agent-defaults.md",
+    "references/agent-readiness.md",
+    "references/ai-attribution.md",
+    "references/answer-accuracy.md",
+    "references/citations-vs-recommendations.md",
+    "references/content-patterns.md",
+    "references/content-types.md",
+    "references/fact-consistency.md",
+    "references/format-volatility.md",
+    "references/how-ai-search-works.md",
+    "references/linkedin-ai-citations.md",
+    "references/multilingual-and-commerce.md",
+    "references/okf.md",
+    "references/platform-ranking-factors.md",
+    "references/positioning-and-consensus.md",
+    "references/prompt-portfolio.md",
+    "references/youtube-ai-citations.md",
+    "scripts/check-ai-crawlers.mjs"
+  ]
+}

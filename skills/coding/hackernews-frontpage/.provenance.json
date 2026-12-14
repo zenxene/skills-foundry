@@ -1,0 +1,13 @@
+{
+  "key": "garrytan/gstack:browser-skills/hackernews-frontpage/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/browser-skills/hackernews-frontpage/SKILL.md",
+  "rawSha256": "1a4e91d00ffdbdd38d2dc2986cf764b6d7d4d9348fdce19f2c60e92fa4a564da",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "_lib/browse-client.ts",
+    "fixtures/hn-2026-04-26.html",
+    "script.test.ts",
+    "script.ts"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/create-issue-interaction-ui/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-issue-interaction-ui/SKILL.md",
+  "rawSha256": "8d64dd458b80585f9b95d78afbabeda08de47fed4bb2328707156d7874249ca8",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

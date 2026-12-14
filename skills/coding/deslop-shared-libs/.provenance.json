@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:deslop-shared-libs/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/deslop-shared-libs/SKILL.md",
+  "rawSha256": "6067310976c12e5c656522e2972c467c2f24326bb4f06cb34d484cb75cdad9e2",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

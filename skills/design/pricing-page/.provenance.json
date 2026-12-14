@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/pricing-page/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/pricing-page/SKILL.md",
+  "rawSha256": "468327c0815f477d0ac636a4a0ca3cd40bbb53262100ed9cd0eca08994ecd2d1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

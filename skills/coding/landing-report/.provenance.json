@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:landing-report/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/landing-report/SKILL.md",
+  "rawSha256": "03b8d9e9463c04b1387784efc17decbd45a18015fe117b9146e1f3a06c8803f0",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

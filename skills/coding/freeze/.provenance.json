@@ -1,0 +1,12 @@
+{
+  "key": "garrytan/gstack:freeze/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/freeze/SKILL.md",
+  "rawSha256": "1b6075906ecd0f6d859d352dfeeaeb7f76c4e09f471fe1ca347138b1cc2245f9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "bin/check-freeze.sh",
+    "bin/freeze-state.sh",
+    "SKILL.md.tmpl"
+  ]
+}

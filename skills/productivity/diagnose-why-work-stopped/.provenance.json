@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/diagnose-why-work-stopped/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/diagnose-why-work-stopped/SKILL.md",
+  "rawSha256": "e0de2685a6610718bfea6acacc9f59d154744948acfa227bc6a995c15f9106db",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

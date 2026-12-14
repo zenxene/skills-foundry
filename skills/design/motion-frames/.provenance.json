@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/motion-frames/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/motion-frames/SKILL.md",
+  "rawSha256": "c6ca317d618a67b55e4431552cca9b030df8229d22507ef51db51c6a00c82014",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "key": "nexu-io/open-design:design-templates/live-artifact/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/live-artifact/SKILL.md",
+  "rawSha256": "2f445ea893709f0b0d054547ebd61cbdf370f3d3c2c8e6665e063ea19203a0e6",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/templates/clinic-console/data.json",
+    "assets/templates/clinic-console/README.md",
+    "assets/templates/clinic-console/template.html",
+    "examples/baby-health-live.html",
+    "examples/competitor-radar-live.html",
+    "examples/crm-table-live.html",
+    "examples/crypto-dashboard.html",
+    "examples/monday-operator-live.html",
+    "examples/stock-dashboard.html",
+    "examples/stock-portfolio-live/artifact.json",
+    "examples/stock-portfolio-live/data.json",
+    "examples/stock-portfolio-live/provenance.json",
+    "examples/stock-portfolio-live/template.html",
+    "references/artifact-schema.md",
+    "references/connector-policy.md",
+    "references/refresh-contract.md"
+  ]
+}

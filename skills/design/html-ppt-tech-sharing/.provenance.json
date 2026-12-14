@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-tech-sharing/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-tech-sharing/SKILL.md",
+  "rawSha256": "15341f4df540a71cee63bf9efc3ea5cd4f0108f1cb99d743d233fa4346b0f557",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "key": "nexu-io/open-design:design-templates/open-design-landing/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/open-design-landing/SKILL.md",
+  "rawSha256": "8f34df9064105683305768fa64aac5fcf1eded195edf6813f908049e204dfbac",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/agents/anthropic.svg",
+    "assets/agents/deepseek.svg",
+    "assets/agents/gemini.svg",
+    "assets/agents/minimax.svg",
+    "assets/agents/moonshot.svg",
+    "assets/agents/openai.svg",
+    "assets/agents/qwen.svg",
+    "assets/agents/xai.svg",
+    "assets/agents/xiaomi.svg",
+    "assets/agents/zhipu.svg",
+    "assets/image-manifest.json",
+    "assets/imagegen-prompts.md",
+    "example.html",
+    "inputs.example.json",
+    "README.md",
+    "schema.ts",
+    "scripts/compose.ts",
+    "scripts/imagegen.ts",
+    "scripts/placeholder.ts",
+    "styles.css"
+  ]
+}

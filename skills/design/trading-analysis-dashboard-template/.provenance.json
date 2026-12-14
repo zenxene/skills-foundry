@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/trading-analysis-dashboard-template/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/trading-analysis-dashboard-template/SKILL.md",
+  "rawSha256": "c8aa0da35bd6d860226d74d7dd8c43fd2d46c62427fc7018de3992e9ad19d4d2",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/checklist.md"
+  ]
+}

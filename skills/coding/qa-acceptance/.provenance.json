@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
+  "rawSha256": "c631b437ab26d104af6cdb963d8f679a9341439041b3cb3ec8835f4ff551b378",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

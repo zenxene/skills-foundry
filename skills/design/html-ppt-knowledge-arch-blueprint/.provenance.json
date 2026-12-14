@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-knowledge-arch-blueprint/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-knowledge-arch-blueprint/SKILL.md",
+  "rawSha256": "c7e6c5a59731606a140bfede3cf5959de5fce06810ac865f144c69573a84bff7",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

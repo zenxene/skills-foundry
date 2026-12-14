@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/content-strategy/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/content-strategy/SKILL.md",
+  "rawSha256": "475d3c462eaa7475cba34da991f0ecd4596abb2502309c385cd5fd5deb3ba0c9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/content-distribution.md",
+    "references/headless-cms.md"
+  ]
+}

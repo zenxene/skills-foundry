@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/meeting-notes/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/meeting-notes/SKILL.md",
+  "rawSha256": "544e1caccfea768e47bdaea1c88647b857ad75767d73832d5b6a4c5148c6d8a3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

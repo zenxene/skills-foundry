@@ -1,0 +1,13 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/honeycomb-tracing/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/honeycomb-tracing/SKILL.md",
+  "rawSha256": "455c06a713467e176d4e3e4cb1e91a056f784faa02541aaf8a1782f29ef94bdf",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/ci.md",
+    "references/runtime.md",
+    "references/trace-design.md"
+  ]
+}

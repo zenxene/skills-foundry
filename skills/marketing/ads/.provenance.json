@@ -1,0 +1,27 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/ads/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/ads/SKILL.md",
+  "rawSha256": "b591950deac9cff97c5583e0217d25f0a4ac7c2de3a23226bb48a8c430ccb35a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/abm-playbook.md",
+    "references/ad-copy-templates.md",
+    "references/audience-targeting.md",
+    "references/audit-guardrails.md",
+    "references/b2b-paid-playbook.md",
+    "references/chatgpt-ads.md",
+    "references/creative-research-automation.md",
+    "references/google-ads-audit-checklist.md",
+    "references/google-search-playbook.md",
+    "references/linkedin-b2b-playbook.md",
+    "references/meta-andromeda-playbook.md",
+    "references/meta-decision-system.md",
+    "references/operating-check.md",
+    "references/payback-period.md",
+    "references/platform-setup-checklists.md",
+    "references/reading-google-ads-data.md",
+    "references/rsa-output-spec.md"
+  ]
+}

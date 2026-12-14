@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/paywalls/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/paywalls/SKILL.md",
+  "rawSha256": "46edbabdf67b663e59d8fa283b4aeb0f3cbff99b0216ae52aa6fd607477faadf",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/experiments.md",
+    "references/mobile-subscription-paywalls.md"
+  ]
+}

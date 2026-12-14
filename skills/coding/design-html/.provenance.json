@@ -1,0 +1,20 @@
+{
+  "key": "garrytan/gstack:design-html/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/design-html/SKILL.md",
+  "rawSha256": "f326f22015a74fdb253bed841c4ef6548a2bb2bd471ef5d5a154af8021246cda",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/craft.md",
+    "sections/craft.md.tmpl",
+    "sections/detector-install-offer.md",
+    "sections/detector-install-offer.md.tmpl",
+    "sections/doctrine.md",
+    "sections/doctrine.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/pretext-patterns.md",
+    "sections/pretext-patterns.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

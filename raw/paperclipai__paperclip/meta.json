@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 121236,
-  "forks": 20250,
+  "stars": 121829,
+  "forks": 20355,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-12T12:21:51.408Z",
+  "lastCollectedAt": "2026-12-14T15:39:19.267Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -188,6 +188,2794 @@
             "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/references/draft-review-checklist.md"
           }
         ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/paperclip-lite/SKILL.md",
+      "rawPath": "files/skills/paperclip-lite/SKILL.md",
+      "sha256": "889d4658baa426db9f762aa8f10619fd21c036e95ba700f804a1a7465abbfcf9",
+      "bytes": 6044,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/paperclip/SKILL.md",
+      "rawPath": "files/skills/paperclip/SKILL.md",
+      "sha256": "4acb1ebcf37db6305b1db687f7c1aa1e5c726619313447a8915a568f4e56544c",
+      "bytes": 85316,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/paperclip/references/api-reference.md",
+            "relPath": "references/api-reference.md",
+            "rawPath": "files/skills/paperclip/references/api-reference.md",
+            "sha256": "f26256c3ffcdc2e46f4bb1a14a11231dc61efe0b9b05b20f6a50ea742e8fce66",
+            "bytes": 116878,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/api-reference.md"
+          },
+          {
+            "path": "skills/paperclip/references/artifacts.md",
+            "relPath": "references/artifacts.md",
+            "rawPath": "files/skills/paperclip/references/artifacts.md",
+            "sha256": "0051434bef3cdbb9043c68b07cf5ae898674e02a027e20295dba916a60c1aa26",
+            "bytes": 7742,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/artifacts.md"
+          },
+          {
+            "path": "skills/paperclip/references/company-skills.md",
+            "relPath": "references/company-skills.md",
+            "rawPath": "files/skills/paperclip/references/company-skills.md",
+            "sha256": "e44feae4bb5f8e9eae39dd08e3992d4bbcae0dd13cef9b0cf0a901131464498b",
+            "bytes": 10202,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/company-skills.md"
+          },
+          {
+            "path": "skills/paperclip/references/issue-documents.md",
+            "relPath": "references/issue-documents.md",
+            "rawPath": "files/skills/paperclip/references/issue-documents.md",
+            "sha256": "4514fe49d45a77fa865f5f35afd6a5cd7465108363bc8cbd7c5b41eacf744189",
+            "bytes": 2292,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/issue-documents.md"
+          },
+          {
+            "path": "skills/paperclip/references/issue-workspaces.md",
+            "relPath": "references/issue-workspaces.md",
+            "rawPath": "files/skills/paperclip/references/issue-workspaces.md",
+            "sha256": "5ea2aecb3c2b0169a3f4e5cda0ffc6843c3dfa82e285893c32f9c5c7583e4b46",
+            "bytes": 5076,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/issue-workspaces.md"
+          },
+          {
+            "path": "skills/paperclip/references/routines.md",
+            "relPath": "references/routines.md",
+            "rawPath": "files/skills/paperclip/references/routines.md",
+            "sha256": "4a4151dac6af2bed9aa9be045118bb95f7d7b3ceff8610b91e3f1f9c1d7bf6e4",
+            "bytes": 9704,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/routines.md"
+          },
+          {
+            "path": "skills/paperclip/references/run-diagnostics.md",
+            "relPath": "references/run-diagnostics.md",
+            "rawPath": "files/skills/paperclip/references/run-diagnostics.md",
+            "sha256": "32733e82ce14af5a75d00fe2dcf88c86a6c84c81da02e95476111386c7971e5e",
+            "bytes": 1963,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/run-diagnostics.md"
+          },
+          {
+            "path": "skills/paperclip/references/workflows.md",
+            "relPath": "references/workflows.md",
+            "rawPath": "files/skills/paperclip/references/workflows.md",
+            "sha256": "dd333c2eafa669c0dc4914cbc32fa91acab273897a21be697f049b32c764e8ac",
+            "bytes": 4878,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/workflows.md"
+          },
+          {
+            "path": "skills/paperclip/scripts/paperclip-issue-update.sh",
+            "relPath": "scripts/paperclip-issue-update.sh",
+            "rawPath": "files/skills/paperclip/scripts/paperclip-issue-update.sh",
+            "sha256": "01ce5d731fd4ac6acc317a497e5660f5e79b6228fa8130b0e5dea050f9626cb9",
+            "bytes": 4491,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/scripts/paperclip-issue-update.sh"
+          },
+          {
+            "path": "skills/paperclip/scripts/paperclip-upload-artifact.sh",
+            "relPath": "scripts/paperclip-upload-artifact.sh",
+            "rawPath": "files/skills/paperclip/scripts/paperclip-upload-artifact.sh",
+            "sha256": "c5dc8a41f8620ae16dc8a2da9929d183385ef6738fde5ea9ec9b50f66799fd17",
+            "bytes": 18241,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/scripts/paperclip-upload-artifact.sh"
+          },
+          {
+            "path": "skills/paperclip/scripts/submit-agent-commentary.mjs",
+            "relPath": "scripts/submit-agent-commentary.mjs",
+            "rawPath": "files/skills/paperclip/scripts/submit-agent-commentary.mjs",
+            "sha256": "d535b455d230e6f9bd5d54a5e04ea9f830f7418381a087f006c1492c5437257b",
+            "bytes": 2453,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/scripts/submit-agent-commentary.mjs"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/para-memory-files/SKILL.md",
+      "rawPath": "files/skills/para-memory-files/SKILL.md",
+      "sha256": "51e8e591837fb8ab77c39be03d8b32b5e80124bb8af4cb88753f02c12ee05ed3",
+      "bytes": 3634,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/para-memory-files/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/para-memory-files/references/schemas.md",
+            "relPath": "references/schemas.md",
+            "rawPath": "files/skills/para-memory-files/references/schemas.md",
+            "sha256": "7223ba4d51f168ce4b88f9303c8e869cc661a02151cd476691e6736705d68e32",
+            "bytes": 1407,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/para-memory-files/references/schemas.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/slack/SKILL.md",
+      "rawPath": "files/skills/slack/SKILL.md",
+      "sha256": "e9bc09f6c5b3ef15314cd9646dff37f8eb09c22ff4158cab38588adccdfb394c",
+      "bytes": 6322,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/slack/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/suggestion-box/SKILL.md",
+      "rawPath": "files/skills/suggestion-box/SKILL.md",
+      "sha256": "27f806e5cc6d7da8b13889d91ad3bd7cebc97bb46160f3293145de78ae2a7440",
+      "bytes": 5288,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/suggestion-box/LICENSE",
+            "relPath": "LICENSE",
+            "rawPath": "files/skills/suggestion-box/LICENSE",
+            "sha256": "59918f8b4b42fe893df45ae5779afac4ebca1fd5bd2151fbde87fe1995e94b3a",
+            "bytes": 1338,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/LICENSE"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/add-product-e2e-eval/SKILL.md",
+      "rawPath": "files/.agents/skills/add-product-e2e-eval/SKILL.md",
+      "sha256": "2246b9d7feb87c1635dad5b185d755ba47c74d22a6a00aaef0f47c86a8cad5a4",
+      "bytes": 4488,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/add-product-e2e-eval/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/add-runner-eval/SKILL.md",
+      "rawPath": "files/.agents/skills/add-runner-eval/SKILL.md",
+      "sha256": "49c725736955cec9c13db57fb5b3bd53d3660360fb2f1b3568ee9310b1f208a4",
+      "bytes": 4146,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/add-runner-eval/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/channels-queues-and-workflows/SKILL.md",
+      "rawPath": "files/.agents/skills/channels-queues-and-workflows/SKILL.md",
+      "sha256": "62a2e3a094c5ab8d78d6b7d99bf693dfde26a1268647783b796dccf60977c40f",
+      "bytes": 9667,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/channels-queues-and-workflows/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/channels-queues-and-workflows/examples.md",
+            "relPath": "examples.md",
+            "rawPath": "files/.agents/skills/channels-queues-and-workflows/examples.md",
+            "sha256": "1bf2d888c27f3327bedeab1dd2438358ab10dee9cc9f027a0380465ae21ba443",
+            "bytes": 7991,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/channels-queues-and-workflows/examples.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/check-pr/SKILL.md",
+      "rawPath": "files/.agents/skills/check-pr/SKILL.md",
+      "sha256": "cb86c773967c69bb02cefed278d282ec8a82b24e9addeec5f44c15c8307b7cbe",
+      "bytes": 14599,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/check-pr/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/check-pr/references/gitlab-api.md",
+            "relPath": "references/gitlab-api.md",
+            "rawPath": "files/.agents/skills/check-pr/references/gitlab-api.md",
+            "sha256": "b8d241784bb9f87c41af3a7a4c42096cbcd1d39e23de65efd0e21adc73172abc",
+            "bytes": 2527,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/check-pr/references/gitlab-api.md"
+          },
+          {
+            "path": ".agents/skills/check-pr/references/graphql-queries.md",
+            "relPath": "references/graphql-queries.md",
+            "rawPath": "files/.agents/skills/check-pr/references/graphql-queries.md",
+            "sha256": "ebf9697414dec0712858313fc08c72e2dca680261542fe430e081a282f6f1d3b",
+            "bytes": 2096,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/check-pr/references/graphql-queries.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/company-creator/SKILL.md",
+      "rawPath": "files/.agents/skills/company-creator/SKILL.md",
+      "sha256": "7822fd17cd4e7af4a2d45a5b882aed00aae295b3b662942e9401ebc4011c53f5",
+      "bytes": 13219,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/company-creator/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/company-creator/references/companies-spec.md",
+            "relPath": "references/companies-spec.md",
+            "rawPath": "files/.agents/skills/company-creator/references/companies-spec.md",
+            "sha256": "19938d5888ad9b1e3d07488d746056edb747c49eb7529b5b55c66709cf09ee7b",
+            "bytes": 3561,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/company-creator/references/companies-spec.md"
+          },
+          {
+            "path": ".agents/skills/company-creator/references/example-company.md",
+            "relPath": "references/example-company.md",
+            "rawPath": "files/.agents/skills/company-creator/references/example-company.md",
+            "sha256": "c2958bbb85d047c13365c7b30adb077bce5377c1d8937de863eecf7d758206f2",
+            "bytes": 4178,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/company-creator/references/example-company.md"
+          },
+          {
+            "path": ".agents/skills/company-creator/references/from-repo-guide.md",
+            "relPath": "references/from-repo-guide.md",
+            "rawPath": "files/.agents/skills/company-creator/references/from-repo-guide.md",
+            "sha256": "1e0adcec7db84da1af3415d5532a7051a2d50750e5fe9b931649fce950c7b54b",
+            "bytes": 2965,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/company-creator/references/from-repo-guide.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-agent-adapter/SKILL.md",
+      "rawPath": "files/.agents/skills/create-agent-adapter/SKILL.md",
+      "sha256": "c6eece6ed7303f5464eb8adecd28f77953906e7a300b0f4052108445fc0747d4",
+      "bytes": 31943,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-agent-adapter/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-connector/SKILL.md",
+      "rawPath": "files/.agents/skills/create-connector/SKILL.md",
+      "sha256": "8e3cf0b07d157662d222811019fe01aad8b7a80c055d34f7fdec1f8e611d5e96",
+      "bytes": 5122,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-connector/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/create-connector/brief-template.md",
+            "relPath": "brief-template.md",
+            "rawPath": "files/.agents/skills/create-connector/brief-template.md",
+            "sha256": "c5773bfb234e2feba0d6d099de26ce1e7a5b3c5a69bb9503c354a57c7e6a4965",
+            "bytes": 3051,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-connector/brief-template.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-external-bot-integration/SKILL.md",
+      "rawPath": "files/.agents/skills/create-external-bot-integration/SKILL.md",
+      "sha256": "44398cb3094e1c65961b5e60a735556c73213e2fd14dfb628b9b4bbefd2223bf",
+      "bytes": 9042,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/create-external-bot-integration/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/agents/openai.yaml",
+            "sha256": "9d7dffec1c71440f2fe5a5747350c163b289b345a51f899e387e9d3ef03afa05",
+            "bytes": 305,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/create-external-bot-integration/references/conformance-tests.md",
+            "relPath": "references/conformance-tests.md",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/conformance-tests.md",
+            "sha256": "c602cfb72d33d8e0457667352f4c9bfc969035ac8694a29ae129c30609d560ec",
+            "bytes": 13583,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/conformance-tests.md"
+          },
+          {
+            "path": ".agents/skills/create-external-bot-integration/references/dot-case-study.md",
+            "relPath": "references/dot-case-study.md",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/dot-case-study.md",
+            "sha256": "8cf78d0325e27938ae1dc178b14432e719e17762af029f64035a8159c201d68f",
+            "bytes": 14974,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/dot-case-study.md"
+          },
+          {
+            "path": ".agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md",
+            "relPath": "references/onboarding-and-prompts.md",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md",
+            "sha256": "ab174a0d12e8aa8ef298e0308f8c6a2e50f40665c9bb2550115920ba2b68fc91",
+            "bytes": 11772,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md"
+          },
+          {
+            "path": ".agents/skills/create-external-bot-integration/references/release-contract.md",
+            "relPath": "references/release-contract.md",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/release-contract.md",
+            "sha256": "55808c946789d1e6ea6fd34b43effb7204be6be7d5ab7d5720d1509361549611",
+            "bytes": 8513,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/release-contract.md"
+          },
+          {
+            "path": ".agents/skills/create-external-bot-integration/references/runner-architecture.md",
+            "relPath": "references/runner-architecture.md",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/runner-architecture.md",
+            "sha256": "1c340cc9fd46e79a48676bb8c86561834be86d26c7eab4441d6af62eede1d99a",
+            "bytes": 13495,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/runner-architecture.md"
+          },
+          {
+            "path": ".agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md",
+            "relPath": "references/troubleshooting-and-deployment.md",
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md",
+            "sha256": "8c473a47d99ebd78f5b1b90097d23a8eafb366816b6582b46e347b4f92322bd9",
+            "bytes": 14720,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-issue-interaction-ui/SKILL.md",
+      "rawPath": "files/.agents/skills/create-issue-interaction-ui/SKILL.md",
+      "sha256": "8d64dd458b80585f9b95d78afbabeda08de47fed4bb2328707156d7874249ca8",
+      "bytes": 15528,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-issue-interaction-ui/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-paperclip-bundled-skill/SKILL.md",
+      "rawPath": "files/.agents/skills/create-paperclip-bundled-skill/SKILL.md",
+      "sha256": "edbb178cd4d5cc903c692e5716e5be89395b566b2c89959346cb44ad13dc7ee6",
+      "bytes": 10786,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-paperclip-bundled-skill/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/create-paperclip-bundled-skill/examples/external-reference.md",
+            "relPath": "examples/external-reference.md",
+            "rawPath": "files/.agents/skills/create-paperclip-bundled-skill/examples/external-reference.md",
+            "sha256": "6d340e62dfbe8de467c03312511b2c5ec795ace0f682228be0ad8ce5c20b386a",
+            "bytes": 2726,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-paperclip-bundled-skill/examples/external-reference.md"
+          },
+          {
+            "path": ".agents/skills/create-paperclip-bundled-skill/examples/new-local-skill.md",
+            "relPath": "examples/new-local-skill.md",
+            "rawPath": "files/.agents/skills/create-paperclip-bundled-skill/examples/new-local-skill.md",
+            "sha256": "3e1c3b5cbeecb3cca4a5aa896145c3599a732d002add12f82abdbd6e4a250343",
+            "bytes": 3145,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-paperclip-bundled-skill/examples/new-local-skill.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-runner-adapter/SKILL.md",
+      "rawPath": "files/.agents/skills/create-runner-adapter/SKILL.md",
+      "sha256": "5d112873f396d4d953afb6eba3337bb2b30ecef8b18d07fc2d2e23abf3e2f26e",
+      "bytes": 5706,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-runner-adapter/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/create-verification-skill/SKILL.md",
+      "rawPath": "files/.agents/skills/create-verification-skill/SKILL.md",
+      "sha256": "2a75a1161013d7ddc4abf1d3851f5d4b642343a51b012a4bacf52b9bd9d23ee8",
+      "bytes": 7048,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/create-verification-skill/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/create-verification-skill/agents/openai.yaml",
+            "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+            "bytes": 43,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/create-verification-skill/NOTICE.md",
+            "relPath": "NOTICE.md",
+            "rawPath": "files/.agents/skills/create-verification-skill/NOTICE.md",
+            "sha256": "63666cef1657e839edca469b86aa6d6c13624c37e2d4fecdcb51ec23077c9e14",
+            "bytes": 2181,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/NOTICE.md"
+          },
+          {
+            "path": ".agents/skills/create-verification-skill/references/feature-map-example/create-note.md",
+            "relPath": "references/feature-map-example/create-note.md",
+            "rawPath": "files/.agents/skills/create-verification-skill/references/feature-map-example/create-note.md",
+            "sha256": "644a44c74f35d38c2feb7cd05a0121fdebbb623e8dc376c185b565a581d1ccf7",
+            "bytes": 2926,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/references/feature-map-example/create-note.md"
+          },
+          {
+            "path": ".agents/skills/create-verification-skill/references/feature-map-example/README.md",
+            "relPath": "references/feature-map-example/README.md",
+            "rawPath": "files/.agents/skills/create-verification-skill/references/feature-map-example/README.md",
+            "sha256": "cb7bd782cf89968a4ba3d58a5151db837430db92d19a6f52a906973b77b516ba",
+            "bytes": 2601,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/references/feature-map-example/README.md"
+          },
+          {
+            "path": ".agents/skills/create-verification-skill/references/feature-map-example/search.md",
+            "relPath": "references/feature-map-example/search.md",
+            "rawPath": "files/.agents/skills/create-verification-skill/references/feature-map-example/search.md",
+            "sha256": "6e87b9e7f2791a7776ba1bb83f371cd285c306c67f19d245cc4dd6ca3015c823",
+            "bytes": 3478,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/references/feature-map-example/search.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/deal-with-security-advisory/SKILL.md",
+      "rawPath": "files/.agents/skills/deal-with-security-advisory/SKILL.md",
+      "sha256": "97017b2844429f613000125139add52317a4e1310f556c1b6b9b319499b14462",
+      "bytes": 7910,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/deal-with-security-advisory/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/diagnose-why-work-stopped/SKILL.md",
+      "rawPath": "files/.agents/skills/diagnose-why-work-stopped/SKILL.md",
+      "sha256": "e0de2685a6610718bfea6acacc9f59d154744948acfa227bc6a995c15f9106db",
+      "bytes": 1844,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/diagnose-why-work-stopped/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/directions-lab/SKILL.md",
+      "rawPath": "files/.agents/skills/directions-lab/SKILL.md",
+      "sha256": "6381a08c83a255573bc01be9f106f3c5656604f64ccc2f1415081bff3fcfc75e",
+      "bytes": 15790,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/directions-lab/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/directions-lab/agents/openai.yaml",
+            "sha256": "240da97a2a1c972e676f3cadc8d9f7895efcad94bc9e85f50b98932599cbbe14",
+            "bytes": 291,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/motion/v1-mvp-motion.css",
+            "relPath": "assets/motion/v1-mvp-motion.css",
+            "rawPath": "files/.agents/skills/directions-lab/assets/motion/v1-mvp-motion.css",
+            "sha256": "01bdc18436adacb30d588dd209b23c682bdc5697e4c161e689b67a7841d3396d",
+            "bytes": 787,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/motion/v1-mvp-motion.css"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/PRECEDENT",
+            "relPath": "assets/PRECEDENT",
+            "rawPath": "files/.agents/skills/directions-lab/assets/PRECEDENT",
+            "sha256": "2d416b25f8466c8544b7b647a04dc80c29931ee6c7d56ee1d3f9537941e33d11",
+            "bytes": 187,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/PRECEDENT"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/api-routes.ts.mjs",
+            "relPath": "assets/templates/api-routes.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/api-routes.ts.mjs",
+            "sha256": "0fbbc1bd64e97eb660bd9dd6e161caeaf8bc028ace7e9d7dc5e3ea0894b08933",
+            "bytes": 531,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/api-routes.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/api-stub.ts.mjs",
+            "relPath": "assets/templates/api-stub.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/api-stub.ts.mjs",
+            "sha256": "4511c94ae071c1c473555afb18fef40f5a736309b63e47fc109eedb519cf1198",
+            "bytes": 1901,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/api-stub.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/build-info.ts.mjs",
+            "relPath": "assets/templates/build-info.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/build-info.ts.mjs",
+            "sha256": "a1e9cb7e890e8b67b8f99c03befdd62ec56687ce991d681ebc3e5195e93fdb60",
+            "bytes": 220,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/build-info.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/define-lab.ts.mjs",
+            "relPath": "assets/templates/define-lab.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/define-lab.ts.mjs",
+            "sha256": "2abbac5f9244a9f05ddbb4cb8ff1af3de6a66a2f5d337081a9034df957d1ade0",
+            "bytes": 3978,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/define-lab.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/direction/index.tsx.mjs",
+            "relPath": "assets/templates/direction/index.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/direction/index.tsx.mjs",
+            "sha256": "b37fc46a7e465b8a56513a5d96b2e7679572f02aa2ce9dac6cdbed480bccab3e",
+            "bytes": 445,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/direction/index.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/direction/MotionSpecimen.tsx.mjs",
+            "relPath": "assets/templates/direction/MotionSpecimen.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/direction/MotionSpecimen.tsx.mjs",
+            "sha256": "682f3b627d45c7b1ad226fcd69cedc13ce36673f88f1cf13f4958a2ff7b30df2",
+            "bytes": 2343,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/direction/MotionSpecimen.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/direction/SlotBody.tsx.mjs",
+            "relPath": "assets/templates/direction/SlotBody.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/direction/SlotBody.tsx.mjs",
+            "sha256": "8b975f2c0ca022debaa76caaf1d63c3921a5aaf2d68d4e4fc4a4627e3b02a653",
+            "bytes": 521,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/direction/SlotBody.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/direction/tokens.css.mjs",
+            "relPath": "assets/templates/direction/tokens.css.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/direction/tokens.css.mjs",
+            "sha256": "d5d43682ec4d590859d25d85190381aa2324ba22ec4bd4d46f474166402167be",
+            "bytes": 1097,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/direction/tokens.css.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/entry.html.mjs",
+            "relPath": "assets/templates/entry.html.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/entry.html.mjs",
+            "sha256": "a4518f7baaee1c769ab7376a8699288b7a0c972f00a71179a314cc4db9d6daed",
+            "bytes": 752,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/entry.html.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/fixtures.ts.mjs",
+            "relPath": "assets/templates/fixtures.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/fixtures.ts.mjs",
+            "sha256": "3c92968857ad7507cbc27f7bc1cfbe1e9f3f6257526011402cba6ab661c34849",
+            "bytes": 1200,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/fixtures.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/frames/AppShell.tsx.mjs",
+            "relPath": "assets/templates/frames/AppShell.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/frames/AppShell.tsx.mjs",
+            "sha256": "bf852dd8a7ce01ba35ffc635e3528d76748be0d7b783dda2e36aed8f52efe85c",
+            "bytes": 5332,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/frames/AppShell.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/frames/Board.tsx.mjs",
+            "relPath": "assets/templates/frames/Board.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/frames/Board.tsx.mjs",
+            "sha256": "2f5c8fb66ca76daeb930a4eedcd43254f39a73e619b7caeedf7dab178f6e17ab",
+            "bytes": 4965,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/frames/Board.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/frames/LabToolbar.tsx.mjs",
+            "relPath": "assets/templates/frames/LabToolbar.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/frames/LabToolbar.tsx.mjs",
+            "sha256": "f1e999eb0cce272af85ec9affc254d8156dfd3ce46169344a041753d925226b3",
+            "bytes": 4502,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/frames/LabToolbar.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/frames/Slot.tsx.mjs",
+            "relPath": "assets/templates/frames/Slot.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/frames/Slot.tsx.mjs",
+            "sha256": "b17a88f72204e12b837e22d4c97c02c397365ae345f5bd55657ac6890f266d39",
+            "bytes": 329,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/frames/Slot.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/frames/SurfaceFrame.tsx.mjs",
+            "relPath": "assets/templates/frames/SurfaceFrame.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/frames/SurfaceFrame.tsx.mjs",
+            "sha256": "6c1718d627924a730971dcd1fb681e8ac05792a39d3a3a5151c23c86f57a7406",
+            "bytes": 1316,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/frames/SurfaceFrame.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/frames/SurfaceView.tsx.mjs",
+            "relPath": "assets/templates/frames/SurfaceView.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/frames/SurfaceView.tsx.mjs",
+            "sha256": "90f6e035963777df3aeec34581aa088696bffd1bfe72363015208900f7d5c7f9",
+            "bytes": 540,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/frames/SurfaceView.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/kit.ts.mjs",
+            "relPath": "assets/templates/kit.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/kit.ts.mjs",
+            "sha256": "9a378284948c54faac8930db0b7e85022ffdfa5f19ec7577c41eb7dfa38f835a",
+            "bytes": 1906,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/kit.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/lab-state.ts.mjs",
+            "relPath": "assets/templates/lab-state.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/lab-state.ts.mjs",
+            "sha256": "ca3c30ff469d5a65cbf53e03dcd71d04f9d4c0466ddc52e9c1d5058330a02ce4",
+            "bytes": 1878,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/lab-state.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/lab.css.mjs",
+            "relPath": "assets/templates/lab.css.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/lab.css.mjs",
+            "sha256": "414e01102d2c380f593bafe1a5f05091ba1d7ea1b391fa8c3de88842ee3fb90e",
+            "bytes": 74,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/lab.css.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/launch-entries.json.mjs",
+            "relPath": "assets/templates/launch-entries.json.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/launch-entries.json.mjs",
+            "sha256": "551dd46115f419f06e4bc3a2dd04c2bb9cc0087b0d35015e1bdbe644a8a34e48",
+            "bytes": 680,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/launch-entries.json.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/main.tsx.mjs",
+            "relPath": "assets/templates/main.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/main.tsx.mjs",
+            "sha256": "984cf8a39c3a4c551a8b8397e3186314ef5eef61d63c0f5f6d648ae5b3d0d066",
+            "bytes": 6311,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/main.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/providers.tsx.mjs",
+            "relPath": "assets/templates/providers.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/providers.tsx.mjs",
+            "sha256": "ed06d868fb9616e374b20640c7a560dcd0432339883820842dabd3c146f0f9e0",
+            "bytes": 920,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/providers.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/registry.ts.mjs",
+            "relPath": "assets/templates/registry.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/registry.ts.mjs",
+            "sha256": "32af9d5aecf2de78799a3330ced99a221e769453733f943100066d2dfb692a1b",
+            "bytes": 1603,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/registry.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/shot.cjs.mjs",
+            "relPath": "assets/templates/shot.cjs.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/shot.cjs.mjs",
+            "sha256": "5d4abde5ad0a94fc6f3095b73bb3982bc4f49d27f888d85b8b8cbeea2145fafc",
+            "bytes": 10214,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/shot.cjs.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/stories/compare.stories.tsx.mjs",
+            "relPath": "assets/templates/stories/compare.stories.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/stories/compare.stories.tsx.mjs",
+            "sha256": "616cdf758d7b43a0b628dac2340193ed7d35c4013de1be982d77edb408bcb4db",
+            "bytes": 3517,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/stories/compare.stories.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/tests/api-stub.test.ts.mjs",
+            "relPath": "assets/templates/tests/api-stub.test.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/tests/api-stub.test.ts.mjs",
+            "sha256": "e770ae96a43ab89a62c8ff74c3764708912f3438809695f169226f9f7b7c61eb",
+            "bytes": 1651,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/tests/api-stub.test.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/tests/lab-state.test.ts.mjs",
+            "relPath": "assets/templates/tests/lab-state.test.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/tests/lab-state.test.ts.mjs",
+            "sha256": "68363de6d124acf6df144ba9fef9d48943f7529c16f5f42e4e56819623389662",
+            "bytes": 3215,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/tests/lab-state.test.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/tests/motion-contract.test.ts.mjs",
+            "relPath": "assets/templates/tests/motion-contract.test.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/tests/motion-contract.test.ts.mjs",
+            "sha256": "f7c5601938aa6833cbfb47f72214bce9a02128090cfded97fb2a4ab1a82c91ae",
+            "bytes": 5878,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/tests/motion-contract.test.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/tests/registry.test.ts.mjs",
+            "relPath": "assets/templates/tests/registry.test.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/tests/registry.test.ts.mjs",
+            "sha256": "419ac2c3f381b497de6a06c93fba98d006dfa7f3c0feba3a27230b73ad81a959",
+            "bytes": 2587,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/tests/registry.test.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/tests/today.test.tsx.mjs",
+            "relPath": "assets/templates/tests/today.test.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/tests/today.test.tsx.mjs",
+            "sha256": "50897daf4aa1ca2d07aac6e67caa36db246c9f03e92fdf3526d8b51dc4fe36cc",
+            "bytes": 2034,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/tests/today.test.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/today/adapters.ts.mjs",
+            "relPath": "assets/templates/today/adapters.ts.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/today/adapters.ts.mjs",
+            "sha256": "d4b25d4ab0b077c2d11435b68ed3c7e22c0cf9a8f79ee16e5557f14352e9aeec",
+            "bytes": 748,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/today/adapters.ts.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/today/index.tsx.mjs",
+            "relPath": "assets/templates/today/index.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/today/index.tsx.mjs",
+            "sha256": "eee32d769e724bd26e027acfc6becfec6932c45d82585967ec14c9cc0d137a7c",
+            "bytes": 387,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/today/index.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/today/SlotBody.tsx.mjs",
+            "relPath": "assets/templates/today/SlotBody.tsx.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/today/SlotBody.tsx.mjs",
+            "sha256": "be2a5a7422d795e8e2654e889b43ea1eb4a03018618fb2457b2e0bdadcc29af9",
+            "bytes": 972,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/today/SlotBody.tsx.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/assets/templates/vite.config.mjs.mjs",
+            "relPath": "assets/templates/vite.config.mjs.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/assets/templates/vite.config.mjs.mjs",
+            "sha256": "e9f0122f06485a44864fa8f0f8c917b7cf4560bb194c28c0490f73aca4dbd4d4",
+            "bytes": 2987,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/assets/templates/vite.config.mjs.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/asks-how-many-directions/case.yaml",
+            "relPath": "evals/asks-how-many-directions/case.yaml",
+            "rawPath": "files/.agents/skills/directions-lab/evals/asks-how-many-directions/case.yaml",
+            "sha256": "20e53600b4b05fa10f057876bece62d4c0fa6e13b444fe2b9f1a52932206331d",
+            "bytes": 343,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/asks-how-many-directions/case.yaml"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/asks-how-many-directions/graders/01-expected-output.md",
+            "relPath": "evals/asks-how-many-directions/graders/01-expected-output.md",
+            "rawPath": "files/.agents/skills/directions-lab/evals/asks-how-many-directions/graders/01-expected-output.md",
+            "sha256": "b43333adb135de3a6c3bb14997ce6e4245ae5a4a5029af5b2afa21374fff4dad",
+            "bytes": 347,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/asks-how-many-directions/graders/01-expected-output.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/asks-how-many-directions/prompt.md",
+            "relPath": "evals/asks-how-many-directions/prompt.md",
+            "rawPath": "files/.agents/skills/directions-lab/evals/asks-how-many-directions/prompt.md",
+            "sha256": "5896d475ebeee7fe608c2896e57cc58d1d4b55eab9eb0f9b6f34ca26be83de36",
+            "bytes": 197,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/asks-how-many-directions/prompt.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/multi-surface-three-directions/case.yaml",
+            "relPath": "evals/multi-surface-three-directions/case.yaml",
+            "rawPath": "files/.agents/skills/directions-lab/evals/multi-surface-three-directions/case.yaml",
+            "sha256": "df61493ac67dd3ddbaece8932eec385d03413b4bdc2e8e9a76490018716845bb",
+            "bytes": 674,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/multi-surface-three-directions/case.yaml"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/multi-surface-three-directions/graders/01-expected-output.md",
+            "relPath": "evals/multi-surface-three-directions/graders/01-expected-output.md",
+            "rawPath": "files/.agents/skills/directions-lab/evals/multi-surface-three-directions/graders/01-expected-output.md",
+            "sha256": "8ba607dd5a6941bb2aecd517c6aacb9cb0e13d6ff0d293be082e7cd7905ca394",
+            "bytes": 672,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/multi-surface-three-directions/graders/01-expected-output.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/multi-surface-three-directions/prompt.md",
+            "relPath": "evals/multi-surface-three-directions/prompt.md",
+            "rawPath": "files/.agents/skills/directions-lab/evals/multi-surface-three-directions/prompt.md",
+            "sha256": "82c947173e19b8f2d52e0ab5744830db953a07068272fc8443b450321512c25e",
+            "bytes": 510,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/multi-surface-three-directions/prompt.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/single-surface-two-directions/case.yaml",
+            "relPath": "evals/single-surface-two-directions/case.yaml",
+            "rawPath": "files/.agents/skills/directions-lab/evals/single-surface-two-directions/case.yaml",
+            "sha256": "33f927d36d2696db9af29be0a971c61e5cc991eb469bf568ca63a0efda991e88",
+            "bytes": 398,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/single-surface-two-directions/case.yaml"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/single-surface-two-directions/graders/01-expected-output.md",
+            "relPath": "evals/single-surface-two-directions/graders/01-expected-output.md",
+            "rawPath": "files/.agents/skills/directions-lab/evals/single-surface-two-directions/graders/01-expected-output.md",
+            "sha256": "3484ab1c5440bef0bb7ac4d69085bf9d54a1ba8673995686dddb931c183b1284",
+            "bytes": 397,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/single-surface-two-directions/graders/01-expected-output.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/evals/single-surface-two-directions/prompt.md",
+            "relPath": "evals/single-surface-two-directions/prompt.md",
+            "rawPath": "files/.agents/skills/directions-lab/evals/single-surface-two-directions/prompt.md",
+            "sha256": "926a2dff29428dcea0c0b37ee3312c9357aa2791a37427d678c892f66b3b385e",
+            "bytes": 284,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/evals/single-surface-two-directions/prompt.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/canonical-directory.md",
+            "relPath": "references/canonical-directory.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/canonical-directory.md",
+            "sha256": "ee302c5014371cef53f8f51e525a4f186bd76e4a74e3034e6594ffa5557999c1",
+            "bytes": 15865,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/canonical-directory.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/design-proposals-storybook.md",
+            "relPath": "references/design-proposals-storybook.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/design-proposals-storybook.md",
+            "sha256": "c1b07d7083af1407a17fa58892b9a1d8c0e92d6f069651b2474a9a057e2d9b0d",
+            "bytes": 29903,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/design-proposals-storybook.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/drawing-phases.md",
+            "relPath": "references/drawing-phases.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/drawing-phases.md",
+            "sha256": "b803fce6da2ab49dfa7c3f0c83c827871e39a6bed561a5ddd8e617ffb9b51e2d",
+            "bytes": 22206,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/drawing-phases.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/generator.md",
+            "relPath": "references/generator.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/generator.md",
+            "sha256": "a0175e9b8c0509da1e7db1cd834b6a0f661e85e4298b884e6a83e4db949237fa",
+            "bytes": 26338,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/generator.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/lab-anatomy.md",
+            "relPath": "references/lab-anatomy.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/lab-anatomy.md",
+            "sha256": "2ece3ef198a9961396e5fe6ddbfd8dc7837ee7a6fad8cc9ac8245be4e0dc8840",
+            "bytes": 29360,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/lab-anatomy.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/lifecycle.md",
+            "relPath": "references/lifecycle.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/lifecycle.md",
+            "sha256": "5e61cfa90ea3291991bcf5156be2677fd79a559ddcc60275cdde7158246aa50a",
+            "bytes": 19336,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/lifecycle.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/motion-spec.md",
+            "relPath": "references/motion-spec.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/motion-spec.md",
+            "sha256": "ea94940c8ed26ba3818b0166b9c777cde7b199a14a933442dbf8edc447453643",
+            "bytes": 21648,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/motion-spec.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/questions-and-defaults.md",
+            "relPath": "references/questions-and-defaults.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/questions-and-defaults.md",
+            "sha256": "49a9178a9a30da1617a9416bc3e70e265f6230900be9fc7525a03695eaabba7d",
+            "bytes": 16025,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/questions-and-defaults.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/repo-gates.md",
+            "relPath": "references/repo-gates.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/repo-gates.md",
+            "sha256": "23cce7156c58efd51dae3698eac65e48cbd5088bcb4851fde5df853d65ba2ecc",
+            "bytes": 21279,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/repo-gates.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/references/today-fixtures-and-build.md",
+            "relPath": "references/today-fixtures-and-build.md",
+            "rawPath": "files/.agents/skills/directions-lab/references/today-fixtures-and-build.md",
+            "sha256": "96dd571e41df4bb1b747f51465bb04e0195946197d5776a32c4af2c5249f9501",
+            "bytes": 35750,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/references/today-fixtures-and-build.md"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/args.mjs",
+            "relPath": "scripts/lib/args.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/args.mjs",
+            "sha256": "e33c4e498ac30e6716078e2a8010b03f800b1b890dcc1c2f26a78b11cbfa4c79",
+            "bytes": 2496,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/args.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/capabilities.mjs",
+            "relPath": "scripts/lib/capabilities.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/capabilities.mjs",
+            "sha256": "61b93ab4fb8f728cbdc7f1bc4119d0b2025f4613de9fa0bcd4312abeeb0b0742",
+            "bytes": 2100,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/capabilities.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/check.mjs",
+            "relPath": "scripts/lib/check.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/check.mjs",
+            "sha256": "70d4dbe773334582e9cd21849619d6de514fa7e17d48934225e11d3f457350f3",
+            "bytes": 10829,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/check.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/context.mjs",
+            "relPath": "scripts/lib/context.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/context.mjs",
+            "sha256": "61f442eb238920ccde7d59b9c3bdac6fd28d8a1c572a64dc8424fcd8b6a983cd",
+            "bytes": 8843,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/context.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/modes.mjs",
+            "relPath": "scripts/lib/modes.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/modes.mjs",
+            "sha256": "863a1a77b74e3a395d3a7da108b18112931c570aa65729c1fc02077408fad27f",
+            "bytes": 1001,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/modes.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/ports.mjs",
+            "relPath": "scripts/lib/ports.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/ports.mjs",
+            "sha256": "0cbd529da74e63e7817b0c5a0afd7db557f3f20ebb89e34a8b69d819ff23523e",
+            "bytes": 1981,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/ports.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/registry-edit.mjs",
+            "relPath": "scripts/lib/registry-edit.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/registry-edit.mjs",
+            "sha256": "6d491dbf1e269e815fd7fdccbf9f86cd26521e33bd2f2c2f162ca185ce918c7b",
+            "bytes": 5341,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/registry-edit.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/render.mjs",
+            "relPath": "scripts/lib/render.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/render.mjs",
+            "sha256": "1194044bcf3f7df4d276227ba215900f71fe4f49570e0805cd7670ebe7e0ba0a",
+            "bytes": 3704,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/render.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/shared-files.mjs",
+            "relPath": "scripts/lib/shared-files.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/shared-files.mjs",
+            "sha256": "36c3abe272c154230a3ae1924441c101794c945ce2442c7fae2fbd7af3e62f32",
+            "bytes": 2953,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/shared-files.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/verify.mjs",
+            "relPath": "scripts/lib/verify.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/verify.mjs",
+            "sha256": "1ad42cf129742bd00729f3576d79081565f7a03c3d15bac024e3113fda6585e0",
+            "bytes": 1844,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/verify.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/lib/write.mjs",
+            "relPath": "scripts/lib/write.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/lib/write.mjs",
+            "sha256": "c20a6bc11c7a99b2fbd0679b1fdd2804a8c0eb7dd99ce320eeb6d377f9e2019e",
+            "bytes": 2346,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/lib/write.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/scaffold.mjs",
+            "relPath": "scripts/scaffold.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/scaffold.mjs",
+            "sha256": "77cfd20e6f87c451ecc9750b879277204d6208a6a21a53aebfd6f317b46d2c66",
+            "bytes": 14615,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/scaffold.mjs"
+          },
+          {
+            "path": ".agents/skills/directions-lab/scripts/scaffold.test.mjs",
+            "relPath": "scripts/scaffold.test.mjs",
+            "rawPath": "files/.agents/skills/directions-lab/scripts/scaffold.test.mjs",
+            "sha256": "7ed98f570f31e0d69dbb295cd826c4b8954b3579590ab44673fe316e42b6663e",
+            "bytes": 34461,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/scripts/scaffold.test.mjs"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/doc-maintenance/SKILL.md",
+      "rawPath": "files/.agents/skills/doc-maintenance/SKILL.md",
+      "sha256": "eac79ba2d971da0089d8a0c272c4bd97d950584b3954284f1773809663db581e",
+      "bytes": 6517,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/doc-maintenance/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/doc-maintenance/references/audit-checklist.md",
+            "relPath": "references/audit-checklist.md",
+            "rawPath": "files/.agents/skills/doc-maintenance/references/audit-checklist.md",
+            "sha256": "51eb3b09981cd80f1fb126e1f2a0ba1892845d025a58292cb59250bdbce30642",
+            "bytes": 2049,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/doc-maintenance/references/audit-checklist.md"
+          },
+          {
+            "path": ".agents/skills/doc-maintenance/references/section-map.md",
+            "relPath": "references/section-map.md",
+            "rawPath": "files/.agents/skills/doc-maintenance/references/section-map.md",
+            "sha256": "4970fec726b236555e9284b586ae2aaa4577f19f7653732988eaeb2cda74fc76",
+            "bytes": 1136,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/doc-maintenance/references/section-map.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/fix-failed-paperclip-run/SKILL.md",
+      "rawPath": "files/.agents/skills/fix-failed-paperclip-run/SKILL.md",
+      "sha256": "6047bc841950ec7a52a1e2ee9990bc76af1789a57efdeb3413f31bad42527fb9",
+      "bytes": 15866,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-failed-paperclip-run/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/fix-failed-paperclip-run/references/failure-patterns.md",
+            "relPath": "references/failure-patterns.md",
+            "rawPath": "files/.agents/skills/fix-failed-paperclip-run/references/failure-patterns.md",
+            "sha256": "9ed7938392dda9d061cbf9c6da5a98e4546741e75ccad735c5a3426ea52cdaeb",
+            "bytes": 8702,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-failed-paperclip-run/references/failure-patterns.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/fix-slow-queries/SKILL.md",
+      "rawPath": "files/.agents/skills/fix-slow-queries/SKILL.md",
+      "sha256": "7b5f6e17ac3429ae08a93f938d6c1ef7a8a53189c52162ec9feb052610b44376",
+      "bytes": 11371,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-slow-queries/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/fix-slow-queries/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/fix-slow-queries/agents/openai.yaml",
+            "sha256": "a42c03d26cacbcdd3c89c659cd808cf25c441049f16e9c08b73a5e3f7dbb5b17",
+            "bytes": 128,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-slow-queries/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/fix-slow-queries/references/cloud-discovery.md",
+            "relPath": "references/cloud-discovery.md",
+            "rawPath": "files/.agents/skills/fix-slow-queries/references/cloud-discovery.md",
+            "sha256": "37f4a3744068f131ab4962539fe24e5588594136f95ab2c1fd182ce9bf438779",
+            "bytes": 6827,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-slow-queries/references/cloud-discovery.md"
+          },
+          {
+            "path": ".agents/skills/fix-slow-queries/references/local-proof.md",
+            "relPath": "references/local-proof.md",
+            "rawPath": "files/.agents/skills/fix-slow-queries/references/local-proof.md",
+            "sha256": "3bfc88f9402f1ae50ce740af06e8bdb1e46cdd36fac2366a48251baeb108147f",
+            "bytes": 10770,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-slow-queries/references/local-proof.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/garden-inbox/SKILL.md",
+      "rawPath": "files/.agents/skills/garden-inbox/SKILL.md",
+      "sha256": "654c623635faf67cd10ae5bbb4a9a2631a4dc28ce5443f745f141444ddee429c",
+      "bytes": 4408,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/garden-inbox/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/garden-inbox/scripts/garden-inbox.mjs",
+            "relPath": "scripts/garden-inbox.mjs",
+            "rawPath": "files/.agents/skills/garden-inbox/scripts/garden-inbox.mjs",
+            "sha256": "a4feb77d6790b87628380cc7c2046986b3be03dfdaa263a5d3b22fd6f673cc75",
+            "bytes": 29125,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/garden-inbox/scripts/garden-inbox.mjs"
+          },
+          {
+            "path": ".agents/skills/garden-inbox/scripts/garden-inbox.test.mjs",
+            "relPath": "scripts/garden-inbox.test.mjs",
+            "rawPath": "files/.agents/skills/garden-inbox/scripts/garden-inbox.test.mjs",
+            "sha256": "39820047a1b7c6ceb7149c841488642cb5bdc7994314a056d1b92c1ceb3c47fd",
+            "bytes": 6736,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/garden-inbox/scripts/garden-inbox.test.mjs"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/honeycomb-tracing/SKILL.md",
+      "rawPath": "files/.agents/skills/honeycomb-tracing/SKILL.md",
+      "sha256": "455c06a713467e176d4e3e4cb1e91a056f784faa02541aaf8a1782f29ef94bdf",
+      "bytes": 12562,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/honeycomb-tracing/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/honeycomb-tracing/agents/openai.yaml",
+            "sha256": "631c058777a891206e7deb436c00a3449cb19d335ff57fc2196943515b822f55",
+            "bytes": 125,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/honeycomb-tracing/references/ci.md",
+            "relPath": "references/ci.md",
+            "rawPath": "files/.agents/skills/honeycomb-tracing/references/ci.md",
+            "sha256": "bbdd02ca76512b01df599af587acbc30590647d9be6285817d00e25d9f801bd5",
+            "bytes": 5830,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/references/ci.md"
+          },
+          {
+            "path": ".agents/skills/honeycomb-tracing/references/runtime.md",
+            "relPath": "references/runtime.md",
+            "rawPath": "files/.agents/skills/honeycomb-tracing/references/runtime.md",
+            "sha256": "55de6d1679f49e15e4d01bae6f3c94f5e62a38fdef9336099aee7f33ac12cd61",
+            "bytes": 5490,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/references/runtime.md"
+          },
+          {
+            "path": ".agents/skills/honeycomb-tracing/references/trace-design.md",
+            "relPath": "references/trace-design.md",
+            "rawPath": "files/.agents/skills/honeycomb-tracing/references/trace-design.md",
+            "sha256": "7e5cb8cd14dcdc223cb40e1781a305ca079a5b7609e1a4abb9adf147fd02eb67",
+            "bytes": 6303,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/references/trace-design.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/maintain-storybook/SKILL.md",
+      "rawPath": "files/.agents/skills/maintain-storybook/SKILL.md",
+      "sha256": "66d685b88d28350f4223cd07bec639db17bfdca30abd22dba8c8193ac7d3c503",
+      "bytes": 6676,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-storybook/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/maintain-storybook/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/maintain-storybook/agents/openai.yaml",
+            "sha256": "2810bcfc7f38e49d40c23effff43c6e03a68ecd08f87ca3d7f6d3839d8a3a4f3",
+            "bytes": 117,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-storybook/agents/openai.yaml"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/maintain-verification-skill/SKILL.md",
+      "rawPath": "files/.agents/skills/maintain-verification-skill/SKILL.md",
+      "sha256": "188080b393cfc8373eee2de49989960f45af6cea39b490251269ec1bad87fd91",
+      "bytes": 7927,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-verification-skill/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/maintain-verification-skill/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/maintain-verification-skill/agents/openai.yaml",
+            "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+            "bytes": 43,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-verification-skill/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/maintain-verification-skill/NOTICE.md",
+            "relPath": "NOTICE.md",
+            "rawPath": "files/.agents/skills/maintain-verification-skill/NOTICE.md",
+            "sha256": "59cc9319394825594da2c8f05c9be03919c3fc8373112c89e204f1acb8863ff2",
+            "bytes": 2199,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-verification-skill/NOTICE.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/paperclip-create-plugin/SKILL.md",
+      "rawPath": "files/.agents/skills/paperclip-create-plugin/SKILL.md",
+      "sha256": "6318d09f9d3aa64d583c577d1e5be2c75173a03d56d9b548db6d2318facf472a",
+      "bytes": 6532,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-create-plugin/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
+      "rawPath": "files/.agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
+      "sha256": "a3b8cb9be7a8777e42abd6499c101704fd7de074e645c47a4f3ddc5f58eb17cb",
+      "bytes": 21532,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/paperclip-evals/SKILL.md",
+      "rawPath": "files/.agents/skills/paperclip-evals/SKILL.md",
+      "sha256": "04d804a4c6bff3cb561eb484d321a110d709313445d5ab2a171a592aff1b76fb",
+      "bytes": 3394,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-evals/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/paperclip-model-records-interview/SKILL.md",
+      "rawPath": "files/.agents/skills/paperclip-model-records-interview/SKILL.md",
+      "sha256": "60ed012c5dd6c2ff075f1ddcf5c71ea26761a7612a05d8188dfe1d217371b103",
+      "bytes": 13336,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-model-records-interview/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/paperclip-model-records-interview/references/domain-archetypes.md",
+            "relPath": "references/domain-archetypes.md",
+            "rawPath": "files/.agents/skills/paperclip-model-records-interview/references/domain-archetypes.md",
+            "sha256": "2c5a4472b899f4ff80aff29d2298527404dce8f4871fb4174e1cd95302a0229d",
+            "bytes": 10512,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-model-records-interview/references/domain-archetypes.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/paperclip-page/SKILL.md",
+      "rawPath": "files/.agents/skills/paperclip-page/SKILL.md",
+      "sha256": "f60053d667fb791f695dbb00a3b7bf06c1af74748bf27636702c4a0f3768e4cb",
+      "bytes": 4185,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-page/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/paperclip-page/README.md",
+            "relPath": "README.md",
+            "rawPath": "files/.agents/skills/paperclip-page/README.md",
+            "sha256": "ba56945c49a53e1baa220cab9968837df0341c0c2ddeb91258d4c077cb7a2985",
+            "bytes": 18306,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-page/README.md"
+          },
+          {
+            "path": ".agents/skills/paperclip-page/scripts/publish.sh",
+            "relPath": "scripts/publish.sh",
+            "rawPath": "files/.agents/skills/paperclip-page/scripts/publish.sh",
+            "sha256": "91b84e7acdcdaf907c102728f247a9c892ceb3b3a1610939cc57cbc38533b0c1",
+            "bytes": 12039,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-page/scripts/publish.sh"
+          },
+          {
+            "path": ".agents/skills/paperclip-page/scripts/publish.test.mjs",
+            "relPath": "scripts/publish.test.mjs",
+            "rawPath": "files/.agents/skills/paperclip-page/scripts/publish.test.mjs",
+            "sha256": "42d2926746ddfc36c5de3c64e5b7db99e52701f27872528db78374a625284c5f",
+            "bytes": 11401,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-page/scripts/publish.test.mjs"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/paperclip-records/SKILL.md",
+      "rawPath": "files/.agents/skills/paperclip-records/SKILL.md",
+      "sha256": "812121ca8221eb7d8aa54d3835c1e2802507cc84c1dc9a1a439e2df1ff3ec857",
+      "bytes": 10601,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/paperclip-records/references/tools-and-api.md",
+            "relPath": "references/tools-and-api.md",
+            "rawPath": "files/.agents/skills/paperclip-records/references/tools-and-api.md",
+            "sha256": "bfa8afeeff8bc36e76ba69b017f3d837853db93a6e5f40589db6387dbc09a499",
+            "bytes": 10528,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/references/tools-and-api.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/pr-gardening/SKILL.md",
+      "rawPath": "files/.agents/skills/pr-gardening/SKILL.md",
+      "sha256": "6156f49728c84d169335b47ca98416245cdd755060508aff59edb6c6b1ef0451",
+      "bytes": 13165,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/pr-gardening/scripts/check-readiness.mjs",
+            "relPath": "scripts/check-readiness.mjs",
+            "rawPath": "files/.agents/skills/pr-gardening/scripts/check-readiness.mjs",
+            "sha256": "49f921b3013bed4413d8fff1124a1ceb62ec6bd40a8777c62f7ab315ae84c1b9",
+            "bytes": 7921,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/scripts/check-readiness.mjs"
+          },
+          {
+            "path": ".agents/skills/pr-gardening/scripts/find-candidates.mjs",
+            "relPath": "scripts/find-candidates.mjs",
+            "rawPath": "files/.agents/skills/pr-gardening/scripts/find-candidates.mjs",
+            "sha256": "09259ad78a209509551130b0d5bb0c519b0dd3e1683ba6449d8445962b1540d6",
+            "bytes": 7628,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/scripts/find-candidates.mjs"
+          },
+          {
+            "path": ".agents/skills/pr-gardening/scripts/lib.mjs",
+            "relPath": "scripts/lib.mjs",
+            "rawPath": "files/.agents/skills/pr-gardening/scripts/lib.mjs",
+            "sha256": "712fffd3630a669de51abaec7f3174882f692beef7b1cf381f3f3c528f91cc2a",
+            "bytes": 7156,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/scripts/lib.mjs"
+          },
+          {
+            "path": ".agents/skills/pr-gardening/scripts/pr-gardening.test.mjs",
+            "relPath": "scripts/pr-gardening.test.mjs",
+            "rawPath": "files/.agents/skills/pr-gardening/scripts/pr-gardening.test.mjs",
+            "sha256": "038fb6e99a735f07602d0cb7ee8a848b4935111df3f93d8ee1f2d776e653de5e",
+            "bytes": 13797,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/scripts/pr-gardening.test.mjs"
+          },
+          {
+            "path": ".agents/skills/pr-gardening/scripts/render-report.mjs",
+            "relPath": "scripts/render-report.mjs",
+            "rawPath": "files/.agents/skills/pr-gardening/scripts/render-report.mjs",
+            "sha256": "8b18f96d8ccf4c31e25dc3e1607ff45cc6a2c14c46b7c95aab332d960b9a08a4",
+            "bytes": 3982,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/scripts/render-report.mjs"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/pr-report/SKILL.md",
+      "rawPath": "files/.agents/skills/pr-report/SKILL.md",
+      "sha256": "d4abb3074956daddc198a42fa7559c49e3fc16026a800eb0b32c85e7362159d6",
+      "bytes": 5228,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-report/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/pr-report/assets/html-report-starter.html",
+            "relPath": "assets/html-report-starter.html",
+            "rawPath": "files/.agents/skills/pr-report/assets/html-report-starter.html",
+            "sha256": "6fb6d6d1809e5117ce4151b33b4d73015c73f47f72f9877fb3ef95034cdd71c6",
+            "bytes": 10588,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-report/assets/html-report-starter.html"
+          },
+          {
+            "path": ".agents/skills/pr-report/references/style-guide.md",
+            "relPath": "references/style-guide.md",
+            "rawPath": "files/.agents/skills/pr-report/references/style-guide.md",
+            "sha256": "64e57ef6cfa6eeec09e36fae53ca41a3065abe3b52c6451f996f765776eb636d",
+            "bytes": 2948,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-report/references/style-guide.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/prcheckloop/SKILL.md",
+      "rawPath": "files/.agents/skills/prcheckloop/SKILL.md",
+      "sha256": "ea5c63f5f8a888b3fb575abbd7982eac7e9d12062f538e0d67796ac36ca98261",
+      "bytes": 5837,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prcheckloop/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/prepare-paperclip-pr/SKILL.md",
+      "rawPath": "files/.agents/skills/prepare-paperclip-pr/SKILL.md",
+      "sha256": "53e86a5ae756e817c7bfa5679cb24fcc6edf18ff29de11c8d5ffc0f721bf06f3",
+      "bytes": 3825,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prepare-paperclip-pr/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/release-changelog-discord-message/SKILL.md",
+      "rawPath": "files/.agents/skills/release-changelog-discord-message/SKILL.md",
+      "sha256": "b3a187e5b1e2caaeb4617d1dffa12ef634f53ebf1ffa479c5302d128e20da4eb",
+      "bytes": 19999,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/release-changelog-discord-message/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/release-changelog/SKILL.md",
+      "rawPath": "files/.agents/skills/release-changelog/SKILL.md",
+      "sha256": "ad800978fec41b3191f0c5ee5c41c468d3ea21c81f1e1ff505783c7a45af62d5",
+      "bytes": 10063,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/release-changelog/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/release/SKILL.md",
+      "rawPath": "files/.agents/skills/release/SKILL.md",
+      "sha256": "d9067c2218ef60f11d3f6adbd70162879c25188779aadc3540ff1a32312a93c0",
+      "bytes": 6755,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/release/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/review-storybook/SKILL.md",
+      "rawPath": "files/.agents/skills/review-storybook/SKILL.md",
+      "sha256": "17b8db7d9696e99bb48b7d23c460aac4f541e2a6803cba71a61483c629184e3d",
+      "bytes": 3373,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/review-storybook/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/review-storybook/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/review-storybook/agents/openai.yaml",
+            "sha256": "561230bac795bb9acf74fad8be7cd1a6e99927176e3a60396173bdd1c9f4a385",
+            "bytes": 117,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/review-storybook/agents/openai.yaml"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/setup-code-maintenance-bot/SKILL.md",
+      "rawPath": "files/.agents/skills/setup-code-maintenance-bot/SKILL.md",
+      "sha256": "b09a56f4f7c126d29d19fc990d80983aa9f17fde12c1d3dbdfcf77ad71ff559e",
+      "bytes": 6769,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/setup-code-maintenance-bot/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/setup-code-maintenance-bot/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/setup-code-maintenance-bot/agents/openai.yaml",
+            "sha256": "cbf86d62978cbff976b0f000b5c3f21187f570deb5c4ce8efdbbe8633a7b4d90",
+            "bytes": 280,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/setup-code-maintenance-bot/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/setup-code-maintenance-bot/references/paperclip-api.md",
+            "relPath": "references/paperclip-api.md",
+            "rawPath": "files/.agents/skills/setup-code-maintenance-bot/references/paperclip-api.md",
+            "sha256": "5399eec502fa3c997efed2e121c7a01cf71fe742a0fc0a28a913cbc3d4b8f311",
+            "bytes": 13290,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/setup-code-maintenance-bot/references/paperclip-api.md"
+          },
+          {
+            "path": ".agents/skills/setup-code-maintenance-bot/references/run-instructions.md",
+            "relPath": "references/run-instructions.md",
+            "rawPath": "files/.agents/skills/setup-code-maintenance-bot/references/run-instructions.md",
+            "sha256": "c580b64eb0263f55c14389be04c04a831604803e2646d24ad20ca77854ad0dd2",
+            "bytes": 6672,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/setup-code-maintenance-bot/references/run-instructions.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/terminal-bench-loop/SKILL.md",
+      "rawPath": "files/.agents/skills/terminal-bench-loop/SKILL.md",
+      "sha256": "d74a56c49db142ae6dace6b15ced69c9e103b9f31a0a8fdb59eb39c7062f6ee2",
+      "bytes": 25864,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/terminal-bench-loop/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/test-audit/SKILL.md",
+      "rawPath": "files/.agents/skills/test-audit/SKILL.md",
+      "sha256": "5944c84f8afd09d4cfbc7df6e2992da702e7eb089d1f219aad54f82442e45b2e",
+      "bytes": 4254,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/test-audit/agents/openai.yaml",
+            "relPath": "agents/openai.yaml",
+            "rawPath": "files/.agents/skills/test-audit/agents/openai.yaml",
+            "sha256": "886c9a7be2f96df13affd246d1b2ba60ac3c6acc483e6bf3c67c937219ebe3bb",
+            "bytes": 266,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/agents/openai.yaml"
+          },
+          {
+            "path": ".agents/skills/test-audit/CAMPAIGN.md",
+            "relPath": "CAMPAIGN.md",
+            "rawPath": "files/.agents/skills/test-audit/CAMPAIGN.md",
+            "sha256": "3c5c5c72db5e6ca7e08c22b49684972ed95e69620f95e0ee45d6b046417aab6c",
+            "bytes": 5562,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/CAMPAIGN.md"
+          },
+          {
+            "path": ".agents/skills/test-audit/NOTICE.md",
+            "relPath": "NOTICE.md",
+            "rawPath": "files/.agents/skills/test-audit/NOTICE.md",
+            "sha256": "c217f65624af160839e56980720c7953bb61f4f7ad844143da41773539253b55",
+            "bytes": 1663,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/NOTICE.md"
+          },
+          {
+            "path": ".agents/skills/test-audit/references/audit.md",
+            "relPath": "references/audit.md",
+            "rawPath": "files/.agents/skills/test-audit/references/audit.md",
+            "sha256": "7328755ef48a279bdead6c45b148cbfc3007057f27b9a5988352d10ea2e3dc45",
+            "bytes": 4958,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/references/audit.md"
+          },
+          {
+            "path": ".agents/skills/test-audit/references/paperclip.md",
+            "relPath": "references/paperclip.md",
+            "rawPath": "files/.agents/skills/test-audit/references/paperclip.md",
+            "sha256": "226dd44b05d0672fb4dd83d85d10b9ee34fd4610e030a75a7b26e07806e4a090",
+            "bytes": 3974,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/references/paperclip.md"
+          },
+          {
+            "path": ".agents/skills/test-audit/references/validation.md",
+            "relPath": "references/validation.md",
+            "rawPath": "files/.agents/skills/test-audit/references/validation.md",
+            "sha256": "9ba1c0b46509a032b405642978cf0cc2c5dc891780533ac671faa3bcb4276394",
+            "bytes": 5261,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/references/validation.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".agents/skills/verify-paperclip/SKILL.md",
+      "rawPath": "files/.agents/skills/verify-paperclip/SKILL.md",
+      "sha256": "056d79e272b9fb7bcc6973842a8d945311177d5aba16cee585495fe5ecf36111",
+      "bytes": 15068,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".agents/skills/verify-paperclip/references/hosted-qa-accounts.md",
+            "relPath": "references/hosted-qa-accounts.md",
+            "rawPath": "files/.agents/skills/verify-paperclip/references/hosted-qa-accounts.md",
+            "sha256": "fadc78ae5a521f988f3cd959d3ae8337c77a34d5bcac5be8c15ae32b95a5fb1a",
+            "bytes": 8225,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/references/hosted-qa-accounts.md"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/references/npm-install.md",
+            "relPath": "references/npm-install.md",
+            "rawPath": "files/.agents/skills/verify-paperclip/references/npm-install.md",
+            "sha256": "d85d50faf1eb42702fd9ecfaef2713b273b484ac358e9f98050b75345c0aab88",
+            "bytes": 4274,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/references/npm-install.md"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/references/verification-targets.md",
+            "relPath": "references/verification-targets.md",
+            "rawPath": "files/.agents/skills/verify-paperclip/references/verification-targets.md",
+            "sha256": "32a6e737ac0ca891a1b12452c6294ce88462a53c7f7772c1441d782ae68e4a71",
+            "bytes": 5396,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/references/verification-targets.md"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/scripts/doctor.py",
+            "relPath": "scripts/doctor.py",
+            "rawPath": "files/.agents/skills/verify-paperclip/scripts/doctor.py",
+            "sha256": "7c38db03204eceab78a977e8088d9beeabba6d5f5d75970b23f7376b8b183854",
+            "bytes": 3759,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/scripts/doctor.py"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/scripts/launch.py",
+            "relPath": "scripts/launch.py",
+            "rawPath": "files/.agents/skills/verify-paperclip/scripts/launch.py",
+            "sha256": "eef7942354ea3b6ba9ee8559ec6bf73511224a27be66f71405573896996e3639",
+            "bytes": 2654,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/scripts/launch.py"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/scripts/onboarding-smoke.mjs",
+            "relPath": "scripts/onboarding-smoke.mjs",
+            "rawPath": "files/.agents/skills/verify-paperclip/scripts/onboarding-smoke.mjs",
+            "sha256": "a83a7f0fe4e5712b153770e81241fc59b5960e41a84a0784edfaea598053bd8d",
+            "bytes": 4827,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/scripts/onboarding-smoke.mjs"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/scripts/stop.py",
+            "relPath": "scripts/stop.py",
+            "rawPath": "files/.agents/skills/verify-paperclip/scripts/stop.py",
+            "sha256": "e1d8ff9e5d8b7c202c5221498013bd16f5df304814866ea0f245f696d9f2dacd",
+            "bytes": 3147,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/scripts/stop.py"
+          },
+          {
+            "path": ".agents/skills/verify-paperclip/tests/test_ownership.py",
+            "relPath": "tests/test_ownership.py",
+            "rawPath": "files/.agents/skills/verify-paperclip/tests/test_ownership.py",
+            "sha256": "94875f5a1540863c34e3889b6f654b65d36c6314815c21d266da264031e15b5e",
+            "bytes": 6027,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/tests/test_ownership.py"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/design-guide/SKILL.md",
+      "rawPath": "files/.claude/skills/design-guide/SKILL.md",
+      "sha256": "07781469e7a386e6c87b4453fbbf2928e7d06e30a8a9818ea0ce2498ed9301d0",
+      "bytes": 12682,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.claude/skills/design-guide/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".claude/skills/design-guide/references/component-index.md",
+            "relPath": "references/component-index.md",
+            "rawPath": "files/.claude/skills/design-guide/references/component-index.md",
+            "sha256": "fb625652496633b981a348b2f393f934fd6f61b50f5abaa0a0922eab4e6972ad",
+            "bytes": 10692,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.claude/skills/design-guide/references/component-index.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills-releases/paperclip/v0/SKILL.md",
+      "rawPath": "files/skills-releases/paperclip/v0/SKILL.md",
+      "sha256": "5d5d6c01fa558870768fd2ab1250476912b9c7002099664b0ebdb3d0df283279",
+      "bytes": 38588,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills-releases/paperclip/v0/references/api-reference.md",
+            "relPath": "references/api-reference.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/api-reference.md",
+            "sha256": "44aa30764c85dbf3d231c4947b7a5d256a9282c6060d7f5da3d939a02b8d1fab",
+            "bytes": 65279,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/api-reference.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/references/artifacts.md",
+            "relPath": "references/artifacts.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/artifacts.md",
+            "sha256": "ad0850fe6ad03cbea5c32d2f50e65a801e2b178623591950c24fdf1f4f6f8740",
+            "bytes": 3983,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/artifacts.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/references/cases.md",
+            "relPath": "references/cases.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/cases.md",
+            "sha256": "4b2a64820f5e5a54878abfddcc8dc5a201fd91d5cb6d955da00228535259c424",
+            "bytes": 7688,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/cases.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/references/company-skills.md",
+            "relPath": "references/company-skills.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/company-skills.md",
+            "sha256": "b6f921df316423444cfc11691fa34beef6581a63c549e0e08342958a20bf0c00",
+            "bytes": 9896,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/company-skills.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/references/issue-workspaces.md",
+            "relPath": "references/issue-workspaces.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/issue-workspaces.md",
+            "sha256": "0bb8d7c077d04bd1e330428ee1b3201ca3fb35357758771d5af16e9de4a4efa4",
+            "bytes": 3475,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/issue-workspaces.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/references/routines.md",
+            "relPath": "references/routines.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/routines.md",
+            "sha256": "b8ee3c6c085813760a65dfd2bfda1a2308c1b3eb1f702fc228aba970505bc936",
+            "bytes": 5126,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/routines.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/references/workflows.md",
+            "relPath": "references/workflows.md",
+            "rawPath": "files/skills-releases/paperclip/v0/references/workflows.md",
+            "sha256": "b3d9f86ed9e59048957d65b528ef173bd3c629dff4229e319498e0a5b6bf54f2",
+            "bytes": 4893,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/references/workflows.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v0/scripts/paperclip-upload-artifact.sh",
+            "relPath": "scripts/paperclip-upload-artifact.sh",
+            "rawPath": "files/skills-releases/paperclip/v0/scripts/paperclip-upload-artifact.sh",
+            "sha256": "8513625cc8851c15b24f1cbf68d44f9b6f488dbfd1c372f3c4599b846770cda8",
+            "bytes": 10377,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/scripts/paperclip-upload-artifact.sh"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills-releases/paperclip/v7-roster/SKILL.md",
+      "rawPath": "files/skills-releases/paperclip/v7-roster/SKILL.md",
+      "sha256": "53ab290489684cbf116fdd1406a95f6b6f53c9c36358b1bf8bfeae481e253575",
+      "bytes": 97849,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/api-reference.md",
+            "relPath": "references/api-reference.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/api-reference.md",
+            "sha256": "44aa30764c85dbf3d231c4947b7a5d256a9282c6060d7f5da3d939a02b8d1fab",
+            "bytes": 65279,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/api-reference.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/artifacts.md",
+            "relPath": "references/artifacts.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/artifacts.md",
+            "sha256": "ad0850fe6ad03cbea5c32d2f50e65a801e2b178623591950c24fdf1f4f6f8740",
+            "bytes": 3983,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/artifacts.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/cases.md",
+            "relPath": "references/cases.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/cases.md",
+            "sha256": "3b821f59064a7761091020a14819a8d787131f24029748563d6c0e1be7e6eaec",
+            "bytes": 7905,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/cases.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/company-skills.md",
+            "relPath": "references/company-skills.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/company-skills.md",
+            "sha256": "b6f921df316423444cfc11691fa34beef6581a63c549e0e08342958a20bf0c00",
+            "bytes": 9896,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/company-skills.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/issue-workspaces.md",
+            "relPath": "references/issue-workspaces.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/issue-workspaces.md",
+            "sha256": "0bb8d7c077d04bd1e330428ee1b3201ca3fb35357758771d5af16e9de4a4efa4",
+            "bytes": 3475,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/issue-workspaces.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/routines.md",
+            "relPath": "references/routines.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/routines.md",
+            "sha256": "b8ee3c6c085813760a65dfd2bfda1a2308c1b3eb1f702fc228aba970505bc936",
+            "bytes": 5126,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/routines.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/references/workflows.md",
+            "relPath": "references/workflows.md",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/references/workflows.md",
+            "sha256": "69747bd6e05f7e3673d1e67b07ff295df1869c05e1fd029804d5fa9177db92cd",
+            "bytes": 5404,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/references/workflows.md"
+          },
+          {
+            "path": "skills-releases/paperclip/v7-roster/scripts/paperclip-upload-artifact.sh",
+            "relPath": "scripts/paperclip-upload-artifact.sh",
+            "rawPath": "files/skills-releases/paperclip/v7-roster/scripts/paperclip-upload-artifact.sh",
+            "sha256": "8513625cc8851c15b24f1cbf68d44f9b6f488dbfd1c372f3c4599b846770cda8",
+            "bytes": 10377,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/scripts/paperclip-upload-artifact.sh"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
+      "sha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
+      "bytes": 1485,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
+      "sha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
+      "bytes": 2926,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
+      "sha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
+      "bytes": 1085,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
+      "rawPath": "files/packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
+      "sha256": "1fb00a9e3f0e650c98ad28cbc3fce0255e9d4e1d03f092a629c7ec8f78c72058",
+      "bytes": 3703,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "packages/adapters/hermes/skills/paperclip-task-bridge/paperclip-task.mjs",
+            "relPath": "paperclip-task.mjs",
+            "rawPath": "files/packages/adapters/hermes/skills/paperclip-task-bridge/paperclip-task.mjs",
+            "sha256": "488ea1cc05c3706692f31163b9990e70275c97041efb402a5a68cbea9f8897d2",
+            "bytes": 12091,
+            "executable": true,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/adapters/hermes/skills/paperclip-task-bridge/paperclip-task.mjs"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+      "rawPath": "files/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+      "sha256": "0d015e9986e0320c6cfcd145235de9fc3797a935c0224a8dc1f2d95de9befd4a",
+      "bytes": 3990,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md",
+      "rawPath": "files/packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md",
+      "sha256": "ce0671362eabd720b241a4246668b4ac7933d215953a96cad7d8a8187812306b",
+      "bytes": 11169,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md",
+      "rawPath": "files/packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md",
+      "sha256": "476b87263892f41012d6291c53a9211915e49e15557dfbe267e905e9ca594e28",
+      "bytes": 3742,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md",
+      "rawPath": "files/packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md",
+      "sha256": "9e94b5ed3d7cfed780162e3481245c134de09055e189dd838ec4ce9b687212ed",
+      "bytes": 3527,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
+      "rawPath": "files/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
+      "sha256": "9df088b7a6ac94e7a640461f0561c140188343053d03f6561cc9f86f771ab7db",
+      "bytes": 1019,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md",
+      "rawPath": "files/packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md",
+      "sha256": "73332d0b2d863efb99b1304f8fdc50d661ab7c664f40aaec07daaab12e187197",
+      "bytes": 2734,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
+      "sha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
+      "bytes": 1485,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md",
+      "sha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
+      "bytes": 2926,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md",
+      "sha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
+      "bytes": 1085,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/openai/paperclip/skills/delegate-work/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/openai/paperclip/skills/delegate-work/SKILL.md",
+      "sha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
+      "bytes": 1485,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/openai/paperclip/skills/delegate-work/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/openai/paperclip/skills/follow-up-results/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/openai/paperclip/skills/follow-up-results/SKILL.md",
+      "sha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
+      "bytes": 2926,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/openai/paperclip/skills/follow-up-results/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "integrations/assistant-plugins/openai/paperclip/skills/review-my-team/SKILL.md",
+      "rawPath": "files/integrations/assistant-plugins/openai/paperclip/skills/review-my-team/SKILL.md",
+      "sha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
+      "bytes": 1085,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/openai/paperclip/skills/review-my-team/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
+      "sha256": "fb0353386c5e5e5e13bcbb3233f044e3dccecf371f429d6328f26c26d7cb6169",
+      "bytes": 4478,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
+      "sha256": "0eb9b1c74276f23d75859e727e33fbca7ba6cbf8859367e73c414b5491bc80b5",
+      "bytes": 4045,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
+      "sha256": "db8c2cef617d54cc7c73e598429b085709b415471efe175f6ae1aaf808f1757f",
+      "bytes": 12014,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
+      "sha256": "c4ab7619252d36ef8a4f1892a721fd52223ca567680eeed4820ffa69e2891395",
+      "bytes": 6377,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status/SKILL.md",
+      "sha256": "e75e27635bc05145b313dac166cb3be04fd73135a2e8f5dfa6807e58eda87d8b",
+      "bytes": 8871,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/summarize-status/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
+      "sha256": "48d6501d6ef481d5b19d0e0cd1507436d1cee1acf155e5038e1f0b2f0230d9e1",
+      "bytes": 1517,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
+      "sha256": "dd659ccb46e105336eb00fbe689b1d5531347fc69493c3156390d40ee413c93e",
+      "bytes": 5831,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/generator-workflows.md",
+            "relPath": "references/generator-workflows.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/generator-workflows.md",
+            "sha256": "b5f72e5b6683e8f93f2d852e84c2cc19e6ab438b250bf777dfb2480dd4f6e1b6",
+            "bytes": 4356,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/generator-workflows.md"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/hero-capsule-bank.md",
+            "relPath": "references/hero-capsule-bank.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/hero-capsule-bank.md",
+            "sha256": "ec3d34113aa7bb527560d1eb4d8ab7667c73e18284c85a2019122743a767525a",
+            "bytes": 5981,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/hero-capsule-bank.md"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/identicon-prototyper.md",
+            "relPath": "references/identicon-prototyper.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/identicon-prototyper.md",
+            "sha256": "0b19419efa1396a402097decabe24ea9ae649678569449c8ce855e0678df6bfe",
+            "bytes": 6669,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/identicon-prototyper.md"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/individual-status-capsules.md",
+            "relPath": "references/individual-status-capsules.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/individual-status-capsules.md",
+            "sha256": "be1f2eccf96b4d2deefe45b3bc1dd0a3597278472c2ffedadc43c57161e9103d",
+            "bytes": 5031,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/references/individual-status-capsules.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
+      "sha256": "6992047cc97b67211cc8c1183718ab9aa26b8afc34c70d54d20558c215daaf48",
+      "bytes": 11509,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/wireframe/assets/site-template.html",
+            "relPath": "assets/site-template.html",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/assets/site-template.html",
+            "sha256": "8886ad77c386c17b0457f11624aab136c33db7f28dcd6f10fc18e9d833d0950f",
+            "bytes": 14791,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/assets/site-template.html"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/wireframe/assets/template-mobile.svg",
+            "relPath": "assets/template-mobile.svg",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/assets/template-mobile.svg",
+            "sha256": "dc32af257df1f986b87a7b30a6104de825057dc4d6f12b381f5a28308f0002f0",
+            "bytes": 925,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/assets/template-mobile.svg"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/wireframe/assets/template.svg",
+            "relPath": "assets/template.svg",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/assets/template.svg",
+            "sha256": "63f8adb8eb4b21dea6fd442b9e9312704c419535eb577d4ef0bfb54410fd576b",
+            "bytes": 1262,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/assets/template.svg"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/wireframe/references/components.md",
+            "relPath": "references/components.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/references/components.md",
+            "sha256": "4ce18f418d78b13cdfa6fe8070173044a631576cd2b999571e6703f58894496c",
+            "bytes": 14806,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/references/components.md"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/wireframe/references/examples.md",
+            "relPath": "references/examples.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/references/examples.md",
+            "sha256": "18f486e95a578a50cf6c9f93394b82534392771320692e4876edf17054bfae55",
+            "bytes": 16108,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/references/examples.md"
+          },
+          {
+            "path": "packages/skills-catalog/catalog/bundled/product/wireframe/references/grid-system.md",
+            "relPath": "references/grid-system.md",
+            "rawPath": "files/packages/skills-catalog/catalog/bundled/product/wireframe/references/grid-system.md",
+            "sha256": "017260d2216859d57e5fa869e0efc6b88c7ed4d8a8a4f5af04fe89a3ef2445bd",
+            "bytes": 4581,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/references/grid-system.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
+      "sha256": "c631b437ab26d104af6cdb963d8f679a9341439041b3cb3ec8835f4ff551b378",
+      "bytes": 3861,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md",
+      "sha256": "f498ec4ebb1779dea37adeb1db8a8b22316282798e35ee02e2fc5ff627d7e261",
+      "bytes": 3970,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md",
+      "sha256": "362f7b9d02297782bc6f0c093f495b8a0304a75bcf4b42e5c280a42b1f757b7d",
+      "bytes": 5133,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
+      "sha256": "062810ac34e9edc89efa701fec2eee60f16949d1944cc2cae49803cb91e8cbf4",
+      "bytes": 4416,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
+      "sha256": "a0f7385599873910e2fabf400346016a07dacbc7ece27c0e3616ae8fd94ebfbb",
+      "bytes": 1578,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md",
+      "sha256": "698cd69ebf2f2481ed83c8e9477b56ae78288cc4c751d7d35f649ff2483802a3",
+      "bytes": 7016,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md",
+      "sha256": "022e619baf6cc25725946279cb8052d22af090dd6cd6dc8c20f17867f71a5d8e",
+      "bytes": 4851,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
+      "rawPath": "files/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
+      "sha256": "e508528adc29b78ea47374df461f05f5ea2c97628427a6fe26edbd3d5a8eef54",
+      "bytes": 12373,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/examples/notion-mcp-research-gate.md",
+            "relPath": "examples/notion-mcp-research-gate.md",
+            "rawPath": "files/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/examples/notion-mcp-research-gate.md",
+            "sha256": "944b13ac67c06c65643eb236e856f1479106749861535648d29334f84cf1b50b",
+            "bytes": 1900,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/examples/notion-mcp-research-gate.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
+      "rawPath": "files/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
+      "sha256": "9a30b88841b9b172527f09094356bdb77c37341444dedc5435dd2b9f17ba994f",
+      "bytes": 17033,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md",
+      "rawPath": "files/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md",
+      "sha256": "aa62a332fc3149d6c0d58ca589c6b3910a373d542f16f749ec68ef2f3d7f29e9",
+      "bytes": 340,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md",
+      "bundle": {
+        "files": [],
         "skipped": []
       }
     }

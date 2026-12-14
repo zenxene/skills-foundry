@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/kanban-board/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/kanban-board/SKILL.md",
+  "rawSha256": "e16c5a931c651d4ea1371dfba9c88dc13ffe7fb1d746402ba7a890705ff505e5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

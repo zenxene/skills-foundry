@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/free-tools/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/free-tools/SKILL.md",
+  "rawSha256": "cf89ce128533b0029bcb99270b2e7c9ed13746e11dfd7abb572f9667b2818040",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/tool-benchmarks.md",
+    "references/tool-types.md"
+  ]
+}

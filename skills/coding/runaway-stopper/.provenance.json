@@ -1,0 +1,12 @@
+{
+  "key": "garrytan/gstack:runaway-stopper/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/runaway-stopper/SKILL.md",
+  "rawSha256": "0f62a3b732ae5722b859f0b9daea6f1c28222b2cef3cc8457d1dd80992645611",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl",
+    "templates/rotation-handoff.md",
+    "templates/successor-brief.md"
+  ]
+}

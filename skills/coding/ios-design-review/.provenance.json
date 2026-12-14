@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:ios-design-review/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/ios-design-review/SKILL.md",
+  "rawSha256": "fa593c006291927895463f72fb288db7678220874713a2c5ef6f9c97f918f3ba",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

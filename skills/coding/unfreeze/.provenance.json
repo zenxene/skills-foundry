@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:unfreeze/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/unfreeze/SKILL.md",
+  "rawSha256": "8fe366f905039f28327617711412987637098ecc6f5a5c7eedfa3082a2e83ab9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

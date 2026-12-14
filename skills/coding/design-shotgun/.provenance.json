@@ -1,0 +1,17 @@
+{
+  "key": "garrytan/gstack:design-shotgun/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/design-shotgun/SKILL.md",
+  "rawSha256": "c1d54f821a3fe23148ba578ecd44e9ab6c23e616fbb8a27682117603f763bb38",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/variant-switcher.js",
+    "sections/doctrine.md",
+    "sections/doctrine.md.tmpl",
+    "sections/live-variants.md",
+    "sections/live-variants.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

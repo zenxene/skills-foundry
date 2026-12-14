@@ -1,0 +1,23 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/marketing-council/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/marketing-council/SKILL.md",
+  "rawSha256": "b1a4e503bac54c02e1d5d07b2ad7f5cfc4c4566f5ac46deb6e1e02e97c0df0a3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/advisor-template.md",
+    "references/advisors/alex-hormozi.md",
+    "references/advisors/ann-handley.md",
+    "references/advisors/april-dunford.md",
+    "references/advisors/byron-sharp.md",
+    "references/advisors/claude-hopkins.md",
+    "references/advisors/david-ogilvy.md",
+    "references/advisors/eugene-schwartz.md",
+    "references/advisors/gary-halbert.md",
+    "references/advisors/gary-vaynerchuk.md",
+    "references/advisors/rory-sutherland.md",
+    "references/advisors/russell-brunson.md",
+    "references/advisors/seth-godin.md"
+  ]
+}

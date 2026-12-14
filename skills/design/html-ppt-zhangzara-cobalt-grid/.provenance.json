@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-cobalt-grid/SKILL.md",
+  "rawSha256": "49984c8f83a739c2a77f66ca6d91e4b68187a236b3e048448a40d3d9510a7a54",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

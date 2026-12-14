@@ -1,0 +1,16 @@
+{
+  "key": "garrytan/gstack:port/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/port/SKILL.md",
+  "rawSha256": "7833d767b279f11f9a00e5e95735d572b1b850637f1655cdc2f642ace0590e19",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/porting-playbook.md",
+    "SKILL.md.tmpl",
+    "templates/port-pr-candidate.yml",
+    "templates/port-pr-gate.yml",
+    "templates/port-slice-pr-candidate.yml",
+    "templates/port-slice-pr.yml",
+    "templates/port-status-schedule.yml"
+  ]
+}

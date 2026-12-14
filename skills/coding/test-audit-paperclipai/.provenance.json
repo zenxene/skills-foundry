@@ -1,0 +1,15 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/test-audit/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/test-audit/SKILL.md",
+  "rawSha256": "5944c84f8afd09d4cfbc7df6e2992da702e7eb089d1f219aad54f82442e45b2e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "CAMPAIGN.md",
+    "NOTICE.md",
+    "references/audit.md",
+    "references/paperclip.md",
+    "references/validation.md"
+  ]
+}

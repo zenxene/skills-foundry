@@ -1,0 +1,12 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/paperclip-page/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-page/SKILL.md",
+  "rawSha256": "f60053d667fb791f695dbb00a3b7bf06c1af74748bf27636702c4a0f3768e4cb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "scripts/publish.sh",
+    "scripts/publish.test.mjs"
+  ]
+}

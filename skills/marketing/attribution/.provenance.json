@@ -1,0 +1,15 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/attribution/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/attribution/SKILL.md",
+  "rawSha256": "b5614362ac19f5ab3594da1ab85c2ded9601fa932f465b84bb423c1d4a3597a0",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/attribution-models.md",
+    "references/by-business-type.md",
+    "references/demo-attribution.md",
+    "references/first-party-tracking.md",
+    "references/measurement-paradigms.md"
+  ]
+}

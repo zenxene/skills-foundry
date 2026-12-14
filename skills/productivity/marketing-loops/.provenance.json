@@ -1,0 +1,17 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/marketing-loops/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/marketing-loops/SKILL.md",
+  "rawSha256": "a6733b6908deb4e0095fdf7cecb535f64d8fcf8b322574945ce85ece97897611",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/loop-catalog.md",
+    "references/loop-guardrails.md",
+    "references/loop-orchestration.md",
+    "references/loop-state.md",
+    "references/loop-template.md",
+    "references/outbound-operator.md",
+    "references/seo-operator.md"
+  ]
+}

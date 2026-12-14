@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/dating-web/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/dating-web/SKILL.md",
+  "rawSha256": "ecf42ba6b4dbbab25d21c5094de7052d358f3ab55a62a8fbbbdb380ba3ad6267",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

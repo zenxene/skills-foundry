@@ -1,0 +1,17 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/verify-paperclip/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/verify-paperclip/SKILL.md",
+  "rawSha256": "056d79e272b9fb7bcc6973842a8d945311177d5aba16cee585495fe5ecf36111",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/hosted-qa-accounts.md",
+    "references/npm-install.md",
+    "references/verification-targets.md",
+    "scripts/doctor.py",
+    "scripts/launch.py",
+    "scripts/onboarding-smoke.mjs",
+    "scripts/stop.py",
+    "tests/test_ownership.py"
+  ]
+}

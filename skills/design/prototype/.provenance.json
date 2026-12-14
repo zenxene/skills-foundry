@@ -1,0 +1,10 @@
+{
+  "key": "emilkowalski/skills:skills/prototype/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/prototype/SKILL.md",
+  "rawSha256": "2b70c6a84f7dea0edee9be47987684437ebc7aa7d999c0b889b146318bd549b4",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "PICKER.md"
+  ]
+}
