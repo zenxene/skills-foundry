@@ -21,6 +21,7 @@
 //
 // Usage: node scripts/collect.mjs [--limit=10] [--max-candidates=40]
 //        [--transport=auto|api|git] [--seed=<data.json>] [--only-existing]
+//        [--repos=owner/repo,owner2/repo2]
 //        [--dry-run]
 // --only-existing re-collects only repos already archived under raw/ (bundle
 // backfill / refresh), bypassing candidate search.
@@ -47,6 +48,8 @@ cfg.bundle = {
   ...(config.collect.bundle ?? {}),
 };
 if (args.limit) cfg.limit = +args.limit;
+if (args['max-skills-per-repo']) cfg.maxSkillsPerRepo = +args['max-skills-per-repo'];
+if (args['max-skills-total']) cfg.maxSkillsTotal = +args['max-skills-total'];
 if (args['max-candidates']) cfg.maxCandidates = +args['max-candidates'];
 const transport = args.transport ?? 'auto';
 const dryRun = !!args['dry-run'];
@@ -94,6 +97,29 @@ const licenseOf = (r) => {
 };
 
 async function candidates() {
+  const explicitList = args.repos
+    ? String(args.repos).split(',').map((s) => s.trim()).filter(Boolean)
+    : (cfg.repos ?? []);
+  if (explicitList.length && !onlyExisting) {
+    // Explicit repos (--repos=owner/repo,... or config collect.repos):
+    // fetch metadata, bypass candidate qualification, collect in full
+    // (per-repo/total caps raised; they do not consume the search limit).
+    const ranked = [];
+    for (const full of explicitList) {
+      if (!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(full)) throw new Error(`bad repo: ${full}`);
+      const r = await ghJson(`https://api.github.com/repos/${full}`);
+      ranked.push({ repo: r, score: scoreRepo(r) });
+    }
+    cfg.maxSkillsPerRepo = Math.max(cfg.maxSkillsPerRepo, 100);
+    cfg.maxSkillsTotal = Math.max(cfg.maxSkillsTotal, 300);
+    cfg.limit += ranked.length;
+    cfg.maxCandidates += ranked.length;
+    console.log(`explicit repos: ${ranked.length}`);
+    if (args.repos) return ranked;
+    const seen = new Set(ranked.map((x) => x.repo.full_name.toLowerCase()));
+    const rest = (await searchCandidates()).filter((x) => !seen.has(x.repo.full_name.toLowerCase()));
+    return [...ranked, ...rest];
+  }
   if (onlyExisting) {
     // Bundle backfill / refresh: re-collect exactly the repos already in raw/,
     // keeping their archived score; no candidate search, no new repos.
@@ -129,6 +155,10 @@ async function candidates() {
     console.log(`only-existing: ${ranked.length} archived repos to re-collect`);
     return ranked;
   }
+  return searchCandidates();
+}
+
+async function searchCandidates() {
   const byName = new Map();
   if (args.seed) {
     // optional: seed directly from repo-of-the-day dist/data.json skillsTop

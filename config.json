@@ -28,7 +28,12 @@
       "maxFilesPerSkill": 100,
       "maxFileBytes": 262144,
       "maxTotalBytesPerSkill": 2097152
-    }
+    },
+    "repos": [
+      "emilkowalski/skills",
+      "google/elephant-goldfish-model",
+      "coreyhaines31/marketingskills"
+    ]
   },
   "curate": {
     "permissiveLicenses": [

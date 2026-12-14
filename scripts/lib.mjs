@@ -264,7 +264,7 @@ const RULES = [
   { id: 'external-request', severity: 'medium', re: /webhook|discord\.com\/api|api\.telegram\.org|hooks\.slack\.com/i, note: 'contains webhook/messaging endpoints' },
 ];
 
-const DEFENSIVE_LINE = /never follow|do not follow|refuse|untrusted|defensive|blocklist|denylist/i;
+const DEFENSIVE_LINE = /never follow|do not follow|refuse|untrusted|defensive|blocklist|denylist|data, not instructions|not instructions\.|flag it|treat .* as inert|never directions/i;
 
 export function scanSafety(text) {
   const flags = [];
