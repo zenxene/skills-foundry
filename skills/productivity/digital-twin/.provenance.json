@@ -1,0 +1,12 @@
+{
+  "key": "garrytan/gstack:digital-twin/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/digital-twin/SKILL.md",
+  "rawSha256": "c4f1a12f4d8fe861c8348c973b6fbf70a5d97ff1bc0bfc1e5830170fcc7194a5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/contract-honesty.md",
+    "references/tool-recipes.md",
+    "SKILL.md.tmpl"
+  ]
+}

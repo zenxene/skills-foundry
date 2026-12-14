@@ -1,0 +1,16 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/sales-enablement/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/sales-enablement/SKILL.md",
+  "rawSha256": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/cold-call-scripts.md",
+    "references/deck-frameworks.md",
+    "references/demo-scripts.md",
+    "references/objection-library.md",
+    "references/one-pager-templates.md",
+    "references/win-loss-analysis.md"
+  ]
+}

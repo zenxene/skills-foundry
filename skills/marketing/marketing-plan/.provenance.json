@@ -1,0 +1,24 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/marketing-plan/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/marketing-plan/SKILL.md",
+  "rawSha256": "36a9ecf77c664c3bcf55be48c83d453c69a99478b1c55925418606ded71cec7a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/aarrr-framework.md",
+    "references/budget-planning.md",
+    "references/client-types.md",
+    "references/current-state-rubric.md",
+    "references/example-quietude.md",
+    "references/funding-stage-unlocks.md",
+    "references/growth-patterns.md",
+    "references/idea-cross-reference.md",
+    "references/market-sizing.md",
+    "references/measurement-framework.md",
+    "references/methodology.md",
+    "references/ops-stack-mapping.md",
+    "references/plan-template.md",
+    "references/team-and-agency-model.md"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-sakura-chroma/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-sakura-chroma/SKILL.md",
+  "rawSha256": "3b91b468fb3772c9a1933a3001aeef4196855ef76df006e3c5d4cf16adedd8c5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

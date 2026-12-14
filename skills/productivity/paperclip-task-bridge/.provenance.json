@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
+  "rawSha256": "1fb00a9e3f0e650c98ad28cbc3fce0255e9d4e1d03f092a629c7ec8f78c72058",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "paperclip-task.mjs"
+  ]
+}

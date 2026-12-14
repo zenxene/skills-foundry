@@ -1,0 +1,17 @@
+{
+  "key": "garrytan/gstack:plan-devex-review/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/plan-devex-review/SKILL.md",
+  "rawSha256": "390a39c6cd2e6b0d306717acd813080dfb895da94bbcdd4906e8e3dd59663ec5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "dx-hall-of-fame.md",
+    "sections/checklist.md",
+    "sections/checklist.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/review-sections.md",
+    "sections/review-sections.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

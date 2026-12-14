@@ -1,0 +1,13 @@
+{
+  "key": "google/elephant-goldfish-model:skills/egm/SKILL.md",
+  "rawPath": "raw/google__elephant-goldfish-model/files/skills/egm/SKILL.md",
+  "rawSha256": "dd6f406883bdac9f17613374d1a463440f2bfbc1a31ad827f30de5355dea6ed4",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "assets/icon.svg",
+    "test_scenarios.yaml",
+    "TEST.md"
+  ]
+}

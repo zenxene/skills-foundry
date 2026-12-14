@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/mobile-onboarding/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/mobile-onboarding/SKILL.md",
+  "rawSha256": "18af747eb2ceb500c115ba7baade2fbd7a6f23f2bf036a6a0f0db69d125e983b",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

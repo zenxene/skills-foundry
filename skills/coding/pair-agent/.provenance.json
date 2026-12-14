@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:pair-agent/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/pair-agent/SKILL.md",
+  "rawSha256": "8dd974a654700619c6031813d1e6fba2807e2113cdfe1deda9bd8a411d0d23a8",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

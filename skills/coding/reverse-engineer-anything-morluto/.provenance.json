@@ -1,0 +1,17 @@
+{
+  "key": "morluto/rea:.cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
+  "rawPath": "raw/morluto__rea/files/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
+  "rawSha256": "f863dd43bb0bda2c83c3e035174097a5ddf5259dc9d9fe26575f361860dd52ee",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/android-applications.md",
+    "references/connection-and-recovery.md",
+    "references/desktop-build.md",
+    "references/environments.md",
+    "references/evidence-workflows.md",
+    "references/javascript-applications.md",
+    "references/native-and-artifacts.md",
+    "references/runtime-observation.md"
+  ]
+}

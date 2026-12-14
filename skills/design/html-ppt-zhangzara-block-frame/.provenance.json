@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-block-frame/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-block-frame/SKILL.md",
+  "rawSha256": "df21e93abba019be104fa80cd115ff1c0e0ae8023e77869b97157bb05e498b99",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

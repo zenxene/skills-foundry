@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/sprite-animation/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/sprite-animation/SKILL.md",
+  "rawSha256": "d0ac82e6d616ec62fad60dea8d61ac120563509140a9a95cf0688bfba15f94b1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

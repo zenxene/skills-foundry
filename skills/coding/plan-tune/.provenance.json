@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:plan-tune/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/plan-tune/SKILL.md",
+  "rawSha256": "e6de9265f587cc0204436423bdb5f0e42f70513ef782063308c9c43ea93248eb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

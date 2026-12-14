@@ -1,0 +1,13 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-editorial-tri-tone/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-editorial-tri-tone/SKILL.md",
+  "rawSha256": "9114a44e359125f1afda35b57fe93c2b28bdaaf0929b7c407ec169b010a8b44d",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/deck-stage.js",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:design-taste/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/design-taste/SKILL.md",
+  "rawSha256": "ba528ce8f0a07ce31c8586e2235966e01566d71940596db13b59cd4c59be188b",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

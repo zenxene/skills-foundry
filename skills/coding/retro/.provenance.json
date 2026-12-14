@@ -1,0 +1,14 @@
+{
+  "key": "garrytan/gstack:retro/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/retro/SKILL.md",
+  "rawSha256": "c4201f978e899e3da20fb90704ebb26f0a2886b997757b263420708d8c4b1b02",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/report-format.md",
+    "sections/report-format.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

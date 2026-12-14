@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:ubicloud/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/ubicloud/SKILL.md",
+  "rawSha256": "a374a906be3db630c6b212d1e23b36322f9ba32734004846316b8cc60ba4609a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-8-bit-orbit/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-8-bit-orbit/SKILL.md",
+  "rawSha256": "e4a19487ef41f4eab6d536befe62fca771d6d2c8d6e6fed7d17d19b076125f4c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

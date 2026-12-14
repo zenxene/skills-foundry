@@ -1,0 +1,11 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/create-paperclip-bundled-skill/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-paperclip-bundled-skill/SKILL.md",
+  "rawSha256": "edbb178cd4d5cc903c692e5716e5be89395b566b2c89959346cb44ad13dc7ee6",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "examples/external-reference.md",
+    "examples/new-local-skill.md"
+  ]
+}

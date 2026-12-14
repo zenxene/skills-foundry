@@ -1,0 +1,21 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/social/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/social/SKILL.md",
+  "rawSha256": "3186ee1abb1f62016555ee04166d04065730826752418621868a7b2a44d88460",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/carousel-frameworks.md",
+    "references/chinese-platforms.md",
+    "references/listening-sources-template.md",
+    "references/listening.md",
+    "references/platform-limits.md",
+    "references/platforms.md",
+    "references/post-templates.md",
+    "references/reverse-engineering.md",
+    "references/ship-post.md",
+    "references/short-form-video.md",
+    "references/x-algorithm.md"
+  ]
+}

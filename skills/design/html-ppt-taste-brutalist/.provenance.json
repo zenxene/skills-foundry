@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-taste-brutalist/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-taste-brutalist/SKILL.md",
+  "rawSha256": "e3b7e42464ef8cb9dcf8fadd3a3fc7432cee22768375757385bd3bc241abe12e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

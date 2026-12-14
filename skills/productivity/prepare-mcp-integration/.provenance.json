@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
+  "rawSha256": "e508528adc29b78ea47374df461f05f5ea2c97628427a6fe26edbd3d5a8eef54",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "examples/notion-mcp-research-gate.md"
+  ]
+}

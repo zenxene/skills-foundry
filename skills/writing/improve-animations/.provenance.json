@@ -1,0 +1,11 @@
+{
+  "key": "emilkowalski/skills:skills/improve-animations/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/improve-animations/SKILL.md",
+  "rawSha256": "d85710d9046371d32fe11f7694ddea7f28d3af92bccf50dd0bb13f11626befb4",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "AUDIT.md",
+    "PLAN-TEMPLATE.md"
+  ]
+}

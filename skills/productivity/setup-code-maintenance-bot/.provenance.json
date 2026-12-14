@@ -1,0 +1,12 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/setup-code-maintenance-bot/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/setup-code-maintenance-bot/SKILL.md",
+  "rawSha256": "b09a56f4f7c126d29d19fc990d80983aa9f17fde12c1d3dbdfcf77ad71ff559e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/paperclip-api.md",
+    "references/run-instructions.md"
+  ]
+}

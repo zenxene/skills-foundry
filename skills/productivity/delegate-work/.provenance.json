@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
+  "rawSha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

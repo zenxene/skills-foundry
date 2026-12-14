@@ -1,0 +1,11 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/community-marketing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/community-marketing/SKILL.md",
+  "rawSha256": "d5b84b418c3010bee36a19bb4ad45b8b39aebcc96d98c65ae8bd68e3b13333c5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/community-models.md"
+  ]
+}

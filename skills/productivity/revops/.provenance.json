@@ -1,0 +1,16 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/revops/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/revops/SKILL.md",
+  "rawSha256": "1137132113c60d6fa438a059846d1ad56f3e86b38d7927c07f2b7ac8dc41dd61",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/automation-playbooks.md",
+    "references/inbound-routing.md",
+    "references/lifecycle-definitions.md",
+    "references/pipeline-math.md",
+    "references/routing-rules.md",
+    "references/scoring-models.md"
+  ]
+}

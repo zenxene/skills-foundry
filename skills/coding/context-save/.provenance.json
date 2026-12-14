@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:context-save/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/context-save/SKILL.md",
+  "rawSha256": "887580ec8120aa3a69aa5d2019c27b1eae18d6ac389910e96c5474ea23345db1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

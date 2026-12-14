@@ -1,0 +1,12 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/company-creator/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/company-creator/SKILL.md",
+  "rawSha256": "7822fd17cd4e7af4a2d45a5b882aed00aae295b3b662942e9401ebc4011c53f5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/companies-spec.md",
+    "references/example-company.md",
+    "references/from-repo-guide.md"
+  ]
+}

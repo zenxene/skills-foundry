@@ -1,0 +1,23 @@
+{
+  "key": "garrytan/gstack:setup-gbrain/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/setup-gbrain/SKILL.md",
+  "rawSha256": "643c4678d562970b4b0558f4ced7b536129b1a7b6ca6ed4500362ef8c4dbd2e9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "memory.md",
+    "sections/brain-init.md",
+    "sections/brain-init.md.tmpl",
+    "sections/claude-md-persist.md",
+    "sections/claude-md-persist.md.tmpl",
+    "sections/engine-remediation.md",
+    "sections/engine-remediation.md.tmpl",
+    "sections/local-mcp.md",
+    "sections/local-mcp.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/transcript-gate.md",
+    "sections/transcript-gate.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

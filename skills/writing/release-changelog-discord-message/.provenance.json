@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/release-changelog-discord-message/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/release-changelog-discord-message/SKILL.md",
+  "rawSha256": "b3a187e5b1e2caaeb4617d1dffa12ef634f53ebf1ffa479c5302d128e20da4eb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

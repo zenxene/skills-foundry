@@ -1,0 +1,10 @@
+{
+  "key": "emilkowalski/skills:skills/ask-sonner/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/ask-sonner/SKILL.md",
+  "rawSha256": "3663d2c7c47eb51c324cc95e5e842a26d954b8cf646f373afabb6f87cb3abcfb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "API.md"
+  ]
+}

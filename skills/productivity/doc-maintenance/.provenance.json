@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
+  "rawSha256": "fb0353386c5e5e5e13bcbb3233f044e3dccecf371f429d6328f26c26d7cb6169",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

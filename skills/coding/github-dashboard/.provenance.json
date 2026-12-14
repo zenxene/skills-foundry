@@ -1,0 +1,15 @@
+{
+  "key": "nexu-io/open-design:design-templates/github-dashboard/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/github-dashboard/SKILL.md",
+  "rawSha256": "f69eda62ae8a77e4f2c2a09b55fd8952ca3d1255579262080fb12433a2445a3e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "references/artifact-example.json",
+    "references/example-data.json",
+    "references/provenance-example.json",
+    "references/README.md",
+    "references/template.html"
+  ]
+}

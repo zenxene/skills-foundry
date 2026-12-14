@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/digital-eguide/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/digital-eguide/SKILL.md",
+  "rawSha256": "79c861215b7db5ab08c1e6bd5fc826af251853b84d94c43a13875783f4ccc6cc",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

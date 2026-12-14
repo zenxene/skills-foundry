@@ -1,0 +1,15 @@
+{
+  "key": "nexu-io/open-design:design-templates/ib-pitch-book/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/ib-pitch-book/SKILL.md",
+  "rawSha256": "33ad35928475ccd7585f1164912aa7d2ffbd979fad1fa5571648ae4a9af9f96f",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/attribution.md",
+    "references/checklist.md",
+    "references/compliance.md",
+    "references/conventions.md"
+  ]
+}

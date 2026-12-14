@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:setup-browser-cookies/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/setup-browser-cookies/SKILL.md",
+  "rawSha256": "5924b2da599d33ad72b5e2384d07ff4235f6739d24b92e3e66c284a643ea67a1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/terminal-bench-loop/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/terminal-bench-loop/SKILL.md",
+  "rawSha256": "d74a56c49db142ae6dace6b15ced69c9e103b9f31a0a8fdb59eb39c7062f6ee2",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

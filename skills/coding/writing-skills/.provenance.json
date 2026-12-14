@@ -1,0 +1,18 @@
+{
+  "key": "obra/superpowers:skills/writing-skills/SKILL.md",
+  "rawPath": "raw/obra__superpowers/files/skills/writing-skills/SKILL.md",
+  "rawSha256": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/anthropic-best-practices.md",
+    "references/bulletproofing.md",
+    "references/CLAUDE_MD_TESTING.md",
+    "references/discovery.md",
+    "references/flowcharts.md",
+    "references/graphviz-conventions.dot",
+    "references/persuasion-principles.md",
+    "references/testing-skills-with-subagents.md",
+    "render-graphs.js"
+  ]
+}

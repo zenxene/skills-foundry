@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/paperclip-model-records-interview/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-model-records-interview/SKILL.md",
+  "rawSha256": "60ed012c5dd6c2ff075f1ddcf5c71ea26761a7612a05d8188dfe1d217371b103",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/domain-archetypes.md"
+  ]
+}

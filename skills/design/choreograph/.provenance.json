@@ -1,0 +1,10 @@
+{
+  "key": "emilkowalski/skills:skills/choreograph/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/choreograph/SKILL.md",
+  "rawSha256": "3e59090b754b2782e4a12d1f592f972b631d2c7718934e9b5ae27bb3a0276072",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "RECIPES.md"
+  ]
+}

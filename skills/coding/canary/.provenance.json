@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:canary/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/canary/SKILL.md",
+  "rawSha256": "228a3dbfbf49a2ae72558fe6c4c6204944107cdc415f2a2f08d7787fb4d5387f",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

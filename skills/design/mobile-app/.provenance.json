@@ -1,0 +1,13 @@
+{
+  "key": "nexu-io/open-design:design-templates/mobile-app/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/mobile-app/SKILL.md",
+  "rawSha256": "8a59f65e089d1f1a69e6f34eba42c23ffcdf93a26d9efa56e5de518103254db1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/checklist.md",
+    "references/layouts.md"
+  ]
+}

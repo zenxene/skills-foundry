@@ -1,0 +1,13 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-stencil-tablet/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-stencil-tablet/SKILL.md",
+  "rawSha256": "00e8840d64aeed2286647f5fb1a7da5f1d10ceb1961a43d4e1ffa47a7b631c30",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/deck-stage.js",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

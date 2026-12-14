@@ -1,0 +1,11 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/check-pr/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/check-pr/SKILL.md",
+  "rawSha256": "cb86c773967c69bb02cefed278d282ec8a82b24e9addeec5f44c15c8307b7cbe",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/gitlab-api.md",
+    "references/graphql-queries.md"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "key": "garrytan/gstack:design-consultation/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/design-consultation/SKILL.md",
+  "rawSha256": "a0c255b546aa3a114eb662627dd4c57e1c2b81472fa024b7e32c74043b9ae25c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/proposal-and-preview.md",
+    "sections/proposal-and-preview.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-testing-safety-alert/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-testing-safety-alert/SKILL.md",
+  "rawSha256": "6d7a7f09fea9fcc379d7f9a2fdae7c2a0139abc60dba3964059728fe23a254f1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

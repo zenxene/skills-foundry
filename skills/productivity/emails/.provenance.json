@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/emails/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/emails/SKILL.md",
+  "rawSha256": "55ad75cc551d37f1d22e809e4dfb77e85b9888b5ae348baf988ef305a777ef0c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/copy-guidelines.md",
+    "references/email-types.md",
+    "references/price-change-sequence.md",
+    "references/sequence-templates.md"
+  ]
+}

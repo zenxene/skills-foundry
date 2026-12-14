@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/saas-landing/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/saas-landing/SKILL.md",
+  "rawSha256": "38b3ab78e02c44710912ce63683d0bf4c2319dad78a3d225ac046a07ef3ef0e3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/deal-with-security-advisory/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/deal-with-security-advisory/SKILL.md",
+  "rawSha256": "97017b2844429f613000125139add52317a4e1310f556c1b6b9b319499b14462",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

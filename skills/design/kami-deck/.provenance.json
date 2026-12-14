@@ -1,0 +1,11 @@
+{
+  "key": "nexu-io/open-design:design-templates/kami-deck/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/kami-deck/SKILL.md",
+  "rawSha256": "e37d56114a6d750e8d7a8ac11264f6c629323694cb7e5b4daae0bbaaff5c8bc6",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html",
+    "README.md"
+  ]
+}

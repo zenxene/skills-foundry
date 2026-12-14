@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
+  "rawSha256": "48d6501d6ef481d5b19d0e0cd1507436d1cee1acf155e5038e1f0b2f0230d9e1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-hermes-cyber-terminal/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-hermes-cyber-terminal/SKILL.md",
+  "rawSha256": "7253f0e61843bb3c5f4e2d5d7bc8f713cde49157ec49cedc03bda02aaefde27b",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

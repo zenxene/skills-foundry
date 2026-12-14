@@ -1,0 +1,14 @@
+{
+  "key": "garrytan/gstack:spec/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/spec/SKILL.md",
+  "rawSha256": "b5add1db32e5b028b0621fcb6d540022d908eabacf7af7db6d7388ad758ca457",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/gate-and-file.md",
+    "sections/gate-and-file.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

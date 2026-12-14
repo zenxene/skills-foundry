@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-graphify-dark-graph/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-graphify-dark-graph/SKILL.md",
+  "rawSha256": "13de42dc49f587d524edfe5f0e39687b77262ab2f1ab58c18e7ff6067afd9a8d",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

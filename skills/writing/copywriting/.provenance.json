@@ -1,0 +1,13 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/copywriting/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/copywriting/SKILL.md",
+  "rawSha256": "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/ai-tells.md",
+    "references/copy-frameworks.md",
+    "references/natural-transitions.md"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "key": "paperclipai/paperclip:skills-releases/paperclip/v7-roster/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills-releases/paperclip/v7-roster/SKILL.md",
+  "rawSha256": "53ab290489684cbf116fdd1406a95f6b6f53c9c36358b1bf8bfeae481e253575",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/api-reference.md",
+    "references/artifacts.md",
+    "references/cases.md",
+    "references/company-skills.md",
+    "references/issue-workspaces.md",
+    "references/routines.md",
+    "references/workflows.md",
+    "scripts/paperclip-upload-artifact.sh"
+  ]
+}

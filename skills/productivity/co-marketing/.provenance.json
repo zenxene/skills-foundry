@@ -1,0 +1,11 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/co-marketing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/co-marketing/SKILL.md",
+  "rawSha256": "906c48e61f49c7c94e4e0c3bfdad9556c31b8c9312b55bb762df393dfa205adc",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/partnership-types.md"
+  ]
+}

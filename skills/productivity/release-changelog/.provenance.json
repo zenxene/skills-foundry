@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/release-changelog/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/release-changelog/SKILL.md",
+  "rawSha256": "ad800978fec41b3191f0c5ee5c41c468d3ea21c81f1e1ff505783c7a45af62d5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

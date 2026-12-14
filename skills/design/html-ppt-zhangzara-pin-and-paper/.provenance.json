@@ -1,0 +1,14 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-pin-and-paper/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-pin-and-paper/SKILL.md",
+  "rawSha256": "6be64054a0cb651f079da71a84ad2a528509ee8b7194606f9b579028d153b539",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/deck-stage.js",
+    "assets/styles.css",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

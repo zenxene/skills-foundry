@@ -1,0 +1,20 @@
+{
+  "key": "nexu-io/open-design:design-templates/guizang-ppt/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/guizang-ppt/SKILL.md",
+  "rawSha256": "0361396557b457647dab53341226bd78ce67351964caaeb5616ba945f44c2eba",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/example-slides.html",
+    "assets/template.html",
+    "LICENSE",
+    "README.en.md",
+    "README.md",
+    "README.pt-BR.md",
+    "references/checklist.md",
+    "references/components.md",
+    "references/layouts.md",
+    "references/styles.md",
+    "references/themes.md"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/fix-slow-queries/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/fix-slow-queries/SKILL.md",
+  "rawSha256": "7b5f6e17ac3429ae08a93f938d6c1ef7a8a53189c52162ec9feb052610b44376",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/cloud-discovery.md",
+    "references/local-proof.md"
+  ]
+}

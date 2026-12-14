@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/review-storybook/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/review-storybook/SKILL.md",
+  "rawSha256": "17b8db7d9696e99bb48b7d23c460aac4f541e2a6803cba71a61483c629184e3d",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml"
+  ]
+}

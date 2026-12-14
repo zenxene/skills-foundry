@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-weekly-report/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-weekly-report/SKILL.md",
+  "rawSha256": "11c5810544014d5b40ce74b01fcdcae3831f6137a9f03312080f20159dc50bc2",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

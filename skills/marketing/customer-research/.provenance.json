@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/customer-research/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/customer-research/SKILL.md",
+  "rawSha256": "b9f9c4bd9fe43e500258be5fac79e3b35a242914526e24dec812042267e40a06",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/interviews-and-surveys.md",
+    "references/source-guides.md"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "key": "nexu-io/open-design:design-templates/simple-deck/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/simple-deck/SKILL.md",
+  "rawSha256": "db2be4b432619e4a61badbc509c3718d454bd742484bf580d58e14fdac6e3310",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/checklist.md",
+    "references/layouts.md"
+  ]
+}

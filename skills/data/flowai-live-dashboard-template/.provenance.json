@@ -1,0 +1,12 @@
+{
+  "key": "nexu-io/open-design:design-templates/flowai-live-dashboard-template/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/flowai-live-dashboard-template/SKILL.md",
+  "rawSha256": "d63fbb97ee558961a127ed4638111eb7ee61952de1ce4ad64cf8842db54acf52",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/template.html",
+    "example.html",
+    "references/checklist.md"
+  ]
+}

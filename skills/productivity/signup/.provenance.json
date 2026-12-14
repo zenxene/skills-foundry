@@ -1,0 +1,10 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/signup/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/signup/SKILL.md",
+  "rawSha256": "89909e2958b4046ecc069aee8f27091be8cf75d9705d0241e27503dc664eaede",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json"
+  ]
+}

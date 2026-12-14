@@ -1,0 +1,12 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/churn-prevention/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/churn-prevention/SKILL.md",
+  "rawSha256": "5e64180686d79b61e957603adbeae6887e80485f7fc1a422edf8bde7367b43d3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/cancel-flow-patterns.md",
+    "references/dunning-playbook.md"
+  ]
+}

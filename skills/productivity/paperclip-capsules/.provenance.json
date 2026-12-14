@@ -1,0 +1,13 @@
+{
+  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
+  "rawSha256": "dd659ccb46e105336eb00fbe689b1d5531347fc69493c3156390d40ee413c93e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/generator-workflows.md",
+    "references/hero-capsule-bank.md",
+    "references/identicon-prototyper.md",
+    "references/individual-status-capsules.md"
+  ]
+}

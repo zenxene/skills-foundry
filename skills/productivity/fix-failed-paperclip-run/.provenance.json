@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/fix-failed-paperclip-run/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/fix-failed-paperclip-run/SKILL.md",
+  "rawSha256": "6047bc841950ec7a52a1e2ee9990bc76af1789a57efdeb3413f31bad42527fb9",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/failure-patterns.md"
+  ]
+}

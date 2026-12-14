@@ -1,0 +1,13 @@
+{
+  "key": "garrytan/gstack:capy/skill/gstack/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/capy/skill/gstack/SKILL.md",
+  "rawSha256": "eecfd5e451253baea87bdb2771ef8a3cab1f490c65e2d74c5e0a06f920da0834",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "captain.md",
+    "factory.md",
+    "lane-card.md",
+    "scripts/install.sh"
+  ]
+}

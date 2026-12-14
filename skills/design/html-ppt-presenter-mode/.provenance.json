@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-presenter-mode-reveal/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-presenter-mode-reveal/SKILL.md",
+  "rawSha256": "a5e500646f7b83378ea2bcc34984c74c929817532f77b9aaef5b777132dc0945",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "key": "garrytan/gstack:land-and-deploy/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/land-and-deploy/SKILL.md",
+  "rawSha256": "ca4ae7f3bd8740f1290f20a7bf13d4e32158a37474c6f781c2dc9dcfd1ce6430",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/canary.md",
+    "sections/canary.md.tmpl",
+    "sections/first-run-validation.md",
+    "sections/first-run-validation.md.tmpl",
+    "sections/manifest.json",
+    "sections/merge-and-deploy.md",
+    "sections/merge-and-deploy.md.tmpl",
+    "sections/preamble.md",
+    "sections/readiness-gate.md",
+    "sections/readiness-gate.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

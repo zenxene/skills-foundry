@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/events/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/events/SKILL.md",
+  "rawSha256": "70db2c153d354d472370b2b12b8840806aab7ad1ac238bb3c8130457f3c8fdde",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/event-portfolio-strategy.md",
+    "references/speaking.md",
+    "references/sponsorship-roi.md",
+    "references/webinar-funnel.md"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/doc-maintenance/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/doc-maintenance/SKILL.md",
+  "rawSha256": "eac79ba2d971da0089d8a0c272c4bd97d950584b3954284f1773809663db581e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/audit-checklist.md",
+    "references/section-map.md"
+  ]
+}

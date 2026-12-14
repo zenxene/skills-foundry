@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/cro/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/cro/SKILL.md",
+  "rawSha256": "172309b81967043eb4d3ba8ba6142216e4e1775cee44f508e42d1363845d9115",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/experiments.md",
+    "references/form.md",
+    "references/screen-simplification.md",
+    "scripts/screen-counts.mjs"
+  ]
+}

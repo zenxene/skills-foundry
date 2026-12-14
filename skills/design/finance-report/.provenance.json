@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/finance-report/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/finance-report/SKILL.md",
+  "rawSha256": "bfbf6f3e6a1fdd43dfb894f5a978243b2b38e8c6bc22ea637bbae830fe9cea63",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

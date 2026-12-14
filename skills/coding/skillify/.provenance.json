@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:skillify/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/skillify/SKILL.md",
+  "rawSha256": "fb8eeef45d13aae1920fc6a5c6213e56e3cee8a77eb3d39209560f1ec189928a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

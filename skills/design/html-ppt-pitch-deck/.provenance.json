@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-pitch-deck/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-pitch-deck/SKILL.md",
+  "rawSha256": "23cc899c125a0ed8f241230c7fba6c3469079776c3e9f3371143b265f844d437",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

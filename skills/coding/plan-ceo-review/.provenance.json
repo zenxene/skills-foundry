@@ -1,0 +1,18 @@
+{
+  "key": "garrytan/gstack:plan-ceo-review/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/plan-ceo-review/SKILL.md",
+  "rawSha256": "e1d3ac6b53d68fa6987da13bda06854ee5a82540b946f55de062f7d76323f612",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "bin/mode-handoff-hook",
+    "bin/mode-handoff-hook.ts",
+    "sections/checklist.md",
+    "sections/checklist.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "sections/review-sections.md",
+    "sections/review-sections.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

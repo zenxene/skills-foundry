@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-product-launch/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-product-launch/SKILL.md",
+  "rawSha256": "b67c60b626f295b3ccd62639f24ebbbd99684e618f57daa10233e186c8bbe37b",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

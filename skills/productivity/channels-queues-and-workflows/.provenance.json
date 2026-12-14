@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/channels-queues-and-workflows/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/channels-queues-and-workflows/SKILL.md",
+  "rawSha256": "62a2e3a094c5ab8d78d6b7d99bf693dfde26a1268647783b796dccf60977c40f",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "examples.md"
+  ]
+}

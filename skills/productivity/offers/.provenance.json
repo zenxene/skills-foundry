@@ -1,0 +1,18 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/offers/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/offers/SKILL.md",
+  "rawSha256": "d5de835c90e65c9fc117508760ca6df5d8d0ab546ffe6933beab089c944ba71c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/bonus-stacking.md",
+    "references/examples.md",
+    "references/guarantee-design.md",
+    "references/offer-anatomy.md",
+    "references/offer-formats.md",
+    "references/saas-offers.md",
+    "references/scarcity-urgency.md",
+    "references/value-equation.md"
+  ]
+}

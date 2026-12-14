@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/video/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/video/SKILL.md",
+  "rawSha256": "1627111f8143bcd915f79fb55ecea3bbe1411a636e85bdd4443b6d8588cb87ac",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/ai-video-prompting.md",
+    "references/code-rendered-product-films.md",
+    "references/edit-anatomy.md",
+    "references/product-demo-recording.md"
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "fullName": "emilkowalski/skills",
+  "htmlUrl": "https://github.com/emilkowalski/skills",
+  "description": "Skills for Designers and Engineers.",
+  "stars": 65306,
+  "forks": 3951,
+  "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-engineering"
+  ],
+  "score": 84.2,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+    "bytes": 1070
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-14T15:39:19.267Z",
+  "lastCollectedAt": "2026-12-14T15:39:19.267Z",
+  "skills": [
+    {
+      "path": "skills/animate-expo/SKILL.md",
+      "rawPath": "files/skills/animate-expo/SKILL.md",
+      "sha256": "3abfc71f1594215e65bee5affae5838869e2bd466c9ecf605e06771ba308c1d7",
+      "bytes": 18083,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/animate-expo/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/animate-expo/RECIPES.md",
+            "relPath": "RECIPES.md",
+            "rawPath": "files/skills/animate-expo/RECIPES.md",
+            "sha256": "31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56",
+            "bytes": 16954,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/animate-expo/RECIPES.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/animate/SKILL.md",
+      "rawPath": "files/skills/animate/SKILL.md",
+      "sha256": "939215f29270167564e16538112ab4c4a344427665afe4c8d30cbf5b1d7c5e79",
+      "bytes": 12176,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/animate/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/animate/RECIPES.md",
+            "relPath": "RECIPES.md",
+            "rawPath": "files/skills/animate/RECIPES.md",
+            "sha256": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9",
+            "bytes": 8060,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/animate/RECIPES.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/animation-performance/SKILL.md",
+      "rawPath": "files/skills/animation-performance/SKILL.md",
+      "sha256": "dbe7b3e2291ca5aeab851f846d5de8a10792e8f191f77c64e9b2c957c529fea0",
+      "bytes": 14070,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/animation-performance/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/animation-vocabulary/SKILL.md",
+      "rawPath": "files/skills/animation-vocabulary/SKILL.md",
+      "sha256": "223da1a4a53b65ee3ef4d070ee733c807a00040c35708f3e0252fdf2f5cfad64",
+      "bytes": 13430,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/animation-vocabulary/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/apple-design/SKILL.md",
+      "rawPath": "files/skills/apple-design/SKILL.md",
+      "sha256": "9f2bcfe67110632119406acc2582a13a7c3d5e04f92cb71f6c67edac2bae7ed1",
+      "bytes": 22911,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/ask-emil/SKILL.md",
+      "rawPath": "files/skills/ask-emil/SKILL.md",
+      "sha256": "9b81c861dcf724ba7126f5839d2e5bf2034b384a8a81f22a02969b3f75ddc0a4",
+      "bytes": 5549,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/ask-sonner/SKILL.md",
+      "rawPath": "files/skills/ask-sonner/SKILL.md",
+      "sha256": "3663d2c7c47eb51c324cc95e5e842a26d954b8cf646f373afabb6f87cb3abcfb",
+      "bytes": 7383,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/ask-sonner/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/ask-sonner/API.md",
+            "relPath": "API.md",
+            "rawPath": "files/skills/ask-sonner/API.md",
+            "sha256": "0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593",
+            "bytes": 4663,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/ask-sonner/API.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/break-ui/SKILL.md",
+      "rawPath": "files/skills/break-ui/SKILL.md",
+      "sha256": "350dec2a6b65dfa36d247e2d7091cb8a9fd121254b0a9a6f11f54c04f3de0683",
+      "bytes": 14715,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/break-ui/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/break-ui/CATALOG.md",
+            "relPath": "CATALOG.md",
+            "rawPath": "files/skills/break-ui/CATALOG.md",
+            "sha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360",
+            "bytes": 8215,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/break-ui/CATALOG.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/choreograph/SKILL.md",
+      "rawPath": "files/skills/choreograph/SKILL.md",
+      "sha256": "3e59090b754b2782e4a12d1f592f972b631d2c7718934e9b5ae27bb3a0276072",
+      "bytes": 15724,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/choreograph/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/choreograph/RECIPES.md",
+            "relPath": "RECIPES.md",
+            "rawPath": "files/skills/choreograph/RECIPES.md",
+            "sha256": "c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf",
+            "bytes": 10079,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/choreograph/RECIPES.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/emil-design-eng/SKILL.md",
+      "rawPath": "files/skills/emil-design-eng/SKILL.md",
+      "sha256": "4227d85116f3aedbfaf59bead116ce21dbb7071d5134551ae8cca5dc2a52c6a8",
+      "bytes": 27918,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/emil-design-eng/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/find-animation-opportunities/SKILL.md",
+      "rawPath": "files/skills/find-animation-opportunities/SKILL.md",
+      "sha256": "ad03701cf21e0400f6f207ba30e4deed5258a77fb5f649e41bded6efdcdad3d4",
+      "bytes": 9948,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/find-animation-opportunities/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/fix-layout-shift/SKILL.md",
+      "rawPath": "files/skills/fix-layout-shift/SKILL.md",
+      "sha256": "b94972d62d55869c9ca6c69bcc24f5f00f5d8bd21051f6f76fab54cf46c39d87",
+      "bytes": 14598,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/fix-layout-shift/CATALOG.md",
+            "relPath": "CATALOG.md",
+            "rawPath": "files/skills/fix-layout-shift/CATALOG.md",
+            "sha256": "f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05",
+            "bytes": 14865,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/CATALOG.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/gestures/SKILL.md",
+      "rawPath": "files/skills/gestures/SKILL.md",
+      "sha256": "7fc38441b4ee9b1cb23c19f57ea879c26c043a247d289979ac91368b1787a6ea",
+      "bytes": 9558,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/gestures/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/improve-animations/SKILL.md",
+      "rawPath": "files/skills/improve-animations/SKILL.md",
+      "sha256": "d85710d9046371d32fe11f7694ddea7f28d3af92bccf50dd0bb13f11626befb4",
+      "bytes": 8778,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/improve-animations/AUDIT.md",
+            "relPath": "AUDIT.md",
+            "rawPath": "files/skills/improve-animations/AUDIT.md",
+            "sha256": "90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524",
+            "bytes": 8062,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/AUDIT.md"
+          },
+          {
+            "path": "skills/improve-animations/PLAN-TEMPLATE.md",
+            "relPath": "PLAN-TEMPLATE.md",
+            "rawPath": "files/skills/improve-animations/PLAN-TEMPLATE.md",
+            "sha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844",
+            "bytes": 2915,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/PLAN-TEMPLATE.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/interrupt-ui/SKILL.md",
+      "rawPath": "files/skills/interrupt-ui/SKILL.md",
+      "sha256": "b59edeb59f36e892500a279f3cc51f5b5ef4ed227ebfc3e63b223ac97eecc906",
+      "bytes": 5103,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/learn-taste/SKILL.md",
+      "rawPath": "files/skills/learn-taste/SKILL.md",
+      "sha256": "adb601981b0b5da94fddff3138d8d3b65ba704a3c6f4a7058ac7c63aab32f1fd",
+      "bytes": 9343,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/learn-taste/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/mobile-native/SKILL.md",
+      "rawPath": "files/skills/mobile-native/SKILL.md",
+      "sha256": "153a52f33f1dbe992404a05139616fb9e1c227fee4e81d5a0513780a5caf0331",
+      "bytes": 16964,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/mobile-native/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/pick-ui-library/SKILL.md",
+      "rawPath": "files/skills/pick-ui-library/SKILL.md",
+      "sha256": "6a563113a951c2b06a2c67065070abab88e5ddc75ee1b44b75dec525c31308fc",
+      "bytes": 4788,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/pick-ui-library/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/prototype/SKILL.md",
+      "rawPath": "files/skills/prototype/SKILL.md",
+      "sha256": "2b70c6a84f7dea0edee9be47987684437ebc7aa7d999c0b889b146318bd549b4",
+      "bytes": 8151,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/prototype/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/prototype/PICKER.md",
+            "relPath": "PICKER.md",
+            "rawPath": "files/skills/prototype/PICKER.md",
+            "sha256": "6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d",
+            "bytes": 7705,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/prototype/PICKER.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/remove-animations/SKILL.md",
+      "rawPath": "files/skills/remove-animations/SKILL.md",
+      "sha256": "92604ae1de1f390253b9ddf8287e761df2408d66b458cae3d7a1ecf7a6816792",
+      "bytes": 11608,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/remove-animations/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/review-animations/SKILL.md",
+      "rawPath": "files/skills/review-animations/SKILL.md",
+      "sha256": "1b883627bc5b1fc7ed0b37dd5277ca37195b678e0474429af91129a179235d2f",
+      "bytes": 8351,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/review-animations/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "skills/review-animations/STANDARDS.md",
+            "relPath": "STANDARDS.md",
+            "rawPath": "files/skills/review-animations/STANDARDS.md",
+            "sha256": "2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e",
+            "bytes": 10347,
+            "executable": false,
+            "fetchedAt": "2026-12-14T15:39:19.267Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/review-animations/STANDARDS.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/write-swift/SKILL.md",
+      "rawPath": "files/skills/write-swift/SKILL.md",
+      "sha256": "92a6b1b66e42e1e9b7c5816d79e48c8fc5636ba25663b5917b0c1abf167f50bf",
+      "bytes": 42742,
+      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/write-swift/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    }
+  ]
+}

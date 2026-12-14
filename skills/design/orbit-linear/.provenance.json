@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/orbit-linear/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/orbit-linear/SKILL.md",
+  "rawSha256": "83397eafb280801c7b122e7723d049ebcff554a17a34d6d9c0bf84c5b6745878",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

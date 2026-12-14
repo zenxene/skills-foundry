@@ -1,0 +1,12 @@
+{
+  "key": "garrytan/gstack:test/fixtures/context-bill/tree-a/alpha/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/test/fixtures/context-bill/tree-a/alpha/SKILL.md",
+  "rawSha256": "62f83cef9ac668b5b148813ae23b015f8df662a4f9fab194968e1c4a7ea01f86",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/CORE.md",
+    "references/OPTIONAL.md",
+    "references/POLICY.md"
+  ]
+}

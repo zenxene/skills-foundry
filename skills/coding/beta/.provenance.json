@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:test/fixtures/context-bill/tree-a/beta/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/test/fixtures/context-bill/tree-a/beta/SKILL.md",
+  "rawSha256": "b7f1b6821ff7d715d9994ae46e521d6128c84544e7f0e3d36b468420aa7a7071",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents.md"
+  ]
+}

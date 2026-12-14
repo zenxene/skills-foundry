@@ -1,0 +1,16 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/create-external-bot-integration/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-external-bot-integration/SKILL.md",
+  "rawSha256": "44398cb3094e1c65961b5e60a735556c73213e2fd14dfb628b9b4bbefd2223bf",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "references/conformance-tests.md",
+    "references/dot-case-study.md",
+    "references/onboarding-and-prompts.md",
+    "references/release-contract.md",
+    "references/runner-architecture.md",
+    "references/troubleshooting-and-deployment.md"
+  ]
+}

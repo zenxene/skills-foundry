@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/create-connector/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-connector/SKILL.md",
+  "rawSha256": "8e3cf0b07d157662d222811019fe01aad8b7a80c055d34f7fdec1f8e611d5e96",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "brief-template.md"
+  ]
+}

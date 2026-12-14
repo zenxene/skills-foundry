@@ -1,0 +1,14 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/create-verification-skill/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-verification-skill/SKILL.md",
+  "rawSha256": "2a75a1161013d7ddc4abf1d3851f5d4b642343a51b012a4bacf52b9bd9d23ee8",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "agents/openai.yaml",
+    "NOTICE.md",
+    "references/feature-map-example/create-note.md",
+    "references/feature-map-example/README.md",
+    "references/feature-map-example/search.md"
+  ]
+}

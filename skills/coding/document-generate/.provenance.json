@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:document-generate/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/document-generate/SKILL.md",
+  "rawSha256": "a68f53a4ca7d259df71ccf1e21fc83f7c0f174bfd7d22875be67437978b5f25a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

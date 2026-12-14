@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:sync-gbrain/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/sync-gbrain/SKILL.md",
+  "rawSha256": "c5feaf5cec26d6736926214e6af430406e51c893d8d0a903e9845b79012aa77e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

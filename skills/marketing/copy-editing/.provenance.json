@@ -1,0 +1,13 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/copy-editing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/copy-editing/SKILL.md",
+  "rawSha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/checklist.md",
+    "references/content-refresh.md",
+    "references/plain-english-alternatives.md"
+  ]
+}

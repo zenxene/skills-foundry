@@ -1,0 +1,13 @@
+{
+  "key": "nexu-io/open-design:design-templates/html-ppt-zhangzara-pink-script/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/html-ppt-zhangzara-pink-script/SKILL.md",
+  "rawSha256": "165ea300d566a2deb9a1703c0fa25c9c91b960cabb5c978e56d37cbb12d031e3",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/deck-stage.js",
+    "example.html",
+    "LICENSE",
+    "template.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/email-marketing/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/email-marketing/SKILL.md",
+  "rawSha256": "197f084a1b73858c14f9bea683000209a880b13956c00d54eb5323b52d36c695",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

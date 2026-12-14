@@ -1,0 +1,22 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/ad-creative/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/ad-creative/SKILL.md",
+  "rawSha256": "2225a25c17ed564b1563e22f491d90e6d211e2bca7699bfb710918e3dbf48d14",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "assets/creative-review-template.html",
+    "evals/evals.json",
+    "references/awareness-headlines.md",
+    "references/creative-review-page.md",
+    "references/creative-roadmap.md",
+    "references/generative-tools.md",
+    "references/hook-system.md",
+    "references/imessage-video-ads.md",
+    "references/meta-creative-formats.md",
+    "references/motion-video-ads.md",
+    "references/platform-specs.md",
+    "references/short-form-video-specs.md",
+    "references/static-ad-templates.md"
+  ]
+}

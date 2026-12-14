@@ -1,0 +1,13 @@
+{
+  "key": "garrytan/gstack:context-restore/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/context-restore/SKILL.md",
+  "rawSha256": "4c52eb87a4b3cb21b9b773b52d0b97bf1ee6c38530679f9c14a5aa85060f5f5a",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/manifest.json",
+    "sections/transcripts.md",
+    "sections/transcripts.md.tmpl",
+    "SKILL.md.tmpl"
+  ]
+}

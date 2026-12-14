@@ -1,0 +1,14 @@
+{
+  "key": "obra/superpowers:skills/systematic-debugging/SKILL.md",
+  "rawPath": "raw/obra__superpowers/files/skills/systematic-debugging/SKILL.md",
+  "rawSha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "condition-based-waiting-example.ts",
+    "condition-based-waiting.md",
+    "defense-in-depth.md",
+    "find-polluter.sh",
+    "root-cause-tracing.md"
+  ]
+}

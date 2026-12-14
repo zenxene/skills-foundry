@@ -1,0 +1,15 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/aso/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/aso/SKILL.md",
+  "rawSha256": "6ac626df25669b4072244e067c197eda372635d6352e6206809bc5b135e28a15",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/apple-specs.md",
+    "references/benchmarks.md",
+    "references/google-play-specs.md",
+    "references/report-template.md",
+    "references/scoring-criteria.md"
+  ]
+}

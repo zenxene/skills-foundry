@@ -1,0 +1,14 @@
+{
+  "key": "coreyhaines31/marketingskills:skills/influencer-marketing/SKILL.md",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/influencer-marketing/SKILL.md",
+  "rawSha256": "367e9ee7a88ca9280206858e76d795dc89eaea2a2ddaa6786ece8a089c11e4e5",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/newsletter-sponsorships.md",
+    "references/paid-ads-creator-program.md",
+    "references/telegram-channels.md",
+    "references/ugc-creator-program.md"
+  ]
+}

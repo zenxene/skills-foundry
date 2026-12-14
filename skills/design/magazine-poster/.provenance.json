@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/magazine-poster/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/magazine-poster/SKILL.md",
+  "rawSha256": "3aec85e228ca828d4cda8b2a9b39ff7a32a84dd4614396eb5d88ca57401c79eb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}

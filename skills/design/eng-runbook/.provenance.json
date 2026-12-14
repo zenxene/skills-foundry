@@ -1,0 +1,10 @@
+{
+  "key": "nexu-io/open-design:design-templates/eng-runbook/SKILL.md",
+  "rawPath": "raw/nexu-io__open-design/files/design-templates/eng-runbook/SKILL.md",
+  "rawSha256": "ace1c36dfa92f153c1c7ec89b0f086877094e9b5973d2c4c9e474286c6f95f8b",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "example.html"
+  ]
+}
