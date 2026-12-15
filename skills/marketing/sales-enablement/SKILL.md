@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md"
 source_path: "skills/sales-enablement/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "7838eddbccf1daa1514a0507c0523399b6d1f95f8634c708fc53d84a4e9e9b2f"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","low:external-request"]
 ---
@@ -61,7 +61,7 @@ Tailor to persona, deal stage, and use case. A deck for a CTO should look differ
 Reps need information in 3 seconds, not 30. Use bold headers, short bullets, and visual hierarchy. If a rep can't find the answer mid-call, the doc has failed.
 
 ### Tie Back to Business Outcomes
-Every claim connects to revenue, efficiency, or risk reduction. Features mean nothing without the "so what." Replace "AI-powered analytics" with "cut reporting time by 80%."
+Every claim connects to revenue, efficiency, or risk reduction. Features mean nothing without the "so what." Replace "AI-powered analytics" with "cut reporting time by `[verified % from customer study or telemetry]`" — and if no verified metric exists, state the concrete workflow outcome instead of inventing a stat (per **Claims Reps Can Defend**, **Live Deal Objection**, and the [FTC Policy Statement Regarding Advertising Substantiation](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation)).
 
 ### Claims Reps Can Defend
 Reps repeat what you write to buyers who can check it. Anything a buyer can disprove in a minute costs more than it gains.

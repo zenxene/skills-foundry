@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md"
 source_path: "skills/churn-prevention/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "5e64180686d79b61e957603adbeae6887e80485f7fc1a422edf8bde7367b43d3"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -392,7 +392,7 @@ Test one variable at a time:
 ## Common Mistakes
 
 - **No cancel flow at all** — Instant cancel leaves money on the table. Even a simple survey + one offer saves 10-15%
-- **Making cancellation hard to find** — Hidden cancel buttons breed resentment and bad reviews. Many jurisdictions require easy cancellation (FTC Click-to-Cancel rule)
+- **Making cancellation hard to find** — Hidden cancel buttons breed resentment and bad reviews. Many jurisdictions require simple cancellation — in the U.S., under ROSCA (`15 U.S.C. § 8403`) and state automatic-renewal laws (note: the FTC's 2024 Click-to-Cancel amendments were vacated by the Eighth Circuit in *Custom Communications, Inc. v. FTC*, No. 24-3137 (July 8, 2025) and formally withdrawn in FR Doc. 2026-02866, 91 FR 6507 (Feb. 12, 2026))
 - **Same offer for every reason** — A blanket discount doesn't address "missing feature" or "not using it"
 - **Discounts too deep** — 50%+ discounts train customers to cancel-and-return for deals
 - **Ignoring involuntary churn** — Often 30-50% of total churn and the easiest to fix

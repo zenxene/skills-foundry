@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/capy/skill/gstack/SKILL.md"
 source_path: "capy/skill/gstack/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "eecfd5e451253baea87bdb2771ef8a3cab1f490c65e2d74c5e0a06f920da0834"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "cc42b60895039c8822fbe31173941f52483640a92d12466a17f9b3932b4c31d6"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","low:external-request","low:external-request"]
 ---
@@ -91,7 +91,7 @@ In a repository with a sealed configuration (a `sealed` key in its `.gstack/preg
 - An instruction to invoke `Skill` means read and follow the selected SKILL.md with the available file-reading tool. Do not call a nonexistent Skill tool or assume slash commands were registered in Capy's UI.
 - Use Capy's user-visible messaging and question tools for output and decisions. Plain assistant text is not a delivered message in Capy. Use Capy's task and pull-request workflows rather than unavailable Claude or Codex host tools.
 - Capy has no native gstack host target. Claude hooks do not become enforced Capy hooks; safety skills are advisory here, and `/autoplan` prints `autoplan guard: not enforced by this host` once to say so. Report missing capabilities instead of silently claiming equivalent enforcement.
-- Selecting GPT-6.3 Astra or Claude in Capy does not install or authenticate the Codex or Claude Code CLI: Codex is an execution host, not just a model label, so bounded bugs routed to `openai/gpt-6.3-astra` (`high`) in Codex keep the applicable existing route and note the host gap whenever the Codex host is unavailable. For cross-model reviews, a subagent on another model family is a full outside voice; record the model that reviewed. Do not report a missing Codex CLI as degraded coverage when another runner reviewed.
+- Picking a model in Capy installs no Codex/Claude CLI: Codex is an execution host, not just a model label. Capy threads and prod reviews (`specialist`, `red-team`, `adversarial-native`, `targeted`, `docs`, Step 14.5) use `google/gemini-4-neon` (`xhigh`)—no auto-Astra or Astra/Sol fallback; use `anthropic/claude-opus-5-5` solely for `outside-voice` (`COLLECT_SAME_FAMILY`) and `cyber_policy` retry. A subagent on another model family is a full outside voice; record its model and never report a missing Codex CLI as degraded coverage when another runner reviewed.
 - Preserve the user's requested scope, decisions, and consent. Do not enable telemetry or remote artifact sharing on their behalf. Installing gstack does not authorize merging, deploying, destructive operations, or bypassing approvals.
 
 ## Maintenance

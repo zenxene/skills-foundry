@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md"
 source_path: ".agents/skills/paperclip-records/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "812121ca8221eb7d8aa54d3835c1e2802507cc84c1dc9a1a439e2df1ff3ec857"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "138290a87342e035bc79c670a874d37a907c79c0caec0e8cebe63acf8dbf4579"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -17,7 +17,8 @@ Use Paperclip's **built-in Record Database agent tools** to store, query, link, 
 
 - **Terminology:** A **Record Database** is a company-scoped structured business tracker organized at a slash-path like `aeo/queries` or `marketing/campaigns` — **not** Paperclip's underlying PostgreSQL database.
 - **Always available to agents:** All built-in Record Database tools work even when the experimental human Web UI toggle (`enableRecords`) is off.
-- **Designing a new workflow model with a human?** Load the sibling **`paperclip-model-records-interview`** skill first. Use *this* skill for technical execution and unattended jobs.
+- **Designing a new workflow model with a human?** Load the sibling **`paperclip-model-records-interview`** skill first.
+- **Coordinating requirements, reviews, gates, event-driven routines, or task frontiers across records?** Load the sibling **`paperclip-workflow-coordination`** skill (`upsert_requirement`, `set_record_requirements`, `inspect_work_frontier`, `create_coordinated_tasks`). Use *this* skill for Record Database CRUD, schema evolution, queries, and media attachments.
 
 ---
 

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md"
 source_path: "scrape/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "ea9c74014753ff9ffd2193509700ef5d31cd72c096a8c11e6df474ae1258f069"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "49b4e0c8edf40a0b43de6685117a20ca40c9f39648f57274a57f278d641e4e06"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -130,7 +130,7 @@ Every `aside repl` script in this skill maps onto `$B` commands. State persists 
 | `CONSOLE_ERRORS=` (the console hook) | `$B console --errors` (active tab + uncaught pageerrors since pass-start `$B console --clear`) |
 | `pg.screenshot()` + `saveArtifact` | `$B screenshot <path>` (already on disk) |
 | `annotatedScreenshot(pg)` | `$B snapshot -i -a -o <path>` |
-| the responsive loop (`Emulation.setDeviceMetricsOverride`) | `$B responsive <prefix>` |
+| the responsive loop (`pg.setViewportSize`) | `$B responsive <prefix>` |
 | the links script (`LINK <status> <url>`) | `$B links` (`text → href`, no status); for statuses run the HEAD-fetch loop via `$B js` |
 | `document.body.innerText` (`TEXT_START`/`TEXT_END`) | `$B text` |
 | `NAV=` / `RESOURCES=` | `$B perf` (+ `$B js "<expr>"` for resources) |
@@ -210,15 +210,17 @@ Look — one script that shows you the page's structure:
 
 ```bash
 aside repl '
-const HOOK = `(() => { window.__gstackErrs = window.__gstackErrs || []; const oe = console.error; console.error = (...a) => { window.__gstackErrs.push(a.map(String).join(" ")); oe.apply(console, a); }; window.addEventListener("error", e => window.__gstackErrs.push("uncaught: " + e.message)); })()`;
+const HOOK = () => { if (window.__gstackHooked) return; window.__gstackHooked = true; window.__gstackErrs = window.__gstackErrs || []; window.addEventListener("error", e => window.__gstackErrs.push("uncaught: " + (e.message || String(e.error)))); window.addEventListener("unhandledrejection", e => window.__gstackErrs.push("unhandledrejection: " + (e.reason && e.reason.message || e.reason))); };
 const pg = await openTab("about:blank");
-await pg._sendToTarget("Page.addScriptToEvaluateOnNewDocument", { source: HOOK });
-await pg.goto("<url>");
+await pg.goto("<url>", { waitUntil: "commit" });                 // Aside keeps raw CDP private: hook in at commit, then wait for load
+await pg.evaluate(HOOK).catch(() => {});
+await pg.waitForLoadState("load");
+await pg.evaluate(HOOK);
 const s = await snapshot(pg, { interactive: true });
 console.log(s.tree);
 console.log("TEXT_START"); console.log((await pg.evaluate(() => document.body.innerText)).slice(0, 20000)); console.log("TEXT_END");
 console.log("URL=" + pg.url());
-console.log("CONSOLE_ERRORS=" + JSON.stringify(await pg.evaluate(() => window.__gstackErrs)));
+console.log("CONSOLE_ERRORS=" + JSON.stringify((await pg.console.logs()).filter(l => l.level === "error").map(l => l.message).concat(await pg.evaluate(() => window.__gstackErrs || []))));
 await closeTab(pg);
 console.log("GSTACK_STEP_OK");
 '

@@ -2,8 +2,8 @@
   "fullName": "coreyhaines31/marketingskills",
   "htmlUrl": "https://github.com/coreyhaines31/marketingskills",
   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-  "stars": 66268,
-  "forks": 9884,
+  "stars": 66514,
+  "forks": 9940,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -26,7 +26,7 @@
     "seo",
     "skill-md"
   ],
-  "score": 83.4,
+  "score": 84.3,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-14T15:39:19.267Z",
+  "lastCollectedAt": "2026-12-15T20:20:23.818Z",
   "skills": [
     {
       "path": "skills/ab-testing/SKILL.md",
@@ -420,11 +420,12 @@
     },
     {
       "path": "skills/ai-seo/SKILL.md",
-      "rawPath": "files/skills/ai-seo/SKILL.md",
-      "sha256": "7349f8b38c0b49b10e104b215b08c257ab225ca45c144feb8da6bb9ccb57961c",
-      "bytes": 34688,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/ai-seo/SKILL.d17536c27724.md",
+      "sha256": "d17536c27724cfbd3c945c0e133bd5cbe6f1740f998dcaac5c66db55a4ea1862",
+      "bytes": 35287,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
+      "previousSha256": "7349f8b38c0b49b10e104b215b08c257ab225ca45c144feb8da6bb9ccb57961c",
       "bundle": {
         "files": [
           {
@@ -490,22 +491,24 @@
           {
             "path": "skills/ai-seo/references/content-patterns.md",
             "relPath": "references/content-patterns.md",
-            "rawPath": "files/skills/ai-seo/references/content-patterns.md",
-            "sha256": "07ac95563bf96fdefc2dc0513908c8cf0241dfbf4d90ce61f9b4fbe8ed628d65",
-            "bytes": 13220,
+            "rawPath": "files/skills/ai-seo/references/content-patterns.29b02223d199.md",
+            "sha256": "29b02223d199f793ee6a9e6d992f696925e831e495e2f868acfb4e6d8655d19c",
+            "bytes": 13194,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/content-patterns.md"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/content-patterns.md",
+            "previousSha256": "07ac95563bf96fdefc2dc0513908c8cf0241dfbf4d90ce61f9b4fbe8ed628d65"
           },
           {
             "path": "skills/ai-seo/references/content-types.md",
             "relPath": "references/content-types.md",
-            "rawPath": "files/skills/ai-seo/references/content-types.md",
-            "sha256": "2323104990cb3057f3ce135c2b7bac71e5369992d5aeb24cec009c8f6d841d0b",
-            "bytes": 3558,
+            "rawPath": "files/skills/ai-seo/references/content-types.a157654be611.md",
+            "sha256": "a157654be611dedd30fb500167e879462ff80e49f1615cffa6967195003db05b",
+            "bytes": 3669,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/content-types.md"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/content-types.md",
+            "previousSha256": "2323104990cb3057f3ce135c2b7bac71e5369992d5aeb24cec009c8f6d841d0b"
           },
           {
             "path": "skills/ai-seo/references/fact-consistency.md",
@@ -530,12 +533,13 @@
           {
             "path": "skills/ai-seo/references/how-ai-search-works.md",
             "relPath": "references/how-ai-search-works.md",
-            "rawPath": "files/skills/ai-seo/references/how-ai-search-works.md",
-            "sha256": "9880ba4ba9c8ab28f76f6084327d3662bf79950f11414f1e05edf72b41780138",
-            "bytes": 6356,
+            "rawPath": "files/skills/ai-seo/references/how-ai-search-works.7674fec32747.md",
+            "sha256": "7674fec327479c6e1130408f7306912303d0f08849cf549591ad0366518ce9e4",
+            "bytes": 6366,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/how-ai-search-works.md"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/how-ai-search-works.md",
+            "previousSha256": "9880ba4ba9c8ab28f76f6084327d3662bf79950f11414f1e05edf72b41780138"
           },
           {
             "path": "skills/ai-seo/references/linkedin-ai-citations.md",
@@ -560,22 +564,24 @@
           {
             "path": "skills/ai-seo/references/okf.md",
             "relPath": "references/okf.md",
-            "rawPath": "files/skills/ai-seo/references/okf.md",
-            "sha256": "ac3e7a99e2cba4a6b3cdd9d898b98dbf3fea466c8a04578486472988b3857381",
-            "bytes": 6342,
+            "rawPath": "files/skills/ai-seo/references/okf.b458c804cd49.md",
+            "sha256": "b458c804cd495ed6cd58f5f7d53e16a406d842340bb6bfbb1f91a943e1f8010b",
+            "bytes": 6347,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/okf.md"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/okf.md",
+            "previousSha256": "ac3e7a99e2cba4a6b3cdd9d898b98dbf3fea466c8a04578486472988b3857381"
           },
           {
             "path": "skills/ai-seo/references/platform-ranking-factors.md",
             "relPath": "references/platform-ranking-factors.md",
-            "rawPath": "files/skills/ai-seo/references/platform-ranking-factors.md",
-            "sha256": "1dcde87bc9aa790cc91ef6f85634b94c3969d19e357e204d549a6875cb212d9e",
-            "bytes": 19101,
+            "rawPath": "files/skills/ai-seo/references/platform-ranking-factors.de20fe89ae7a.md",
+            "sha256": "de20fe89ae7a5def26ff644f061823870468eadc5ceae186f7cd747611dd82ef",
+            "bytes": 19478,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/platform-ranking-factors.md"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/references/platform-ranking-factors.md",
+            "previousSha256": "1dcde87bc9aa790cc91ef6f85634b94c3969d19e357e204d549a6875cb212d9e"
           },
           {
             "path": "skills/ai-seo/references/positioning-and-consensus.md",
@@ -822,11 +828,12 @@
     },
     {
       "path": "skills/churn-prevention/SKILL.md",
-      "rawPath": "files/skills/churn-prevention/SKILL.md",
-      "sha256": "5e64180686d79b61e957603adbeae6887e80485f7fc1a422edf8bde7367b43d3",
-      "bytes": 20225,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/churn-prevention/SKILL.e25f568aaa0c.md",
+      "sha256": "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02",
+      "bytes": 20510,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md",
+      "previousSha256": "5e64180686d79b61e957603adbeae6887e80485f7fc1a422edf8bde7367b43d3",
       "bundle": {
         "files": [
           {
@@ -842,12 +849,13 @@
           {
             "path": "skills/churn-prevention/references/cancel-flow-patterns.md",
             "relPath": "references/cancel-flow-patterns.md",
-            "rawPath": "files/skills/churn-prevention/references/cancel-flow-patterns.md",
-            "sha256": "d64b9282b956da6831ec97a1fffda5841c5c43a71721b512b66b04bde104c139",
-            "bytes": 10650,
+            "rawPath": "files/skills/churn-prevention/references/cancel-flow-patterns.4a69de9a8b98.md",
+            "sha256": "4a69de9a8b989d830948b09eafdc220da9d7ccc09a869707b2bffb2093dae4d9",
+            "bytes": 11139,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/references/cancel-flow-patterns.md"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/references/cancel-flow-patterns.md",
+            "previousSha256": "d64b9282b956da6831ec97a1fffda5841c5c43a71721b512b66b04bde104c139"
           },
           {
             "path": "skills/churn-prevention/references/dunning-playbook.md",
@@ -1127,11 +1135,12 @@
     },
     {
       "path": "skills/competitors/SKILL.md",
-      "rawPath": "files/skills/competitors/SKILL.md",
-      "sha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
-      "bytes": 11511,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/competitors/SKILL.4dcb8ae5cf61.md",
+      "sha256": "4dcb8ae5cf614d26c6c47746260d92b06e53a22266202791def619b8b4c9c9c1",
+      "bytes": 12025,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitors/SKILL.md",
+      "previousSha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
       "bundle": {
         "files": [
           {
@@ -1966,11 +1975,12 @@
     },
     {
       "path": "skills/copy-editing/SKILL.md",
-      "rawPath": "files/skills/copy-editing/SKILL.md",
-      "sha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
-      "bytes": 17963,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/copy-editing/SKILL.253b06371fc4.md",
+      "sha256": "253b06371fc4d910c9aded8cece9289543cb1819840a346fb4a7ac56f6b814ee",
+      "bytes": 18617,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+      "previousSha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
       "bundle": {
         "files": [
           {
@@ -2178,22 +2188,24 @@
     },
     {
       "path": "skills/directory-submissions/SKILL.md",
-      "rawPath": "files/skills/directory-submissions/SKILL.md",
-      "sha256": "26cb37afb649364deb0a128057d9cd14df82954bddb8c269bdcc54796b748ae7",
-      "bytes": 32147,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/directory-submissions/SKILL.a2da66c7c686.md",
+      "sha256": "a2da66c7c686f85499250476424286cc6c2c4b6c849683feb463181f97825ba8",
+      "bytes": 32596,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/directory-submissions/SKILL.md",
+      "previousSha256": "26cb37afb649364deb0a128057d9cd14df82954bddb8c269bdcc54796b748ae7",
       "bundle": {
         "files": [
           {
             "path": "skills/directory-submissions/evals/evals.json",
             "relPath": "evals/evals.json",
-            "rawPath": "files/skills/directory-submissions/evals/evals.json",
-            "sha256": "a8ea17c0d823f945438ab70d9d5c2522b8a4eae77ddc80b4086ba371301325cb",
-            "bytes": 12454,
+            "rawPath": "files/skills/directory-submissions/evals/evals.cef12d33fa25.json",
+            "sha256": "cef12d33fa253a4f3ab15461355b9f4b3732d40ea1c5855a2e7ad580fbab9d27",
+            "bytes": 12464,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/directory-submissions/evals/evals.json"
+            "fetchedAt": "2026-12-15T20:20:23.818Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/directory-submissions/evals/evals.json",
+            "previousSha256": "a8ea17c0d823f945438ab70d9d5c2522b8a4eae77ddc80b4086ba371301325cb"
           },
           {
             "path": "skills/directory-submissions/references/agent-registry-files.md",
@@ -2314,11 +2326,12 @@
     },
     {
       "path": "skills/events/SKILL.md",
-      "rawPath": "files/skills/events/SKILL.md",
-      "sha256": "70db2c153d354d472370b2b12b8840806aab7ad1ac238bb3c8130457f3c8fdde",
-      "bytes": 12423,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/events/SKILL.b6daf4b0705a.md",
+      "sha256": "b6daf4b0705a8f296a1d514215a458e731a83d5d3ef9688657ddc53d6755f0ba",
+      "bytes": 12716,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/events/SKILL.md",
+      "previousSha256": "70db2c153d354d472370b2b12b8840806aab7ad1ac238bb3c8130457f3c8fdde",
       "bundle": {
         "files": [
           {
@@ -4416,11 +4429,12 @@
     },
     {
       "path": "skills/sales-enablement/SKILL.md",
-      "rawPath": "files/skills/sales-enablement/SKILL.md",
-      "sha256": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
-      "bytes": 20947,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/sales-enablement/SKILL.7838eddbccf1.md",
+      "sha256": "7838eddbccf1daa1514a0507c0523399b6d1f95f8634c708fc53d84a4e9e9b2f",
+      "bytes": 21320,
+      "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md",
+      "previousSha256": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
       "bundle": {
         "files": [
           {

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-taste/SKILL.md"
 source_path: "design-taste/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "ba528ce8f0a07ce31c8586e2235966e01566d71940596db13b59cd4c59be188b"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "a8f10104a0f814bca700f1a6d33873d5738bcc067652fdbf213c465db03b0680"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -70,7 +70,7 @@ _TASTE_DIR=$(mktemp -d "$GSTACK_STATE_ROOT/projects/$SLUG/design-taste-XXXXXX")
 echo "TASTE_DIR=$_TASTE_DIR"
 ```
 
-**Live URL** (`--engine aside` when ready and confirmed, else `--engine browse --browse-bin "$B"`):
+**Live URL** (`--engine aside` when ready and confirmed, else `--engine browse --browse-bin "$B"`; phone slices resize the CSS viewport without `mobile: true` emulation — use `$B device` for phone/touch emulation):
 
 ```bash
 bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-design-measure.ts site "<url>" "<outdir>" --engine aside

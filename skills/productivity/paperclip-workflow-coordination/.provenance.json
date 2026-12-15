@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/paperclip-workflow-coordination/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-workflow-coordination/SKILL.md",
+  "rawSha256": "c598e3660153c5197a1a10fc1ff054b53af5c4cd82d2d36ca070a95b9b14fb39",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

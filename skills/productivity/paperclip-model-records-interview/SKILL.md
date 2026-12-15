@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-model-records-interview/SKILL.md"
 source_path: ".agents/skills/paperclip-model-records-interview/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "60ed012c5dd6c2ff075f1ddcf5c71ea26761a7612a05d8188dfe1d217371b103"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "800ba4ac85f45d6bf5d626bcc9a3299db1d6e23b734fe531f12af1bf100c17b9"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","low:external-request"]
 ---
@@ -123,8 +123,9 @@ Once the user confirms, provision backstage using the built-in Record Database t
 
 ### Step 5 — Anchor Downstream Workflows (When Part of a Responsibility)
 
-- For a single workflow, each database's `instructions` field guides future agents automatically whenever they call `get_record_database`.
-- When a multi-database model backs an ongoing **responsibility** with several skills and scheduled routines, offer to capture the agreed object hierarchy, status rules, and approval gates in a lightweight `<domain>-data-model` company skill (`create_skill` / `update_skill`) so every routine shares one vocabulary.
+- For a single tracker workflow, each database's `instructions` field guides future agents automatically whenever they call `get_record_database`.
+- When trackers back an ongoing **Responsibility** (with Standards, Inbox review checkpoints, skills, routines, and optional evaluations), hand off seamlessly to **`paperclip-build-responsibility-interview`** to interview the user with humility in plain business language before wiring backstage requirements and routines via **`paperclip-workflow-coordination`**.
+- When several skills share a multi-database domain vocabulary, offer to capture the agreed object hierarchy and conventions in a lightweight `<domain>-data-model` company skill.
 
 ---
 

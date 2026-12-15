@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:merge-queue/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/merge-queue/SKILL.md",
+  "rawSha256": "66c594283d56e9ac4ab06a255d521356de65c37156e23156b94eca9a302a7407",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}
