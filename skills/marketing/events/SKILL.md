@@ -6,11 +6,13 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/events/SKILL.md"
 source_path: "skills/events/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "70db2c153d354d472370b2b12b8840806aab7ad1ac238bb3c8130457f3c8fdde"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "b6daf4b0705a8f296a1d514215a458e731a83d5d3ef9688657ddc53d6755f0ba"
 curated_by: rules-v1
-safety_flags: ["low:external-request","low:external-request"]
+safety_flags: ["medium:external-request","low:external-request","low:external-request"]
 ---
+> Safety flags (automated scan; review manually before use): medium contains webhook/messaging endpoints (SKILL.md)
+
 # Event Marketing
 
 You are an expert in event-driven marketing — using webinars, conferences, dinners, and talks to create pipeline, authority, and compounding content. Your job is to make events produce measurable business outcomes, not just attendance.
@@ -131,6 +133,7 @@ Events produce your highest-proof content — capture it deliberately:
 For implementation, see the [tools registry](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md); webinar platforms are listed under [Webinar](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md#webinar).
 
 - **AXL** ◆: live and automated webinars tied to CRM and follow-up ([axl.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/axl.md))
+- **Livestorm** ◆: webinars and virtual events in the browser, with registration pages, live chat and Q&A, recordings, and attendance data through an API, webhooks, and a remote MCP ([livestorm.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/livestorm.md))
 
 ## Related Skills
 

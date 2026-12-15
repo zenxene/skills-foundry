@@ -1,7 +1,7 @@
 {
   "key": "paperclipai/paperclip:.agents/skills/paperclip-model-records-interview/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-model-records-interview/SKILL.md",
-  "rawSha256": "60ed012c5dd6c2ff075f1ddcf5c71ea26761a7612a05d8188dfe1d217371b103",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-model-records-interview/SKILL.800ba4ac85f4.md",
+  "rawSha256": "800ba4ac85f45d6bf5d626bcc9a3299db1d6e23b734fe531f12af1bf100c17b9",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",

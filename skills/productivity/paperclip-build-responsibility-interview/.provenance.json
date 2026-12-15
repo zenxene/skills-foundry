@@ -1,0 +1,10 @@
+{
+  "key": "paperclipai/paperclip:.agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/paperclip-build-responsibility-interview/SKILL.md",
+  "rawSha256": "a321f697c29e16376c54b247507e7167fbedc062017a9640e87eb8e3ccfcc6aa",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/responsibility-archetypes.md"
+  ]
+}

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-review/SKILL.md"
 source_path: "qm/sandbox/skills/gstack-review/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "561702f1d8582a8d7c600dc31ae2c9c505ae1d1c2a3f062b30ebb84b02a72e3b"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "7c4a88825027f62e38deba5dd8aefcd37983cebf644588661f8398eefd0b2d09"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -122,7 +122,7 @@ handling code you rely on, and name the test file and method for coverage claims
 Verify claims or flag them as unknown; "this looks fine" is not evidence.
 
 ## Important Rules
-Verify `path:line`; `NO FINDINGS` > false blockers; no commit/push/PR.
+Verify `path:line`;report traced bugs(`NO FINDINGS` iff clean,no nits);no commit/push/PR.
 
 ---
 

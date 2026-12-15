@@ -6,10 +6,10 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md"
 source_path: "skills/copy-editing/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "253b06371fc4d910c9aded8cece9289543cb1819840a346fb4a7ac56f6b814ee"
 curated_by: rules-v1
-safety_flags: ["low:external-request"]
+safety_flags: ["low:external-request","low:external-request"]
 ---
 # Copy Editing
 
@@ -104,7 +104,7 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 
 ❌ "Our platform uses AI-powered analytics"
 *So what?*
-✅ "Our AI-powered analytics surface insights you'd miss manually, so you can make better decisions in half the time"
+✅ "Our AI-powered analytics surface insights you'd miss manually, so you can make better decisions in `[NEED: verified time savings from customer data]`"
 
 **Common So What failures:**
 - Feature lists without benefit connections
@@ -167,15 +167,15 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 - Round numbers that feel made up
 - Missing details that would make it real
 
-**Specificity upgrades:**
+**Specificity upgrades (replace only with verified numbers — never invent a metric; see the [FTC Policy Statement Regarding Advertising Substantiation](https://www.ftc.gov/legal-library/browse/ftc-policy-statement-regarding-advertising-substantiation)):**
 
-| Vague | Specific |
-|-------|----------|
-| Save time | Save 4 hours every week |
-| Many customers | 2,847 teams |
-| Fast results | Results in 14 days |
-| Improve your workflow | Cut your reporting time in half |
-| Great support | Response within 2 hours |
+| Vague | Specific (with required source) |
+|-------|---------------------------------|
+| Save time | Save `[NEED: verified hours/week from customer study or telemetry]` |
+| Many customers | `[NEED: verified active customer count from CRM/billing]` teams |
+| Fast results | Results in `[NEED: verified median time-to-value from onboarding data]` |
+| Improve your workflow | Cut reporting time by `[NEED: verified % from benchmark or case study]` |
+| Great support | Response within `[NEED: verified SLA or median first-response time]` |
 
 **Common specificity issues:**
 - Adjectives doing the work nouns should do
@@ -186,8 +186,8 @@ For every statement, ask "Okay, so what?" If the copy doesn't answer that questi
 **Process:**
 1. Highlight vague words and phrases
 2. Ask "Can this be more specific?"
-3. Add numbers, timeframes, or examples
-4. Remove content that can't be made specific (it's probably filler)
+3. Replace with verified numbers, timeframes, or examples — if the fact isn't available, mark `[NEED: ...]` instead of inventing one
+4. Remove content that can't be backed or made concrete (it's probably filler)
 
 **After this sweep:** Return to Prove It, So What, Voice and Tone, then Clarity.
 

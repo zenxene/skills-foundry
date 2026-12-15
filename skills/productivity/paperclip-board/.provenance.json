@@ -1,7 +1,7 @@
 {
   "key": "paperclipai/paperclip:skills/paperclip-board/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-board/SKILL.md",
-  "rawSha256": "d58c369091e54e266528c20ade62778f6562b9ed0e1a6fc0c3f50e5fec53c13f",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-board/SKILL.8cffbd5bfa55.md",
+  "rawSha256": "8cffbd5bfa55505f86391e295dc98491f8bc34f268d605be8855ff568cc0bde0",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md"

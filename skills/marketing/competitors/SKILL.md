@@ -6,10 +6,10 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitors/SKILL.md"
 source_path: "skills/competitors/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "4dcb8ae5cf614d26c6c47746260d92b06e53a22266202791def619b8b4c9c9c1"
 curated_by: rules-v1
-safety_flags: []
+safety_flags: ["low:external-request"]
 ---
 # Competitor & Alternative Pages
 
@@ -255,7 +255,7 @@ Apply the Evidence Discipline rules above to every claim, including those in int
 - Create hub page linking to all competitor content
 
 ### Schema Markup
-Consider FAQ schema for common questions like "What is the best alternative to [Competitor]?"
+Check the **schema** skill's Google feature-support guidance before adding structured data. Google stopped showing FAQ rich results on May 7, 2026 (see Google's [documentation updates](https://developers.google.com/search/updates)) and states that ["Structured data isn't required for generative AI search"](https://developers.google.com/search/docs/appearance/ai-features). Keep visible Q&A sections for readers, and focus structured data on supported types that match visible page content (such as `Product`, `SoftwareApplication`, `BreadcrumbList`, or `Organization`).
 
 ---
 
@@ -289,7 +289,7 @@ Claims checked per asset, status counts (current / changed / unverifiable / over
 - **programmatic-seo**: For building competitor pages at scale
 - **copywriting**: For writing compelling comparison copy
 - **seo-audit**: For optimizing competitor pages
-- **schema**: For FAQ and comparison schema
+- **schema**: For supported structured data and Google feature-support guidance
 - **sales-enablement**: For battle cards and internal sales collateral, decks, and objection docs
 
 ---

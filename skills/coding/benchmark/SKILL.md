@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md"
 source_path: "benchmark/SKILL.md"
-collected_at: "2026-12-12T10:24:42.852Z"
-raw_sha256: "d74b606a89497e79de383a3377019b74c6ac8b862bb5e52f18b4fd5d3f7b8442"
+collected_at: "2026-12-15T20:20:23.818Z"
+raw_sha256: "9045a5495aeff9408aefaff5e763f977ea903e6075e89adea34fb2fe97382717"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request"]
 ---
@@ -130,7 +130,7 @@ Every `aside repl` script in this skill maps onto `$B` commands. State persists 
 | `CONSOLE_ERRORS=` (the console hook) | `$B console --errors` (active tab + uncaught pageerrors since pass-start `$B console --clear`) |
 | `pg.screenshot()` + `saveArtifact` | `$B screenshot <path>` (already on disk) |
 | `annotatedScreenshot(pg)` | `$B snapshot -i -a -o <path>` |
-| the responsive loop (`Emulation.setDeviceMetricsOverride`) | `$B responsive <prefix>` |
+| the responsive loop (`pg.setViewportSize`) | `$B responsive <prefix>` |
 | the links script (`LINK <status> <url>`) | `$B links` (`text → href`, no status); for statuses run the HEAD-fetch loop via `$B js` |
 | `document.body.innerText` (`TEXT_START`/`TEXT_END`) | `$B text` |
 | `NAV=` / `RESOURCES=` | `$B perf` (+ `$B js "<expr>"` for resources) |
