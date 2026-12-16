@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/SKILL.md"
 source_path: ".agents/skills/reverse-engineer-anything/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "e5ce6acae75e72f25f45a5ee7377b16a9bb77c8e90654aec59faecb635cc902a"
+collected_at: "2026-12-16T12:23:39.190Z"
+raw_sha256: "f02862acdf1f12422c69c816dc72b7ac81f43ed9072d653da9b6726b5e7138e8"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -317,6 +317,9 @@ explicit path or endpoint and do not need it.
     [kernel build config](https://github.com/morluto/rea/blob/main/docs/guides/native/kernel-build-config.md)).
   - Debian `.deb`: `inspect_deb_package` for control metadata and archive
     inventory. See [Debian packages](references/native-and-artifacts.md#debian-packages).
+  - Python wheel `.whl`: `inspect_python_wheel` for metadata, tags, entry
+    points and per-member `RECORD` digest checks, without installing or
+    importing. See [Python wheels](references/native-and-artifacts.md#python-wheels).
   - CPython `.pyc`: `inspect_python_pyc`; Erlang `.beam`:
     `inspect_erlang_beam`; NuGet `.nupkg`: `inspect_nuget_nupkg`; VS Code
     `.vsix`: `inspect_vsix_package`
@@ -326,7 +329,7 @@ explicit path or endpoint and do not need it.
     [VSIX](https://github.com/morluto/rea/blob/main/docs/guides/managed/vsix-package.md)).
   - YARA rules the caller supplies against one local file:
     `inspect_yara_matches` with the file and `rule_paths`, run by the installed
-    `yara` command ([YARA guide](https://github.com/morluto/rea/blob/main/docs/guides/native/yara-matches.md)).
+    `yara` command or YARA-X's `yr` ([YARA guide](https://github.com/morluto/rea/blob/main/docs/guides/native/yara-matches.md)).
   - SQLite snapshot: `inspect_sqlite_database`; read the schema first and
     supply a quiescent snapshot rather than a live database/WAL pair
     ([SQLite guide](https://github.com/morluto/rea/blob/main/docs/guides/data/sqlite-databases.md)).
