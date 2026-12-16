@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md"
 source_path: "skills/paperclip-board/SKILL.md"
-collected_at: "2026-12-15T20:20:23.818Z"
-raw_sha256: "8cffbd5bfa55505f86391e295dc98491f8bc34f268d605be8855ff568cc0bde0"
+collected_at: "2026-12-16T12:23:39.190Z"
+raw_sha256: "a223d23794667158f6e7f29da3b6dae402c9079600f2242a8d7d4bc6c8f998cb"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -122,7 +122,6 @@ curl -sS -X POST "$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/agent-h
     "capabilities": "Strategic planning, team management, task delegation",
     "adapterType": "claude_local",
     "adapterConfig": {
-      "cwd": "/path/to/working/directory",
       "model": "sonnet"
     },
     "runtimeConfig": {
@@ -135,7 +134,6 @@ curl -sS -X POST "$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/agent-h
 
 Guide the user through:
 - CEO name and icon (show available icons)
-- Working directory (where the CEO will operate)
 - Adapter type (default: `claude_local`)
 - Budget
 
@@ -280,7 +278,6 @@ curl -sS -X POST "$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/agent-h
     "capabilities": "What this agent can do",
     "adapterType": "claude_local",
     "adapterConfig": {
-      "cwd": "/path/to/working/directory",
       "model": "sonnet",
       "systemPrompt": "... the full system prompt from the template ..."
     },

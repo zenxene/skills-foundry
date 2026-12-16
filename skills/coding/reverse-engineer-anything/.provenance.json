@@ -1,7 +1,7 @@
 {
   "key": "morluto/rea:.agents/skills/reverse-engineer-anything/SKILL.md",
-  "rawPath": "raw/morluto__rea/files/.agents/skills/reverse-engineer-anything/SKILL.md",
-  "rawSha256": "e5ce6acae75e72f25f45a5ee7377b16a9bb77c8e90654aec59faecb635cc902a",
+  "rawPath": "raw/morluto__rea/files/.agents/skills/reverse-engineer-anything/SKILL.f02862acdf1f.md",
+  "rawSha256": "f02862acdf1f12422c69c816dc72b7ac81f43ed9072d653da9b6726b5e7138e8",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
@@ -12,6 +12,7 @@
     "references/evidence-workflows.md",
     "references/javascript-applications.md",
     "references/native-and-artifacts.md",
-    "references/runtime-observation.md"
+    "references/runtime-observation.md",
+    "references/vb6-native-ocx.md"
   ]
 }

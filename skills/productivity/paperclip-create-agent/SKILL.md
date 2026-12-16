@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md"
 source_path: "skills/paperclip-create-agent/SKILL.md"
-collected_at: "2026-12-12T10:24:42.852Z"
-raw_sha256: "590f6dadc2fb46b3c75837ea58737059f0247a410b4a6364b91673cd34dc0704"
+collected_at: "2026-12-16T12:23:39.190Z"
+raw_sha256: "141a04abbdedcbdb570e9c4ca940aedae06835d572724a0c8027c365a92fdab4"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -138,7 +138,7 @@ curl -sS -X POST "$PAPERCLIP_API_URL/api/companies/$PAPERCLIP_COMPANY_ID/agent-h
     "capabilities": "Owns technical roadmap, architecture, staffing, execution",
     "desiredSkills": ["vercel-labs/agent-browser/agent-browser"],
     "adapterType": "codex_local",
-    "adapterConfig": {"cwd": "/abs/path/to/repo", "model": "o4-mini"},
+    "adapterConfig": {"model": "o4-mini"},
     "instructionsBundle": {"files": {"AGENTS.md": "You are the CTO..."}},
     "runtimeConfig": {"heartbeat": {"enabled": false, "wakeOnDemand": true}},
     "sourceIssueId": "<issue-id>"
