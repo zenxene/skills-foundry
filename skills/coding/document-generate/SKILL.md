@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md"
 source_path: "document-generate/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "a68f53a4ca7d259df71ccf1e21fc83f7c0f174bfd7d22875be67437978b5f25a"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "bb9b51b694b1f0267cded20eed42dc09a87b0bce3d27e911f7d712f04b483a9a"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -16,7 +16,7 @@ safety_flags: []
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/document-generate/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/document-generate/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/document-generate/sections/preamble.md`
 

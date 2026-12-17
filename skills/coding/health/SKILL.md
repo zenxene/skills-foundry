@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/health/SKILL.md"
 source_path: "health/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "97ae97a740384bdc38907c5dedaae192385eeca44d60307ae4d60658b57302b0"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "9bb301ff507f48fd82a9e3072b360668a1ce2f00d32f17c5f071209ad75a4315"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -16,7 +16,7 @@ safety_flags: []
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/health/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/health/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/health/sections/preamble.md`
 

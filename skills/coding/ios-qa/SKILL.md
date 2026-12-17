@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/ios-qa/SKILL.md"
 source_path: "ios-qa/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "68b75f8767c54b22382f024434d0b70503b50472a9844568080063503fdc04a6"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "c203c35fc9961c2c3575ef0f58870580e82495b84522a7d1f27b7ab68f64e290"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:credential-access","medium:credential-access","medium:cre
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/ios-qa/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/ios-qa/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/ios-qa/sections/preamble.md`
 

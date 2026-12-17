@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md"
 source_path: ".agents/skills/paperclip-records/SKILL.md"
-collected_at: "2026-12-15T20:20:23.818Z"
-raw_sha256: "138290a87342e035bc79c670a874d37a907c79c0caec0e8cebe63acf8dbf4579"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "d8be1d845864930b14d091fa9965336cc0b4aa67bfff180fc19a1f305d354541"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -70,9 +70,10 @@ Humans edit record Markdown pages (like Campaign Messaging Briefs and Deliverabl
 - Upsert parent records before children (e.g. `campaigns` → `waves` & `assets` → `deliverables` → `publications`) so target keys/UUIDs exist when linking.
 - Adding a `relation` column on Database A automatically creates and syncs a paired reverse column on Database B. **Never create a manual SQL-style join database** for many-to-many links — use one `relation` column with `cardinality: "many"`.
 
-### 6. Keep active work in Tasks and link them (`work` | `origin` | `output` | `related`)
+### 6. Keep active work in Tasks, link them (`work` | `origin` | `output` | `related`), and link Records in Markdown
 - At the start of a task run, call **`query_records`** with `{}` to check if records are already linked to your active task.
 - Link tasks to the records they act on (`work`), came from (`origin`), produced (`output`), or reference (`related`) via `tasks: [{ "issueId": "ACME-142", "relationship": "work" }]` on **`upsert_record`** or **`update_record`**.
+- **Link records in comments and question cards:** `query_records`, `get_record`, `upsert_record`, `update_record`, and `attach_record_file` each return a canonical `href` (`/<PREFIX>/records/item/<recordId>`). Whenever you mention a record in a comment, `ask_user_questions` card, or `request_confirmation` card, render it as a Markdown link `[Record Title](/<PREFIX>/records/item/<recordId>)` (or `/<PREFIX>/records/<dbPath>?record=<recordId>`) so humans get an instant hover preview card and one-click in-app navigation. Never reference a record by name alone when asking for review or approval.
 
 ### 7. Attach real binary media via `attach_record_file`
 Pasting local file paths or PR URLs into text properties does **not** render image thumbnails or inline video players on Kanban cards or Record Pages.

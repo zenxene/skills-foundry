@@ -1,7 +1,7 @@
 {
   "key": "garrytan/gstack:test-audit/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/test-audit/SKILL.md",
-  "rawSha256": "a35e9608065b906dc04f554815a8b28b8c6c1d1afe592670adf54e6aac8a1fe2",
+  "rawPath": "raw/garrytan__gstack/files/test-audit/SKILL.58da185a8a41.md",
+  "rawSha256": "58da185a8a41744fd1f6f9eda484d6940c8850ee650bd376b1af6b584fcc903f",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
