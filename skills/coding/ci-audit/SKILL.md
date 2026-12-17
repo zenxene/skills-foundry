@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md"
 source_path: "ci-audit/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "51016e1668956bfd7ebe2979220d0c9f921c0e27210e95e293c52f67ea0eba61"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "74da9610756ea8a9d79e23445c63e399192312bb080ae3d73008eb04c267eb9c"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -52,7 +52,7 @@ DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome
 ```bash
 ~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
-- Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Full:~/.claude/skills/gstack/references/preamble-full.md
+- Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 
 # /ci-audit — CI Speed, Critical Path, and Cost Audit
 

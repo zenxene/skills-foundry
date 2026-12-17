@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md"
 source_path: "pair-agent/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "8dd974a654700619c6031813d1e6fba2807e2113cdfe1deda9bd8a411d0d23a8"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "5f532d6a2732d6a00ddb2d1eacb0a064de838fd0beedc5e1b9b371964f54aee7"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -16,7 +16,7 @@ safety_flags: ["low:external-request","low:external-request"]
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/pair-agent/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/pair-agent/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/pair-agent/sections/preamble.md`
 

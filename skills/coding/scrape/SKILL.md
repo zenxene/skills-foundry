@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md"
 source_path: "scrape/SKILL.md"
-collected_at: "2026-12-15T20:20:23.818Z"
-raw_sha256: "49b4e0c8edf40a0b43de6685117a20ca40c9f39648f57274a57f278d641e4e06"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "23a5c14f0eda721b378938c17cdce88929e50f0f26251192bc77b4ab5b54abdf"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -54,7 +54,7 @@ DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome
 ```bash
 ~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
-- Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Full:~/.claude/skills/gstack/references/preamble-full.md
+- Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 
 ## BROWSER SETUP (Aside — run this check BEFORE any browser step)
 

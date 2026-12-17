@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md"
 source_path: "sync-gbrain/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "c5feaf5cec26d6736926214e6af430406e51c893d8d0a903e9845b79012aa77e"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "dd5c1623b51a707b46765e99d7b5ac316489a341b5b6baf60e3ea9ed4a478ac1"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -16,7 +16,7 @@ safety_flags: []
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/sync-gbrain/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/sync-gbrain/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/sync-gbrain/sections/preamble.md`
 

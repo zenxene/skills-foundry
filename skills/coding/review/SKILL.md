@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/review/SKILL.md"
 source_path: "review/SKILL.md"
-collected_at: "2026-12-15T20:20:23.818Z"
-raw_sha256: "7119ad49c465eb36912ede510993838fd5ebc207cce36d675e4597f984c59ef0"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "73f3317df23a2c00247ef91f5490bcdfc1bb91990a65828302a24c6a2e8ead28"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:dangerous-command","medium:external-request","medium:credential-access","medium:external-request","medium:dangerous-command","medium:external-request","medium:credential-access","medium:credential-access","medium:external-request","medium:external-request","low:external-request","low:external-request"]
 ---
@@ -29,7 +29,7 @@ Finish only when each of these exists (contract v1):
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/review/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/review/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/review/sections/preamble.md`
 

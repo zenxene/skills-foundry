@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md"
 source_path: "skills/paperclip-create-agent/SKILL.md"
-collected_at: "2026-12-16T12:23:39.190Z"
-raw_sha256: "141a04abbdedcbdb570e9c4ca940aedae06835d572724a0c8027c365a92fdab4"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "8946dec020784e4c8836d4904423bbbee1d12ecd78d7f40262465fa158107679"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -26,8 +26,9 @@ If you do not have this permission, keep the current task assigned to yourself
 and identify the missing hiring authority. A CEO or manager title does not grant
 hiring permission. Do not reassign the task or create an escalation task to bypass
 the denial. Use the applicable approval flow when available; otherwise save a
-human-input interaction on the current task with `resolverPolicy: "human_only"`
-and `continuationPolicy: "wake_assignee"`, then leave it `in_review`. Use the
+human-input interaction on the current task with `continuationPolicy: "wake_assignee"`
+(omit `resolverPolicy` for `ask_user_questions`; use `resolverPolicy: "human_only"`
+only for confirmations/reviews), then leave it `in_review`. Use the
 complete human-input payload in the `paperclip` skill; when the requesting user
 owns the decision, address it with their actual `addresseeUserId`. A human answer
 does not itself grant permission: recheck authorization before any hire.

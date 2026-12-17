@@ -2,8 +2,8 @@
   "fullName": "emilkowalski/skills",
   "htmlUrl": "https://github.com/emilkowalski/skills",
   "description": "Skills for Designers and Engineers.",
-  "stars": 65306,
-  "forks": 3951,
+  "stars": 66168,
+  "forks": 4018,
   "topics": [
     "agent-skills",
     "animation",
@@ -12,7 +12,7 @@
     "cursor",
     "design-engineering"
   ],
-  "score": 84.2,
+  "score": 84.6,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -23,7 +23,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-14T15:39:19.267Z",
+  "lastCollectedAt": "2026-12-17T07:18:09.332Z",
   "skills": [
     {
       "path": "skills/animate-expo/SKILL.md",
@@ -154,12 +154,13 @@
           {
             "path": "skills/break-ui/CATALOG.md",
             "relPath": "CATALOG.md",
-            "rawPath": "files/skills/break-ui/CATALOG.md",
-            "sha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360",
-            "bytes": 8215,
+            "rawPath": "files/skills/break-ui/CATALOG.c1781f8966a0.md",
+            "sha256": "c1781f8966a05438e8923b589db5818fe78686ac9f6a01cda470466394da17bf",
+            "bytes": 8274,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/break-ui/CATALOG.md"
+            "fetchedAt": "2026-12-17T07:18:09.332Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/break-ui/CATALOG.md",
+            "previousSha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360"
           }
         ],
         "skipped": []
@@ -269,12 +270,13 @@
           {
             "path": "skills/improve-animations/PLAN-TEMPLATE.md",
             "relPath": "PLAN-TEMPLATE.md",
-            "rawPath": "files/skills/improve-animations/PLAN-TEMPLATE.md",
-            "sha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844",
-            "bytes": 2915,
+            "rawPath": "files/skills/improve-animations/PLAN-TEMPLATE.971f98370af3.md",
+            "sha256": "971f98370af32932e93fac489e0b7a504dc7a95b82280c70c8327d7108485fbf",
+            "bytes": 2905,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/PLAN-TEMPLATE.md"
+            "fetchedAt": "2026-12-17T07:18:09.332Z",
+            "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/PLAN-TEMPLATE.md",
+            "previousSha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844"
           }
         ],
         "skipped": []

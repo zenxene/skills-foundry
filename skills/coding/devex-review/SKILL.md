@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md"
 source_path: "devex-review/SKILL.md"
-collected_at: "2026-12-15T20:20:23.818Z"
-raw_sha256: "ec971fc2537a42a7619aead064c210e8e1bde15e5dba54ef305869086125114b"
+collected_at: "2026-12-17T07:18:09.332Z"
+raw_sha256: "c4d688ab503a16d00ac7446aafd445ee47aa438a014d95cf9d39a3c4a81de82d"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:dangerous-command"]
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `e9d45b034bd7` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/devex-review/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/devex-review/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/devex-review/sections/preamble.md`
 
