@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md"
 source_path: "eval-plan/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "5b4636a4c62af1234fd87bd2c7d9b5c7665461377add93b2dd237114ace75a02"
+collected_at: "2026-12-18T06:34:53.193Z"
+raw_sha256: "2a6b70b8cd43bac2066c620c8440ae92f634afc2a272dd99fcb2e8f281a04864"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command"]
 ---
@@ -334,8 +334,19 @@ error on such an arm ends the run (no retry, no new attempt; release unstarted a
 `pilot report` prints the spend table (`spent`, `reserved`, `unknown charges`, worst-case
 with one in-flight call/worker, worst-case overrun), `PILOT_ARM:` per money arm, and
 `PILOT_PROJECTION:` (summed cost/item, deviation, `--total` projection, 95% band). Reprint
-at every later gate. Stop without asking approval if the pilot missed a bar,
-`status=budget_exhausted`, or `verdict=exceeds`.
+at every later gate. Stop the current run without asking full-run approval on a missed pilot bar,
+`status=budget_exhausted`, `worst_case_overrun > 0`, or `verdict=exceeds`
+(release unstarted attempts with `pilot release --out <outdir> --attempt
+<attempt-id>` and report the spend table). On a missed pilot bar, treat it as an
+engineering lead — never abandon the goal blindly and never lower a bar to
+manufacture a pass: keep the failed pilot record and artifacts intact, diagnose
+whether the implementation, grader, fixture, or assumption failed, and hand back
+to the owner with the spend table and diagnosis to either shelve
+(`docs/shelved-attempt.md`) or approve a fresh eval from Step 1 after repairing
+the cause (never launch another priced pilot in the same run or unattended
+without owner approval; any approved fresh eval starts with a new
+preregistration, fresh `--out`, `selftest`/`dry-run`, and remaining budget
+reduced by prior pilot `worst_case` spend).
 
 ## Step 4: The approval ask
 

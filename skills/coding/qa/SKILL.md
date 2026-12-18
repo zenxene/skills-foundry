@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/qa/SKILL.md"
 source_path: "qa/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "9157f2f3bb8687859288087c91f64d9f4ec7d665d572c37a63bfa9cd991f4617"
+collected_at: "2026-12-18T06:34:53.193Z"
+raw_sha256: "cded5dacb794cd7efca256f7368a9caa0b5ef11a306db8c0be2e9ddc3d1082ee"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:external-request","medium:external-request","medium:dangerous-command","medium:external-request","medium:external-request","medium:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -115,10 +115,10 @@ Hypothesis + minimal replay; edit responsible files only. Env failures & unclear
 Match nearby tests; run detected command before repair so failure proves defect, not fixture/import.
 
 ### 8b. Fix
-Minimal fix only.
+Minimal fix.
 
 ### 8c. Re-test
-Rerun regression/probe/happy path; fail → 1 retry, else revert.
+Rerun regression/probe/happy path; fail → diagnose; churn→revert.
 Browser only:
 > **STOP.** Before recheck, Read `sections/browser-verify.md` relative to the installed `qa`/`gstack-qa` SKILL.md directory in full and follow it.
 > Use this host's installed path, never the product working directory or another host's assets.

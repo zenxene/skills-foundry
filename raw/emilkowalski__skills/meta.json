@@ -2,8 +2,8 @@
   "fullName": "emilkowalski/skills",
   "htmlUrl": "https://github.com/emilkowalski/skills",
   "description": "Skills for Designers and Engineers.",
-  "stars": 66168,
-  "forks": 4018,
+  "stars": 66430,
+  "forks": 4030,
   "topics": [
     "agent-skills",
     "animation",
@@ -12,7 +12,7 @@
     "cursor",
     "design-engineering"
   ],
-  "score": 84.6,
+  "score": 84.5,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -23,7 +23,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-17T07:18:09.332Z",
+  "lastCollectedAt": "2026-12-18T06:34:53.193Z",
   "skills": [
     {
       "path": "skills/animate-expo/SKILL.md",
@@ -109,11 +109,12 @@
     },
     {
       "path": "skills/ask-emil/SKILL.md",
-      "rawPath": "files/skills/ask-emil/SKILL.md",
-      "sha256": "9b81c861dcf724ba7126f5839d2e5bf2034b384a8a81f22a02969b3f75ddc0a4",
-      "bytes": 5549,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/ask-emil/SKILL.ebdf5e00f2b9.md",
+      "sha256": "ebdf5e00f2b9f2c22fab4838918479ccda16168f3974c0cf39e1e6f24fb7e062",
+      "bytes": 5864,
+      "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md",
+      "previousSha256": "9b81c861dcf724ba7126f5839d2e5bf2034b384a8a81f22a02969b3f75ddc0a4",
       "bundle": {
         "files": [],
         "skipped": []
@@ -385,6 +386,18 @@
             "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/review-animations/STANDARDS.md"
           }
         ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/ui-research/SKILL.md",
+      "rawPath": "files/skills/ui-research/SKILL.md",
+      "sha256": "1b1694284005af7a90751904d1e2710964b83d8694d67c64b89e5eb13499bb89",
+      "bytes": 9034,
+      "fetchedAt": "2026-12-18T06:34:53.193Z",
+      "sourceUrl": "https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md",
+      "bundle": {
+        "files": [],
         "skipped": []
       }
     },

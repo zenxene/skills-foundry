@@ -1,0 +1,10 @@
+{
+  "key": "garrytan/gstack:complexity-killer/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/complexity-killer/SKILL.md",
+  "rawSha256": "cb0700e641f9f3c2e918f06e489ba73bcd730508e88a673bf903d5fe747c7327",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "SKILL.md.tmpl"
+  ]
+}

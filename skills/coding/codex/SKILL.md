@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/codex/SKILL.md"
 source_path: "codex/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "7bfb97e138802e6c1770eaf02fa285f6885fcd93d7c09bdb7af3934a6adb625e"
+collected_at: "2026-12-18T06:34:53.193Z"
+raw_sha256: "8863bfbc1e61b7c152d5b8b4ba40380503c05a5bf7ae132e063ed1d2bcf17435"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request"]
 ---
@@ -496,8 +496,8 @@ If token count is not available, display: `Tokens: unknown`
   wrappers), so
   the wrapper's exit-124 path normally fires first with its explicit message. If the Bash
   call itself times out anyway (wrapper unavailable AND codex hung), tell the user:
-  "Codex timed out. The prompt may be too large or the API may be slow. Try again or use a smaller scope."
-- **Timeout (inner `timeout` wrapper, exit 124):** If the wrapper fires first (it TERMs Codex, then KILLs it after 10s), the skill's hang-detection block auto-logs a telemetry event + operational learning and prints: "Codex stalled past 9 minutes. Common causes: model API stall, long prompt, network issue. Try re-running. If persistent, split the prompt or check `~/.codex/logs/`." No extra action needed.
+  "Codex timed out. Check prompt size and ~/.codex/logs/ first; narrow scope if oversized before retrying once."
+- **Timeout (inner `timeout` wrapper, exit 124):** If the wrapper fires first (it TERMs Codex, then KILLs it after 10s), the skill's hang-detection block auto-logs a telemetry event + operational learning and prints: "Codex stalled past 9 minutes. Common causes: model API stall, long prompt, network issue. Check prompt size and ~/.codex/logs/ first; if oversized, split or narrow scope before retrying once." No extra action needed.
 - **Review says "no changes" on a branch that clearly has changes:** Step 2A writes
   `git diff $(git merge-base <base> HEAD)` into the prompt. Confirm `<base>` is the
   branch this one forked from; the wrong base reads an empty or unrelated diff.

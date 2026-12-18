@@ -6,12 +6,12 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md"
 source_path: "make-pdf/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "ca952fedcad8d0b74647cdacac3975232140b497e580f65b11df92450c1bb219"
+collected_at: "2026-12-18T06:34:53.193Z"
+raw_sha256: "aad3f2df15522ba655e4c2e9d5df9b751093b7544869de43b923f00111830114"
 curated_by: rules-v1
-safety_flags: ["medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
+safety_flags: ["medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
-> Safety flags (automated scan; review manually before use): medium involves privilege escalation (sudo) (SKILL.md); medium involves privilege escalation (sudo) (SKILL.md.tmpl); medium touches credential file paths (src/diagram-prepass.ts); medium dynamic code execution (eval/exec) (src/docx-images.ts); medium touches credential file paths (src/pdftotext.ts); medium involves privilege escalation (sudo) (src/pdftotext.ts); medium dynamic code execution (eval/exec) (src/pdftotext.ts); medium dynamic code execution (eval/exec) (src/render.ts); medium involves privilege escalation (sudo) (src/setup.ts); medium touches credential file paths (test/cli-exit-codes.test.ts); medium touches credential file paths (test/e2e/ci-prereqs.test.ts); medium touches credential file paths (test/e2e/emoji-gate.test.ts); medium touches credential file paths (test/pdftotext.test.ts); medium dynamic code execution (eval/exec) (test/pdftotext.test.ts); medium dynamic code execution (eval/exec) (test/render.test.ts)
+> Safety flags (automated scan; review manually before use): medium involves privilege escalation (sudo) (SKILL.md); medium dynamic code execution (eval/exec) (SKILL.md); medium involves privilege escalation (sudo) (SKILL.md.tmpl); medium touches credential file paths (src/diagram-prepass.ts); medium dynamic code execution (eval/exec) (src/docx-images.ts); medium touches credential file paths (src/pdftotext.ts); medium involves privilege escalation (sudo) (src/pdftotext.ts); medium dynamic code execution (eval/exec) (src/pdftotext.ts); medium dynamic code execution (eval/exec) (src/render.ts); medium involves privilege escalation (sudo) (src/setup.ts); medium touches credential file paths (test/cli-exit-codes.test.ts); medium touches credential file paths (test/e2e/ci-prereqs.test.ts); medium touches credential file paths (test/e2e/emoji-gate.test.ts); medium touches credential file paths (test/pdftotext.test.ts); medium dynamic code execution (eval/exec) (test/pdftotext.test.ts); medium dynamic code execution (eval/exec) (test/render.test.ts)
 
 <!-- AUTO-GENERATED from SKILL.md.tmpl — do not edit directly -->
 <!-- Regenerate: bun run gen:skill-docs -->
@@ -53,17 +53,30 @@ P=""
 [ -n "$MAKE_PDF_BIN" ] && [ -x "$MAKE_PDF_BIN" ] && P="$MAKE_PDF_BIN"
 [ -z "$P" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf" ] && P="$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf"
 [ -z "$P" ] && P="$HOME/.claude/skills/gstack/make-pdf/dist/pdf"
-if [ -x "$P" ]; then
-  echo "MAKE_PDF_READY: $P"
-  alias _p_="$P"   # shellcheck alias helper (not exported)
-  export P   # env-var hosts re-derive $P in every later block (runtime prelude)
+_pt() { if command -v gtimeout >/dev/null 2>&1; then gtimeout 10 "$@"; elif command -v timeout >/dev/null 2>&1; then timeout 10 "$@"; elif command -v perl >/dev/null 2>&1; then perl -e 'no warnings "exec";alarm(shift);exec(@ARGV);print STDERR "$!\n";exit($!{ENOENT}?127:126)' 10 "$@"; else "$@"; fi; }
+_RC=0; _ERR=""; _D=""; _F="run './setup' in the gstack repo to build the standalone binary"
+if [ ! -x "$P" ] || [ -d "$P" ]; then _RC=missing
 else
-  echo "MAKE_PDF_NOT_AVAILABLE (run './setup' in the gstack repo to build it)"
+  _ERR=$(_pt "$P" --version </dev/null 2>&1) || _RC=$?
+  if [ "$_RC" -ne 0 ]; then
+    while IFS= read -r _l; do _l=${_l%$'\r'}; case "$_l" in (*[![:space:]]*) _D="${_l:0:200}"; break ;; esac; done <<< "$_ERR"
+  fi
 fi
+case "$_RC" in
+  0) echo "MAKE_PDF_READY: $P"; alias _p_="$P"; export P ;;
+  missing) echo "MAKE_PDF_NOT_AVAILABLE: $P is not built or not executable ($_F)" ;;
+  124|142) echo "MAKE_PDF_NOT_AVAILABLE: $P --version timed out after 10s${_D:+ ($_D)} ($_F)" ;;
+  127) echo "MAKE_PDF_NOT_AVAILABLE: $P cannot launch (exit 127${_D:+: $_D}); ensure its interpreter (such as bun) is on PATH or $_F" ;;
+  126) echo "MAKE_PDF_NOT_AVAILABLE: $P cannot launch (exit 126${_D:+: $_D}); check permissions or application-control policy, or $_F" ;;
+  137) echo "MAKE_PDF_NOT_AVAILABLE: $P --version exited 137 (killed at launch; on macOS usually an invalid code signature; $_F)" ;;
+  *) echo "MAKE_PDF_NOT_AVAILABLE: $P --version exited $_RC${_D:+ ($_D)} ($_F)" ;;
+esac
 ```
 
-If `MAKE_PDF_NOT_AVAILABLE` is printed: tell the user the binary is not
-built. Have them run `./setup` from the gstack repo, then retry.
+When `MAKE_PDF_NOT_AVAILABLE` is printed, stop before running `generate` or
+`preview`, report the printed reason to the user, and have them put the
+missing interpreter (such as `bun`) on `PATH` or run `./setup` from the
+gstack repo to build the standalone binary, then retry.
 
 If `MAKE_PDF_READY` is printed: `$P` is the binary path for the rest of
 the skill. Use `$P` (not an explicit path) so the skill body stays portable.
