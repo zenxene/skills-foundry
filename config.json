@@ -32,7 +32,8 @@
     "repos": [
       "emilkowalski/skills",
       "google/elephant-goldfish-model",
-      "coreyhaines31/marketingskills"
+      "coreyhaines31/marketingskills",
+      "shanraisshan/claude-code-best-practice"
     ]
   },
   "curate": {
