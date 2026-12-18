@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 122504,
-  "forks": 20467,
+  "stars": 122756,
+  "forks": 20509,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-17T07:18:09.332Z",
+  "lastCollectedAt": "2026-12-18T06:34:53.193Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -105,7 +105,6 @@
       "bytes": 10194,
       "fetchedAt": "2026-12-17T07:18:09.332Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md",
-      "previousSha256": "141a04abbdedcbdb570e9c4ca940aedae06835d572724a0c8027c365a92fdab4",
       "bundle": {
         "files": [
           {
@@ -219,24 +218,24 @@
     },
     {
       "path": "skills/paperclip/SKILL.md",
-      "rawPath": "files/skills/paperclip/SKILL.3f28908ecc7c.md",
-      "sha256": "3f28908ecc7c68feb2b79ebdd082ca04d1723ca57c098483f6060088753f6b57",
-      "bytes": 86473,
-      "fetchedAt": "2026-12-17T07:18:09.332Z",
+      "rawPath": "files/skills/paperclip/SKILL.6d7c809b9e90.md",
+      "sha256": "6d7c809b9e90ea00dfa28d7211e6857618868e3b9fed74e8463afa857a3e958e",
+      "bytes": 86903,
+      "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
-      "previousSha256": "4acb1ebcf37db6305b1db687f7c1aa1e5c726619313447a8915a568f4e56544c",
+      "previousSha256": "3f28908ecc7c68feb2b79ebdd082ca04d1723ca57c098483f6060088753f6b57",
       "bundle": {
         "files": [
           {
             "path": "skills/paperclip/references/api-reference.md",
             "relPath": "references/api-reference.md",
-            "rawPath": "files/skills/paperclip/references/api-reference.51c1cc3c301f.md",
-            "sha256": "51c1cc3c301feeb1087c0547f850085c7606f36ed3d26f548a70ef471514898f",
-            "bytes": 117590,
+            "rawPath": "files/skills/paperclip/references/api-reference.74a9579aef17.md",
+            "sha256": "74a9579aef171ce6726b6e7a1ca896889594beb2527c3964af66fa74e9907bdc",
+            "bytes": 117766,
             "executable": false,
-            "fetchedAt": "2026-12-17T07:18:09.332Z",
+            "fetchedAt": "2026-12-18T06:34:53.193Z",
             "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/api-reference.md",
-            "previousSha256": "f26256c3ffcdc2e46f4bb1a14a11231dc61efe0b9b05b20f6a50ea742e8fce66"
+            "previousSha256": "51c1cc3c301feeb1087c0547f850085c7606f36ed3d26f548a70ef471514898f"
           },
           {
             "path": "skills/paperclip/references/artifacts.md",
@@ -1861,7 +1860,6 @@
       "bytes": 11529,
       "fetchedAt": "2026-12-17T07:18:09.332Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md",
-      "previousSha256": "138290a87342e035bc79c670a874d37a907c79c0caec0e8cebe63acf8dbf4579",
       "bundle": {
         "files": [
           {

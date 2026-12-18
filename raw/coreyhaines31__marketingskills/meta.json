@@ -2,8 +2,8 @@
   "fullName": "coreyhaines31/marketingskills",
   "htmlUrl": "https://github.com/coreyhaines31/marketingskills",
   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-  "stars": 66514,
-  "forks": 9940,
+  "stars": 66946,
+  "forks": 10014,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -26,7 +26,7 @@
     "seo",
     "skill-md"
   ],
-  "score": 84.3,
+  "score": 84.6,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-15T20:20:23.818Z",
+  "lastCollectedAt": "2026-12-18T06:34:53.193Z",
   "skills": [
     {
       "path": "skills/ab-testing/SKILL.md",
@@ -227,11 +227,12 @@
     },
     {
       "path": "skills/ads/SKILL.md",
-      "rawPath": "files/skills/ads/SKILL.md",
-      "sha256": "b591950deac9cff97c5583e0217d25f0a4ac7c2de3a23226bb48a8c430ccb35a",
-      "bytes": 31533,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/ads/SKILL.508776db317f.md",
+      "sha256": "508776db317fa6f79ddb4aff5d877bd5768afe1d6ea9a7d5f410b89f15ab5056",
+      "bytes": 31833,
+      "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ads/SKILL.md",
+      "previousSha256": "b591950deac9cff97c5583e0217d25f0a4ac7c2de3a23226bb48a8c430ccb35a",
       "bundle": {
         "files": [
           {
@@ -425,7 +426,6 @@
       "bytes": 35287,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
-      "previousSha256": "7349f8b38c0b49b10e104b215b08c257ab225ca45c144feb8da6bb9ccb57961c",
       "bundle": {
         "files": [
           {
@@ -833,7 +833,6 @@
       "bytes": 20510,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md",
-      "previousSha256": "5e64180686d79b61e957603adbeae6887e80485f7fc1a422edf8bde7367b43d3",
       "bundle": {
         "files": [
           {
@@ -1140,7 +1139,6 @@
       "bytes": 12025,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitors/SKILL.md",
-      "previousSha256": "36d3f23aeb8358caff28ecff0cccf436d93afc88a0e2a05aff4353a77efee11b",
       "bundle": {
         "files": [
           {
@@ -1980,7 +1978,6 @@
       "bytes": 18617,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
-      "previousSha256": "ef6bf9e792edac9ff524576a7eea6980fd13e605e5561736b045136341cde63e",
       "bundle": {
         "files": [
           {
@@ -2193,7 +2190,6 @@
       "bytes": 32596,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/directory-submissions/SKILL.md",
-      "previousSha256": "26cb37afb649364deb0a128057d9cd14df82954bddb8c269bdcc54796b748ae7",
       "bundle": {
         "files": [
           {
@@ -2331,7 +2327,6 @@
       "bytes": 12716,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/events/SKILL.md",
-      "previousSha256": "70db2c153d354d472370b2b12b8840806aab7ad1ac238bb3c8130457f3c8fdde",
       "bundle": {
         "files": [
           {
@@ -4434,7 +4429,6 @@
       "bytes": 21320,
       "fetchedAt": "2026-12-15T20:20:23.818Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/sales-enablement/SKILL.md",
-      "previousSha256": "6869bac9c9f5e404bc01de85800f8d90ccfb2c06d25fb2bafe1d3d4f2e61fc36",
       "bundle": {
         "files": [
           {

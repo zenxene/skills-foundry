@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/SKILL.md"
 source_path: "SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "6854d9a76708b5850c667b9aabf227dbf85d2937e1e2c052edc274844d0a7466"
+collected_at: "2026-12-18T06:34:53.193Z"
+raw_sha256: "65c3fd72394a9336b882d75a8c4b0f1b3f6944753b7acea5303728b4c39a42c2"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:external-request","medium:dangerous-command","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -156,6 +156,7 @@ Generic “second opinion”, “outside review”, or “cross-model review” 
 - User asks to tune question sensitivity, "stop asking me that" → invoke `/plan-tune`
 - User asks to mock external APIs, test webhooks, or build local service fakes → invoke `/digital-twin`
 - User asks why CI is slow, or to audit GitHub Actions speed, runner spend, cache, or concurrency → invoke `/ci-audit`
+- User asks what checks, workflows, hooks, rules, or instructions can be safely simplified or removed (ranked by cost, unique harm prevented, and rollback) → invoke `/complexity-killer`
 - User asks to set up, install, or connect gbrain → invoke `/setup-gbrain`
 - User asks to sync, refresh, or reindex the repo into gbrain → invoke `/sync-gbrain`
 - User asks for code quality dashboard, "health check" → invoke `/health`

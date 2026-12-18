@@ -6,8 +6,8 @@ license: "Apache-2.0"
 source_repo: "google/elephant-goldfish-model"
 source_url: "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md"
 source_path: "skills/egm/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "dd6f406883bdac9f17613374d1a463440f2bfbc1a31ad827f30de5355dea6ed4"
+collected_at: "2026-12-18T06:34:53.193Z"
+raw_sha256: "fcedbbd58048c61a7d428abb12254a73f2c01cd7c0da826a7bd5fc4d56db9d82"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:prompt-injection","low:external-request","low:external-request","low:external-request"]
 ---

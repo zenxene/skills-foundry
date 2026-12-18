@@ -2,8 +2,8 @@
   "fullName": "google/elephant-goldfish-model",
   "htmlUrl": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
-  "stars": 27124,
-  "forks": 2027,
+  "stars": 27522,
+  "forks": 2055,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -22,7 +22,7 @@
     "prompt-engineering",
     "spec-driven-development"
   ],
-  "score": 83.8,
+  "score": 83.7,
   "license": "Apache-2.0",
   "licenseFile": {
     "path": "LICENSE",
@@ -33,7 +33,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-14T15:39:19.267Z",
+  "lastCollectedAt": "2026-12-18T06:34:53.193Z",
   "skills": [
     {
       "path": "skills/egm-bootstrap/SKILL.md",
@@ -491,11 +491,12 @@
     },
     {
       "path": "skills/egm/SKILL.md",
-      "rawPath": "files/skills/egm/SKILL.md",
-      "sha256": "dd6f406883bdac9f17613374d1a463440f2bfbc1a31ad827f30de5355dea6ed4",
-      "bytes": 6018,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/egm/SKILL.fcedbbd58048.md",
+      "sha256": "fcedbbd58048c61a7d428abb12254a73f2c01cd7c0da826a7bd5fc4d56db9d82",
+      "bytes": 6052,
+      "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md",
+      "previousSha256": "dd6f406883bdac9f17613374d1a463440f2bfbc1a31ad827f30de5355dea6ed4",
       "bundle": {
         "files": [
           {
