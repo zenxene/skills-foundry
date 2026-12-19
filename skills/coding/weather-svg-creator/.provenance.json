@@ -1,0 +1,11 @@
+{
+  "key": "shanraisshan/claude-code-best-practice:.claude/skills/weather-svg-creator/SKILL.md",
+  "rawPath": "raw/shanraisshan__claude-code-best-practice/files/.claude/skills/weather-svg-creator/SKILL.md",
+  "rawSha256": "b157e73e8da5c5705dc0c56c83a47483b0db349ef66e8d0016cd0bbe972ebefa",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "examples.md",
+    "reference.md"
+  ]
+}

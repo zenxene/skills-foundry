@@ -1,0 +1,11 @@
+{
+  "key": "shanraisshan/claude-code-best-practice:agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+  "rawPath": "raw/shanraisshan__claude-code-best-practice/files/agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+  "rawSha256": "c5464a3aeb2b7a2cef37c05329c9db88fa14495cd5c13303aecf41ac9e1a42fb",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "examples.md",
+    "reference.md"
+  ]
+}

@@ -2,8 +2,8 @@
   "fullName": "garrytan/gstack",
   "htmlUrl": "https://github.com/garrytan/gstack",
   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-  "stars": 144715,
-  "forks": 21464,
+  "stars": 144897,
+  "forks": 21475,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -22,7 +22,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-18T06:34:53.193Z",
+  "lastCollectedAt": "2026-12-19T06:11:45.448Z",
   "skills": [
     {
       "path": "SKILL.md",
@@ -31,7 +31,6 @@
       "bytes": 16239,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
-      "previousSha256": "6854d9a76708b5850c667b9aabf227dbf85d2937e1e2c052edc274844d0a7466",
       "bundle": {
         "files": [
           {
@@ -391,13 +390,13 @@
           {
             "path": "scripts/free-test-durations-windows.json",
             "relPath": "scripts/free-test-durations-windows.json",
-            "rawPath": "files/scripts/free-test-durations-windows.a5570d9b8195.json",
-            "sha256": "a5570d9b8195cb4bf7336a342410e27042a4f35e205f49ae32f8cd69f9955050",
-            "bytes": 48000,
+            "rawPath": "files/scripts/free-test-durations-windows.1591ecbbd926.json",
+            "sha256": "1591ecbbd926fca128a2899c04e477896519260791fd7017ff446255663379d6",
+            "bytes": 48365,
             "executable": false,
-            "fetchedAt": "2026-12-17T07:18:09.332Z",
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/scripts/free-test-durations-windows.json",
-            "previousSha256": "003668aa2e2b2f898ddca36fb74d30ffe8ca2ba5be9d2b63956ac0b8f83b16b3"
+            "previousSha256": "a5570d9b8195cb4bf7336a342410e27042a4f35e205f49ae32f8cd69f9955050"
           },
           {
             "path": "scripts/free-test-durations.json",
@@ -737,12 +736,13 @@
           {
             "path": "scripts/mutation-report.ts",
             "relPath": "scripts/mutation-report.ts",
-            "rawPath": "files/scripts/mutation-report.ts",
-            "sha256": "ad771e174e96f9b16192f578cfc6311a8e4cd4f06f6043019949790b05a80f83",
-            "bytes": 14655,
+            "rawPath": "files/scripts/mutation-report.cb11c7586378.ts",
+            "sha256": "cb11c7586378022c6294613c43eddca6c64420a38c57a6ad3b40346b1c84cf95",
+            "bytes": 35791,
             "executable": true,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/scripts/mutation-report.ts"
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/scripts/mutation-report.ts",
+            "previousSha256": "ad771e174e96f9b16192f578cfc6311a8e4cd4f06f6043019949790b05a80f83"
           },
           {
             "path": "scripts/one-way-doors.ts",
@@ -1106,7 +1106,7 @@
           {
             "relPath": "bin/",
             "reason": "over-bundle-cap",
-            "count": 231,
+            "count": 234,
             "examples": [
               "bin/dev-setup",
               "bin/dev-teardown",
@@ -1125,7 +1125,7 @@
           {
             "relPath": "lib/",
             "reason": "over-bundle-cap",
-            "count": 625,
+            "count": 629,
             "examples": [
               "lib/ablation-audit-blind.ts",
               "lib/ablation-audit-bounds.ts",
@@ -1166,7 +1166,6 @@
       "bytes": 10105,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
-      "previousSha256": "01eb75ee751daeb82dc0e69e250b46798e4d6bfec037cdb0893da636bbd8bacc",
       "bundle": {
         "files": [
           {
@@ -2646,7 +2645,6 @@
       "bytes": 7975,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md",
-      "previousSha256": "9cd7a0949238f2982cc7865ba6b64834b1e221edb0b751647ff41222bf7dae85",
       "bundle": {
         "files": [
           {
@@ -2706,7 +2704,6 @@
       "bytes": 27421,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md",
-      "previousSha256": "f3d29f433e4ad6fda5eead191fa9107210ad2d51aadfa8d721a64f61374f7f4f",
       "bundle": {
         "files": [
           {
@@ -3019,7 +3016,6 @@
       "bytes": 31368,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/codex/SKILL.md",
-      "previousSha256": "7bfb97e138802e6c1770eaf02fa285f6885fcd93d7c09bdb7af3934a6adb625e",
       "bundle": {
         "files": [
           {
@@ -4062,7 +4058,6 @@
       "bytes": 29266,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md",
-      "previousSha256": "5b4636a4c62af1234fd87bd2c7d9b5c7665461377add93b2dd237114ace75a02",
       "bundle": {
         "files": [
           {
@@ -5195,7 +5190,6 @@
       "bytes": 16864,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md",
-      "previousSha256": "ca952fedcad8d0b74647cdacac3975232140b497e580f65b11df92450c1bb219",
       "bundle": {
         "files": [
           {
@@ -6764,7 +6758,6 @@
       "bytes": 10082,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qa/SKILL.md",
-      "previousSha256": "9157f2f3bb8687859288087c91f64d9f4ec7d665d572c37a63bfa9cd991f4617",
       "bundle": {
         "files": [
           {
@@ -7450,7 +7443,6 @@
       "bytes": 12186,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md",
-      "previousSha256": "b98f3039b11e67363cf88f4dd37dc4b10c617449b2b64c398911cc0f35711b3a",
       "bundle": {
         "files": [
           {
@@ -7731,7 +7723,6 @@
       "bytes": 10054,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ship/SKILL.md",
-      "previousSha256": "6867b4ae917fabef3e588641bc43101abb12a10df285c42efd95bf14e05828bf",
       "bundle": {
         "files": [
           {
@@ -8515,7 +8506,6 @@
       "bytes": 26836,
       "fetchedAt": "2026-12-18T06:34:53.193Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/capy/skill/gstack/SKILL.md",
-      "previousSha256": "cc42b60895039c8822fbe31173941f52483640a92d12466a17f9b3932b4c31d6",
       "bundle": {
         "files": [
           {

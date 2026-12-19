@@ -6,8 +6,8 @@ license: "Apache-2.0"
 source_repo: "google/elephant-goldfish-model"
 source_url: "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/SKILL.md"
 source_path: "skills/egm-review-loop/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "998a9f5320edbcd576d2a815951a2099a476818f519643637faf7d5cb932cb5b"
+collected_at: "2026-12-19T06:11:45.448Z"
+raw_sha256: "59880c1ef5dd4941243aacd0df70aa6a2ed39dba2302b9bfdbddfa172d9eef3d"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request"]
 ---
@@ -63,6 +63,9 @@ The caller or user provides exactly these parameters:
     directory) and pass its absolute path instead. If a page cannot be saved,
     ask the user for a local copy and end your turn; if no one can answer,
     as in a headless run, leave it out, tell the user, and keep going.
+*   **`Attachments`** (Optional): Reading list of diagrams, screenshots, or
+    data files. If omitted or empty, only `TargetFile` and `GoldfishContext`
+    are inventoried.
 
 ## Path & Standard Resolution Logic
 
@@ -101,6 +104,13 @@ Evaluate the provided inputs (`TargetFile`, `SemanticTarget`, `Reviewers`,
         and `codebase_details`.
 4.  **Confirm Configuration**: Display the consolidated plan (Target, Reviewers,
     and mapped Standards) and ask the user to confirm before proceeding.
+5.  **Input Preflight Verification**: Before launching reviewers in Step 2:
+    *   Confirm the count, type (`text`, `image`, `attachment`), and identity of
+        each input (`TargetFile`, `GoldfishContext`, `Attachments`).
+    *   Verify that the agent can read each input.
+    *   If any required input is absent or unreadable, stop immediately before
+        execution with an actionable error.
+    *   Record the preflight result (counts by type, verified items, and status).
 
 ### Step 2: The Sharpening Loop (Iterative Cycle)
 

@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 122756,
-  "forks": 20509,
+  "stars": 122974,
+  "forks": 20542,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-18T06:34:53.193Z",
+  "lastCollectedAt": "2026-12-19T06:11:45.448Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -218,12 +218,12 @@
     },
     {
       "path": "skills/paperclip/SKILL.md",
-      "rawPath": "files/skills/paperclip/SKILL.6d7c809b9e90.md",
-      "sha256": "6d7c809b9e90ea00dfa28d7211e6857618868e3b9fed74e8463afa857a3e958e",
-      "bytes": 86903,
-      "fetchedAt": "2026-12-18T06:34:53.193Z",
+      "rawPath": "files/skills/paperclip/SKILL.d6aa9669ee07.md",
+      "sha256": "d6aa9669ee0715998d3666f778b98464692645a20604b08ad7adb299158e625e",
+      "bytes": 88008,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
-      "previousSha256": "3f28908ecc7c68feb2b79ebdd082ca04d1723ca57c098483f6060088753f6b57",
+      "previousSha256": "6d7c809b9e90ea00dfa28d7211e6857618868e3b9fed74e8463afa857a3e958e",
       "bundle": {
         "files": [
           {
@@ -256,6 +256,16 @@
             "executable": false,
             "fetchedAt": "2026-12-14T15:39:19.267Z",
             "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/company-skills.md"
+          },
+          {
+            "path": "skills/paperclip/references/decision-view-design-guide.md",
+            "relPath": "references/decision-view-design-guide.md",
+            "rawPath": "files/skills/paperclip/references/decision-view-design-guide.md",
+            "sha256": "483a463a9b620b3dfc40d9ee069d45392c7b84eb1a9a059cbecc02cfaf5eb508",
+            "bytes": 11397,
+            "executable": false,
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/decision-view-design-guide.md"
           },
           {
             "path": "skills/paperclip/references/issue-documents.md",

@@ -1,0 +1,193 @@
+{
+  "fullName": "shanraisshan/claude-code-best-practice",
+  "htmlUrl": "https://github.com/shanraisshan/claude-code-best-practice",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "stars": 73742,
+  "forks": 7154,
+  "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "agentic-engineering",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "anthropic",
+    "best-practices",
+    "boris",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "claude-code-agents",
+    "claude-code-best-practices",
+    "claude-code-commands",
+    "claude-code-skills",
+    "context-engineering",
+    "pakistan",
+    "pakistani-developer",
+    "vibe-coding"
+  ],
+  "score": 84.2,
+  "license": "MIT",
+  "licenseFile": {
+    "path": "LICENSE",
+    "rawPath": "files/LICENSE",
+    "sha256": "ff213c37152ebef37261ce48b413e9f2d62a156a7d105ba297cd5a0cfe18cbac",
+    "bytes": 1073
+  },
+  "defaultBranch": "main",
+  "treeTruncated": false,
+  "firstCollectedAt": "2026-12-19T06:11:45.448Z",
+  "lastCollectedAt": "2026-12-19T06:11:45.448Z",
+  "skills": [
+    {
+      "path": ".claude/skills/agent-browser/SKILL.md",
+      "rawPath": "files/.claude/skills/agent-browser/SKILL.md",
+      "sha256": "84effb42371bac499123843088fe4304d8b7c5de765722e3ad92cc0f7cc68557",
+      "bytes": 7575,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/agent-browser/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/time-skill/SKILL.md",
+      "rawPath": "files/.claude/skills/time-skill/SKILL.md",
+      "sha256": "57ce908855a6c6ecfe22420e966bf863d1cf6b0684e951cb6c4c8bfaf68b2466",
+      "bytes": 807,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/time-skill/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/weather-fetcher/SKILL.md",
+      "rawPath": "files/.claude/skills/weather-fetcher/SKILL.md",
+      "sha256": "4350c64fd975416da3a1ed34c6f1add622b28413edc377994f4a320263cf661e",
+      "bytes": 1588,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/weather-fetcher/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/weather-svg-creator/SKILL.md",
+      "rawPath": "files/.claude/skills/weather-svg-creator/SKILL.md",
+      "sha256": "b157e73e8da5c5705dc0c56c83a47483b0db349ef66e8d0016cd0bbe972ebefa",
+      "bytes": 1247,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/weather-svg-creator/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": ".claude/skills/weather-svg-creator/examples.md",
+            "relPath": "examples.md",
+            "rawPath": "files/.claude/skills/weather-svg-creator/examples.md",
+            "sha256": "33c25099150c2e2884b7b0487f725b522185521bf2be2808ecd2a624b3267500",
+            "bytes": 1784,
+            "executable": false,
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/weather-svg-creator/examples.md"
+          },
+          {
+            "path": ".claude/skills/weather-svg-creator/reference.md",
+            "relPath": "reference.md",
+            "rawPath": "files/.claude/skills/weather-svg-creator/reference.md",
+            "sha256": "1ff5ca7768d1d1e6127789a6d2bcc3a13285646b0add5727bbe448a5bdff1bf3",
+            "bytes": 1615,
+            "executable": false,
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/weather-svg-creator/reference.md"
+          }
+        ],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/presentation/presentation-structure/SKILL.md",
+      "rawPath": "files/.claude/skills/presentation/presentation-structure/SKILL.md",
+      "sha256": "5a39c508680a80592c7af47b3e99355fbd0c8a4e09d2333fac406cd4dfc61f4c",
+      "bytes": 3550,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/presentation/presentation-structure/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/presentation/presentation-styling/SKILL.md",
+      "rawPath": "files/.claude/skills/presentation/presentation-styling/SKILL.md",
+      "sha256": "919e79acdfd80f006eb76726d9ba470e49bcf7245f849e17551e26a99c9f1b92",
+      "bytes": 3156,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/presentation/presentation-styling/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+      "rawPath": "files/.claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+      "sha256": "378851567aabb87ab07ac32174247c8332405a35019a926eac3e70650237fc97",
+      "bytes": 13281,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/.claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "agent-teams/.claude/skills/time-fetcher/SKILL.md",
+      "rawPath": "files/agent-teams/.claude/skills/time-fetcher/SKILL.md",
+      "sha256": "ebb2b8cbd17d976ff7e4768d03b055adf67aaa9c1b5fb2467e4584ffaeb44cac",
+      "bytes": 619,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/agent-teams/.claude/skills/time-fetcher/SKILL.md",
+      "bundle": {
+        "files": [],
+        "skipped": []
+      }
+    },
+    {
+      "path": "agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+      "rawPath": "files/agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+      "sha256": "c5464a3aeb2b7a2cef37c05329c9db88fa14495cd5c13303aecf41ac9e1a42fb",
+      "bytes": 1204,
+      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+      "bundle": {
+        "files": [
+          {
+            "path": "agent-teams/.claude/skills/time-svg-creator/examples.md",
+            "relPath": "examples.md",
+            "rawPath": "files/agent-teams/.claude/skills/time-svg-creator/examples.md",
+            "sha256": "8c8e81454f6b08f37b419515461f56dbbdc86e6150d4409a71985b89fe1417b5",
+            "bytes": 2949,
+            "executable": false,
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/agent-teams/.claude/skills/time-svg-creator/examples.md"
+          },
+          {
+            "path": "agent-teams/.claude/skills/time-svg-creator/reference.md",
+            "relPath": "reference.md",
+            "rawPath": "files/agent-teams/.claude/skills/time-svg-creator/reference.md",
+            "sha256": "dd5a1a3b7efe524f3349c735ed0be5685485ccdd0e31c888ea81296e2d629a2f",
+            "bytes": 2383,
+            "executable": false,
+            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "sourceUrl": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/agent-teams/.claude/skills/time-svg-creator/reference.md"
+          }
+        ],
+        "skipped": []
+      }
+    }
+  ]
+}
