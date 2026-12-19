@@ -1,7 +1,7 @@
 {
   "key": "google/elephant-goldfish-model:skills/egm-review-loop/SKILL.md",
-  "rawPath": "raw/google__elephant-goldfish-model/files/skills/egm-review-loop/SKILL.md",
-  "rawSha256": "998a9f5320edbcd576d2a815951a2099a476818f519643637faf7d5cb932cb5b",
+  "rawPath": "raw/google__elephant-goldfish-model/files/skills/egm-review-loop/SKILL.59880c1ef5dd.md",
+  "rawSha256": "59880c1ef5dd4941243aacd0df70aa6a2ed39dba2302b9bfdbddfa172d9eef3d",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",

@@ -1,13 +1,14 @@
 {
   "key": "paperclipai/paperclip:skills/paperclip/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip/SKILL.6d7c809b9e90.md",
-  "rawSha256": "6d7c809b9e90ea00dfa28d7211e6857618868e3b9fed74e8463afa857a3e958e",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip/SKILL.d6aa9669ee07.md",
+  "rawSha256": "d6aa9669ee0715998d3666f778b98464692645a20604b08ad7adb299158e625e",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
     "references/api-reference.md",
     "references/artifacts.md",
     "references/company-skills.md",
+    "references/decision-view-design-guide.md",
     "references/issue-documents.md",
     "references/issue-workspaces.md",
     "references/routines.md",
