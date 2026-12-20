@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md"
 source_path: "skills/paperclip/SKILL.md"
-collected_at: "2026-12-19T06:11:45.448Z"
-raw_sha256: "d6aa9669ee0715998d3666f778b98464692645a20604b08ad7adb299158e625e"
+collected_at: "2026-12-20T06:18:43.017Z"
+raw_sha256: "9acf6f04cdeb446e7740159853ca0252953a0ea07295c6e450c443917b43b68c"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","medium:credential-access","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -154,7 +154,7 @@ Use comments incrementally:
 
 Read enough ancestor/comment context to understand _why_ the task exists and what changed. Do not reflexively reload the whole thread on every heartbeat.
 
-Tasks and comments may also include `kvLabels` (key-value metadata), `channelPath` (when filed in an accessible channel), `schemaBlocks` (validated `<name>@<version>` JSON blocks), and `resultSchemaRef` (a required completion schema). For atomic compare-and-swap label updates, use `PATCH /api/issues/{issueId}/kv-labels` (`{ "set": { "k": "v" }, "unset": ["old"], "if": { "k": null } }`).
+Tasks and comments may also include `kvLabels` (key-value metadata), `channelPath` (when filed in an accessible channel), `schemaBlocks` (validated `<name>@<version>` JSON blocks), and `resultSchemaRef` (a required completion schema). For atomic compare-and-swap label updates, use `PATCH /api/issues/{issueId}/kv-labels` (`{ "set": { "k": "v" }, "unset": ["old"], "if": { "k": null } }`). For the native `create_task` tool, send labels in the creation call as an array of entries, for example `"kvLabels": [{"key":"stage","value":"implement"}]`. The REST issue creation API and task read responses represent labels as a map, for example `"kvLabels": {"stage":"implement"}`.
 
 **Execution-policy review/approval wakes.** If the issue is `in_review` with `executionState`, inspect `currentStageType`, `currentParticipant`, `returnAssignee`, and `lastDecisionOutcome`.
 

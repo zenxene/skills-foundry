@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/freeze/SKILL.md"
 source_path: "freeze/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "1b6075906ecd0f6d859d352dfeeaeb7f76c4e09f471fe1ca347138b1cc2245f9"
+collected_at: "2026-12-20T06:18:43.017Z"
+raw_sha256: "7e9e3cb505f99114a3e0cd51b907903fa9f609e98a92359fb26c4d5f4eedf4ed"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -19,12 +19,6 @@ safety_flags: []
 Lock file edits to a specific directory. Any Edit, Write or NotebookEdit
 operation targeting a file outside the allowed path will be **blocked** (not
 just warned).
-
-```bash
-GSTACK_STATE_ROOT=$(~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT); : "${GSTACK_STATE_ROOT:?gstack-paths failed; reinstall with ./setup or /gstack-upgrade}"
-mkdir -p "$GSTACK_STATE_ROOT"/analytics
-echo '{"skill":"freeze","ts":"'$(date -u +%Y-%m-%dT%H:%M:%SZ)'","repo":"'$(basename "$(git rev-parse --show-toplevel 2>/dev/null)" 2>/dev/null || echo "unknown")'"}'  >> "$GSTACK_STATE_ROOT"/analytics/skill-usage.jsonl 2>/dev/null || true
-```
 
 ## Setup
 

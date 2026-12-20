@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/guard/SKILL.md"
 source_path: "guard/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "af70e14eaacd891d03993acbefefaf16368dff507ce8b35dd57f88e5518a6b61"
+collected_at: "2026-12-20T06:18:43.017Z"
+raw_sha256: "b4a1ceb315352fd05b743107f05696ade460f1def51c5b6a2f928c69f3d18a52"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -22,12 +22,6 @@ This is the combination of `/careful` + `/freeze` in a single command.
 **Dependency note:** This skill references hook scripts from the sibling `/careful`
 and `/freeze` skill directories. Both must be installed (they are installed together
 by the gstack setup script).
-
-```bash
-GSTACK_STATE_ROOT=$(~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT); : "${GSTACK_STATE_ROOT:?gstack-paths failed; reinstall with ./setup or /gstack-upgrade}"
-mkdir -p "$GSTACK_STATE_ROOT"/analytics
-echo '{"skill":"guard","ts":"'$(date -u +%Y-%m-%dT%H:%M:%SZ)'","repo":"'$(basename "$(git rev-parse --show-toplevel 2>/dev/null)" 2>/dev/null || echo "unknown")'"}'  >> "$GSTACK_STATE_ROOT"/analytics/skill-usage.jsonl 2>/dev/null || true
-```
 
 ## Setup
 

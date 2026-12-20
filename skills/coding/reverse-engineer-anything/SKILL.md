@@ -1,13 +1,13 @@
 ---
 name: "reverse-engineer-anything"
-description: "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runt"
+description: "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested"
 category: coding
 license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/SKILL.md"
 source_path: ".agents/skills/reverse-engineer-anything/SKILL.md"
-collected_at: "2026-12-19T06:11:45.448Z"
-raw_sha256: "f007357d9355ec063dc9f897de620957bb72a267cee1f46a51efced887344e59"
+collected_at: "2026-12-20T06:18:43.017Z"
+raw_sha256: "e08b88e63fc5f46eb36e1499fc048372569df97690750574181792afbc99ba13"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -141,6 +141,10 @@ explicit path or endpoint and do not need it.
 - Android APK code, classes, methods, or incoming references:
   `inspect_android_package`, then focused Android tools when advertised.
   Archive member inventory still uses the archive route above.
+- JVM source from a selected `.class`, JAR or ZIP: use `decompile_jvm_artifact`
+  with a new output directory. Keep the source manifest and check inferences
+  against the original bytecode. Route DEX to Android. See the
+  [JVM workflow](references/native-and-artifacts.md#jvm-bytecode).
 - Managed PE/CLI assembly: `inspect_managed_artifact`. One that embeds
   manifest resources also inventories them with `inspect_artifact` as
   `dotnet-assembly`; extract a `.g.resources` member and inspect it as a
@@ -549,7 +553,7 @@ questions remain open.
 
 ## Read only the relevant guide
 
-- Native binaries, managed assemblies, archives, and extraction:
+- Native binaries, JVM bytecode, managed assemblies, archives, and extraction:
   [references/native-and-artifacts.md](references/native-and-artifacts.md)
 - ASARs, extracted JavaScript, feature tracing, and version comparison:
   [references/javascript-applications.md](references/javascript-applications.md)
