@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md"
 source_path: "test-audit/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "58da185a8a41744fd1f6f9eda484d6940c8850ee650bd376b1af6b584fcc903f"
+collected_at: "2026-12-21T07:15:58.926Z"
+raw_sha256: "600e7caf0ad8f639bcdc6c1c8a538a570c3b07db5dc4d5aba2fdef36c255d174"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -104,14 +104,7 @@ Retirement card, complete before any edit: `test`, `detects`, `non_test_callers`
 
 ## Stateful test guidance (advisory — no new gate)
 
-For stateful code (locks, leases, queues, retries, caches, persistence), define
-externally observable invariants and a small independent code-level reference
-model before patching or rewriting tests. Run deterministic virtual-time
-interleavings for (a) conflict + expiry, (b) cancellation + retries, (c)
-starvation under continuous traffic, and (d) restart recovery as applicable.
-Minimize failing traces into permanent regression tests (red on broken, green on
-fix). On the first repeat failure class (same invariant failing after a fix),
-stop spot fixes and switch to reference-model comparison.
+Alongside normal local test-value inspection, before drawing a handoff trace, name all three from source: (1) the changed handoff, (2) two actors or paths relying on the same outcome, and (3) one concrete consequence of disagreement (lost/duplicated work, wrong permission, incorrect durable result, or external effect). If you cannot name all three from source, skip the diagram silently; ordinary inspection stays. Read-only observations and local display caches alone do not qualify. When all three hold, trace one object from source (`file:line`), interrupt at each handoff to check what survives and what resumes, and require executable evidence before deleting safeguards, recovery paths, or their tests. When handoff interleavings compose, define externally observable invariants and a small independent code-level reference model before patching or rewriting tests. Run deterministic virtual-time interleavings for (a) conflict + expiry, (b) cancellation + retries, (c) starvation under continuous traffic, and (d) restart recovery as applicable. Minimize failing traces into permanent regression tests (red on broken, green on fix). On the first repeat failure class (same invariant failing after a fix), stop spot fixes and switch to reference-model comparison.
 
 ## Step 1: Scope and seeds
 

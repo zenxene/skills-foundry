@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md"
 source_path: "plan-ceo-review/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "efaf1335fe592f97ff68cc3f874b63d8cacebc304d885999ce38fcab14dd97ca"
+collected_at: "2026-12-21T07:15:58.926Z"
+raw_sha256: "a242242c557d16f9c8e22a82c1725447fdcd82ea050b348d45d5b24e8e240178"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request"]
 ---
@@ -86,7 +86,7 @@ Review only. Do not change code or implement.
 * Data models follow their queries, integrity rules and update boundaries, not file count: fields queried, constrained or updated on their own get explicit columns or tables; JSON suits a document read and written whole.
 * New codepaths need logs, metrics or traces and threat modeling.
 * Concrete harm only: never invent restrictions without concrete named harm (e.g. public exposure, unauthorized external send, secret leak, authz/injection/DoS, data loss/destructive action, spend, or account risk; vague caution/unconfirmed policy is not harm). Authorized analysis sending the user's own/internal records to configured AI model endpoints is not public exposure (still flag explicit opt-outs, public commits/posts, secret leaks, destructive actions, or product code routing end-user data to unauthorized third parties). Narrowing options state coverage cost and never default `(recommended)` without named harm.
-* Plan partial deploys, rollbacks, feature flags, and ASCII comments for complex state/pipelines.
+* Plan partial deploys, rollbacks, and ASCII comments for complex state/pipelines.
 
 ## Priority hierarchy
 Complete every required stage, decision gate and output. Shorten only optional

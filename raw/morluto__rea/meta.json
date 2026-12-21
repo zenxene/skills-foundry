@@ -2,8 +2,8 @@
   "fullName": "morluto/rea",
   "htmlUrl": "https://github.com/morluto/rea",
   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-  "stars": 504982,
-  "forks": 120709,
+  "stars": 505955,
+  "forks": 120832,
   "topics": [
     "agent-skills",
     "ai",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-20T06:18:43.017Z",
+  "lastCollectedAt": "2026-12-21T07:15:58.926Z",
   "skills": [
     {
       "path": ".agents/skills/rea-analysis-optimization/SKILL.md",
@@ -177,12 +177,12 @@
     },
     {
       "path": ".agents/skills/reverse-engineer-anything/SKILL.md",
-      "rawPath": "files/.agents/skills/reverse-engineer-anything/SKILL.e08b88e63fc5.md",
-      "sha256": "e08b88e63fc5f46eb36e1499fc048372569df97690750574181792afbc99ba13",
-      "bytes": 39945,
-      "fetchedAt": "2026-12-20T06:18:43.017Z",
+      "rawPath": "files/.agents/skills/reverse-engineer-anything/SKILL.72c332e56a7a.md",
+      "sha256": "72c332e56a7a7385aebc98f104e2693c99f296d1ccca6acdd76d4fa7c9dc3aa0",
+      "bytes": 35348,
+      "fetchedAt": "2026-12-21T07:15:58.926Z",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/SKILL.md",
-      "previousSha256": "f007357d9355ec063dc9f897de620957bb72a267cee1f46a51efced887344e59",
+      "previousSha256": "e08b88e63fc5f46eb36e1499fc048372569df97690750574181792afbc99ba13",
       "bundle": {
         "files": [
           {
@@ -198,44 +198,46 @@
           {
             "path": ".agents/skills/reverse-engineer-anything/references/connection-and-recovery.md",
             "relPath": "references/connection-and-recovery.md",
-            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/connection-and-recovery.2a258ceec166.md",
-            "sha256": "2a258ceec166ccabaf18f623c2c926d4cfee9f2024aaea77a17c8bedafb6e330",
-            "bytes": 19409,
+            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/connection-and-recovery.b2b3744ff235.md",
+            "sha256": "b2b3744ff23546da2c3d43e3cd0b1985327ce6351cb28253dc2a7fadaac227d5",
+            "bytes": 19917,
             "executable": false,
-            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
             "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/connection-and-recovery.md",
-            "previousSha256": "177364ebaa937be7831f0755df89d55b4abb3d3f6e616faca919b3e67006f7d3"
+            "previousSha256": "2a258ceec166ccabaf18f623c2c926d4cfee9f2024aaea77a17c8bedafb6e330"
           },
           {
             "path": ".agents/skills/reverse-engineer-anything/references/desktop-build.md",
             "relPath": "references/desktop-build.md",
-            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/desktop-build.md",
-            "sha256": "cebc42b6e07a55d6b66bf245f5910802a339f28476768f3e783fe4326c97a0e3",
-            "bytes": 51836,
+            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/desktop-build.6c464e87896e.md",
+            "sha256": "6c464e87896ed7be4b57f35840afec7c19a56fa9e26c2aea5354d20e2144a7ac",
+            "bytes": 51932,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/desktop-build.md"
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/desktop-build.md",
+            "previousSha256": "cebc42b6e07a55d6b66bf245f5910802a339f28476768f3e783fe4326c97a0e3"
           },
           {
             "path": ".agents/skills/reverse-engineer-anything/references/environments.md",
             "relPath": "references/environments.md",
-            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/environments.md",
-            "sha256": "6743d75ca06653199b5e6263f9a3d6c7ffd5b4fd7f89b5c352b81f4c44cd3d17",
-            "bytes": 22581,
+            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/environments.857cbc608272.md",
+            "sha256": "857cbc608272c4962315a4ee07a5d63e5cb2bd0c4bf51b54412c778eb141e3c8",
+            "bytes": 22597,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/environments.md"
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/environments.md",
+            "previousSha256": "6743d75ca06653199b5e6263f9a3d6c7ffd5b4fd7f89b5c352b81f4c44cd3d17"
           },
           {
             "path": ".agents/skills/reverse-engineer-anything/references/evidence-workflows.md",
             "relPath": "references/evidence-workflows.md",
-            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/evidence-workflows.6118773da6bd.md",
-            "sha256": "6118773da6bd101abaac3e96f6ecc427ef7887657039fbe68551a0f3a17158c3",
-            "bytes": 13507,
+            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/evidence-workflows.102c2085f6f7.md",
+            "sha256": "102c2085f6f733d87bb0fcaf00ae396cfb6bc98e0548f39fd3e5525a349b6bc3",
+            "bytes": 14151,
             "executable": false,
-            "fetchedAt": "2026-12-17T07:18:09.332Z",
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
             "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/evidence-workflows.md",
-            "previousSha256": "82dec771daffc7190795d6e06e643ef275d2ac80d707f109d7f3c2473918b75c"
+            "previousSha256": "6118773da6bd101abaac3e96f6ecc427ef7887657039fbe68551a0f3a17158c3"
           },
           {
             "path": ".agents/skills/reverse-engineer-anything/references/javascript-applications.md",
@@ -250,13 +252,13 @@
           {
             "path": ".agents/skills/reverse-engineer-anything/references/native-and-artifacts.md",
             "relPath": "references/native-and-artifacts.md",
-            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/native-and-artifacts.cf382b167c14.md",
-            "sha256": "cf382b167c14c2bb932e04c479821733d52df3f8884ac6544d6978ea26356663",
-            "bytes": 105709,
+            "rawPath": "files/.agents/skills/reverse-engineer-anything/references/native-and-artifacts.39084737855d.md",
+            "sha256": "39084737855d14b972990e423f9b0d07a6f21b38ca2e03ce71a7b94165fb9ca8",
+            "bytes": 89050,
             "executable": false,
-            "fetchedAt": "2026-12-20T06:18:43.017Z",
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
             "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/references/native-and-artifacts.md",
-            "previousSha256": "1c0f67eebcc044d91458fff711231510bc6c126faca75a8808487c9fdd1c5fc6"
+            "previousSha256": "cf382b167c14c2bb932e04c479821733d52df3f8884ac6544d6978ea26356663"
           },
           {
             "path": ".agents/skills/reverse-engineer-anything/references/runtime-observation.md",
@@ -285,12 +287,12 @@
     },
     {
       "path": ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
-      "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/SKILL.5fd5bf60bbc6.md",
-      "sha256": "5fd5bf60bbc615e3a0884a1c13f1f636d5e221f254c17d0bd40e171dd8a412da",
-      "bytes": 39943,
-      "fetchedAt": "2026-12-20T06:18:43.017Z",
+      "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/SKILL.6ff5f0c9a731.md",
+      "sha256": "6ff5f0c9a731da5d6272bebf950fa2f5ee5c032c8885ea5bc54be5de6885459f",
+      "bytes": 35346,
+      "fetchedAt": "2026-12-21T07:15:58.926Z",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
-      "previousSha256": "03a0654b9f7e8446ec80cc869d25ca9cd662e11e7f048f9b04627f7d2c7aa727",
+      "previousSha256": "5fd5bf60bbc615e3a0884a1c13f1f636d5e221f254c17d0bd40e171dd8a412da",
       "bundle": {
         "files": [
           {
@@ -306,44 +308,46 @@
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/connection-and-recovery.md",
             "relPath": "references/connection-and-recovery.md",
-            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/connection-and-recovery.2a258ceec166.md",
-            "sha256": "2a258ceec166ccabaf18f623c2c926d4cfee9f2024aaea77a17c8bedafb6e330",
-            "bytes": 19409,
+            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/connection-and-recovery.b2b3744ff235.md",
+            "sha256": "b2b3744ff23546da2c3d43e3cd0b1985327ce6351cb28253dc2a7fadaac227d5",
+            "bytes": 19917,
             "executable": false,
-            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
             "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/connection-and-recovery.md",
-            "previousSha256": "177364ebaa937be7831f0755df89d55b4abb3d3f6e616faca919b3e67006f7d3"
+            "previousSha256": "2a258ceec166ccabaf18f623c2c926d4cfee9f2024aaea77a17c8bedafb6e330"
           },
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/desktop-build.md",
             "relPath": "references/desktop-build.md",
-            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/desktop-build.md",
-            "sha256": "cebc42b6e07a55d6b66bf245f5910802a339f28476768f3e783fe4326c97a0e3",
-            "bytes": 51836,
+            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/desktop-build.6c464e87896e.md",
+            "sha256": "6c464e87896ed7be4b57f35840afec7c19a56fa9e26c2aea5354d20e2144a7ac",
+            "bytes": 51932,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/desktop-build.md"
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/desktop-build.md",
+            "previousSha256": "cebc42b6e07a55d6b66bf245f5910802a339f28476768f3e783fe4326c97a0e3"
           },
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/environments.md",
             "relPath": "references/environments.md",
-            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/environments.md",
-            "sha256": "6743d75ca06653199b5e6263f9a3d6c7ffd5b4fd7f89b5c352b81f4c44cd3d17",
-            "bytes": 22581,
+            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/environments.857cbc608272.md",
+            "sha256": "857cbc608272c4962315a4ee07a5d63e5cb2bd0c4bf51b54412c778eb141e3c8",
+            "bytes": 22597,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/environments.md"
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
+            "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/environments.md",
+            "previousSha256": "6743d75ca06653199b5e6263f9a3d6c7ffd5b4fd7f89b5c352b81f4c44cd3d17"
           },
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/evidence-workflows.md",
             "relPath": "references/evidence-workflows.md",
-            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/evidence-workflows.6118773da6bd.md",
-            "sha256": "6118773da6bd101abaac3e96f6ecc427ef7887657039fbe68551a0f3a17158c3",
-            "bytes": 13507,
+            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/evidence-workflows.102c2085f6f7.md",
+            "sha256": "102c2085f6f733d87bb0fcaf00ae396cfb6bc98e0548f39fd3e5525a349b6bc3",
+            "bytes": 14151,
             "executable": false,
-            "fetchedAt": "2026-12-17T07:18:09.332Z",
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
             "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/evidence-workflows.md",
-            "previousSha256": "82dec771daffc7190795d6e06e643ef275d2ac80d707f109d7f3c2473918b75c"
+            "previousSha256": "6118773da6bd101abaac3e96f6ecc427ef7887657039fbe68551a0f3a17158c3"
           },
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/javascript-applications.md",
@@ -358,13 +362,13 @@
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/native-and-artifacts.md",
             "relPath": "references/native-and-artifacts.md",
-            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/native-and-artifacts.cf382b167c14.md",
-            "sha256": "cf382b167c14c2bb932e04c479821733d52df3f8884ac6544d6978ea26356663",
-            "bytes": 105709,
+            "rawPath": "files/.cursor-plugin/skills/reverse-engineer-anything/references/native-and-artifacts.39084737855d.md",
+            "sha256": "39084737855d14b972990e423f9b0d07a6f21b38ca2e03ce71a7b94165fb9ca8",
+            "bytes": 89050,
             "executable": false,
-            "fetchedAt": "2026-12-20T06:18:43.017Z",
+            "fetchedAt": "2026-12-21T07:15:58.926Z",
             "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/references/native-and-artifacts.md",
-            "previousSha256": "1c0f67eebcc044d91458fff711231510bc6c126faca75a8808487c9fdd1c5fc6"
+            "previousSha256": "cf382b167c14c2bb932e04c479821733d52df3f8884ac6544d6978ea26356663"
           },
           {
             "path": ".cursor-plugin/skills/reverse-engineer-anything/references/runtime-observation.md",
