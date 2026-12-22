@@ -31,7 +31,7 @@
   packages」支持，未实测。
 - 条目未 pin ref/sha，安装取原仓默认分支最新版，与 catalog 采集时版本
   可能漂移；pin 需 catalog 记录采集 commit（当前未记录）。
-- 两份清单以压缩 JSON（无缩进）输出：30,815 B / 65,161 B。Codex 清单
-  已低于云端单文件推送上限 36,638 B；Claude 清单仍超上限（description
-  字段占约 33 KB），推送时单独处理。
+- 两份清单以压缩 JSON（无缩进）输出：30,815 B / 65,161 B，分两批推送
+  （云端上限按批次总量计，单批超限会被拒）：Codex 清单+生成器+本报告
+  一批，Claude 清单单独一批，均已推送并核远端 head。
 - 仓内既有文件未改动；`node scripts/check.mjs` 通过。
