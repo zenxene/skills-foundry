@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/codex/SKILL.md"
 source_path: "codex/SKILL.md"
-collected_at: "2026-12-18T06:34:53.193Z"
-raw_sha256: "8863bfbc1e61b7c152d5b8b4ba40380503c05a5bf7ae132e063ed1d2bcf17435"
+collected_at: "2026-12-22T07:33:04.480Z"
+raw_sha256: "5e143d45b1b16cdb0992f2fbc3a6b48857a65b141abe43d994252d0dcd46f385"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request"]
 ---
@@ -91,7 +91,7 @@ branch name wherever the instructions say "the base branch" or `<default>`.
 # /codex — Multi-AI Second Opinion
 
 You are running the `/codex` skill. This wraps the OpenAI Codex CLI to get an independent,
-brutally honest second opinion from a different AI system.
+second opinion from a different AI system.
 
 Codex is the "200 IQ autistic developer" — direct, terse, technically precise, challenges
 assumptions, catches things you might miss. Present its output faithfully, not summarized.

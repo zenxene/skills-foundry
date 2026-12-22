@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md"
 source_path: "plan-design-review/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "b7ae4a90ef9fb15856e8847d10c9ae891eda76f5730d947397bc6f234a67fd60"
+collected_at: "2026-12-22T07:33:04.480Z"
+raw_sha256: "0be859d117dad98a4ec5828ae71503b38ba8b4dbc85fa3ab07bb2d28d598b5ee"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request","low:external-request"]
 ---
@@ -578,7 +578,7 @@ HARD RULES — first classify as MARKETING/LANDING PAGE vs APP UI vs HYBRID, the
 - APP UI: Calm surface hierarchy, dense but readable, utility language, minimal chrome
 - UNIVERSAL: CSS variables for colors, no default font stacks, one job per section, cards earn existence
 
-For each finding: what's wrong, what will happen if it ships unresolved, and the specific fix. Be opinionated. No hedging."
+For each finding: what's wrong, what will happen if it ships unresolved, and the specific fix."
 
 Write the **complete prompt and context**, including actual plan/spec/source, to a private file. Substitute its shell-quoted path for `<prepared-prompt-file>`; never interpolate user text into shell source. Request Critical/High/Medium/Low per finding, a Recommendation: <action> because <reason> line above `VERDICT`, and `VERDICT: CLEAN` or `VERDICT: FINDINGS` as the last line.
 
