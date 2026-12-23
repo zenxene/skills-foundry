@@ -1,7 +1,7 @@
 {
   "key": "garrytan/gstack:review/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/review/SKILL.83048f0a1339.md",
-  "rawSha256": "83048f0a1339c7c5e23a70a282b682ce7bcb760b09ebed31f4e10d072219ef02",
+  "rawPath": "raw/garrytan__gstack/files/review/SKILL.73cd3a2ce4f4.md",
+  "rawSha256": "73cd3a2ce4f4048eae502c97bfcb0e28ae5477d25e1d3a8d1dbbc0f110a6559c",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
@@ -11,7 +11,6 @@
     "greptile-triage.md",
     "references/blocker-gate.md",
     "references/secondary-flows.md",
-    "references/specialist-dispatch.md",
     "sections/edge-case-audit.md",
     "sections/edge-case-audit.md.tmpl",
     "sections/full-workflow.md",

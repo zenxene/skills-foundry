@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md"
 source_path: "captain/SKILL.md"
-collected_at: "2026-12-21T07:15:58.926Z"
-raw_sha256: "ab83d810c8dda28b8c9f40056a6cd2e3c83876eb1598f3dd87a74f850d04a03f"
+collected_at: "2026-12-23T07:14:55.927Z"
+raw_sha256: "3da31ed6930197df3c20ccd97e820cc22f761f49a042ec0c9aa3578488050f4e"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -283,6 +283,11 @@ turn, three sections in this order, each row with its thread, one line, and an a
 
 Ages make stalls visible: a lane in progress with no report for hours, or a READY waiting
 longer than `FILL_HOURS`, is the controller's next action.
+
+Before a thread stops on unfinished work, ask it: *What useful work can still be done safely
+while you wait? If none, who will resume this task, and what event will trigger it?* Every step
+the owner approved, going live included, needs a live owner who has been told and a date or
+event that starts it; without one, find an owner first (`crew/docs/captain.md` § No orphaned work).
 
 ## Approvals: three shapes
 

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md"
 source_path: "devex-review/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "c4d688ab503a16d00ac7446aafd445ee47aa438a014d95cf9d39a3c4a81de82d"
+collected_at: "2026-12-23T07:14:55.927Z"
+raw_sha256: "5c798f3465b8f09ba376fb695c2a130272cd761c5affcfa044d745f2bbcb1c4a"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -625,7 +625,7 @@ success for a newer failure. Ship metrics are not review records.
 | Eng Review | `review` or `plan-eng-review` | (DIFF) or (PLAN) |
 | CEO Review | `plan-ceo-review` | — |
 | Design Review | `plan-design-review` or `design-review-lite` | (FULL) or (LITE) |
-| Adversarial | `adversarial-review`, `edge-case-audit`, or legacy `codex-review` | — |
+| Outside voice (code) | `adversarial-review`, `edge-case-audit`, or legacy `codex-review` | — |
 | Outside Voice | `codex-plan-review` from CEO or Eng review | — |
 
 Keep each record's host, source, outside_provider, outside_status and phase.
@@ -667,8 +667,7 @@ Eng Review is required by default; `gstack-config set skip_eng_review true` disa
 Other rows add context, not a substitute for Eng Review:
 - Recommend CEO Review for product/scope decisions, not routine fixes.
 - Recommend Design Review for UI/UX work, not backend, infrastructure or prompt-only work.
-- Adversarial review always includes a native pass. Available, enabled outside
-  challenges supplement it; diffs of 200+ lines also get the structured P1 gate.
+- A code review is the Red Team and the outside voice, nothing else.
 - Outside Voice is the default-on plan review after CEO/Eng review. `codex_reviews`
   disables that extra step. Provider failure uses native fallback and records
   missing outside coverage; this dashboard row never gates shipping.

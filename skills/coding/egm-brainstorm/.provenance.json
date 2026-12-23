@@ -1,7 +1,7 @@
 {
   "key": "google/elephant-goldfish-model:skills/egm-brainstorm/SKILL.md",
-  "rawPath": "raw/google__elephant-goldfish-model/files/skills/egm-brainstorm/SKILL.md",
-  "rawSha256": "0afbdb1d20defb7036ca1ea60f7a0927d9cd900a432e71d35a7a3b0774c8b9bd",
+  "rawPath": "raw/google__elephant-goldfish-model/files/skills/egm-brainstorm/SKILL.c5c068585857.md",
+  "rawSha256": "c5c068585857e25a9372aaa2d2c4193f11e48385d5276cf1f24c560cbeae15b7",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",

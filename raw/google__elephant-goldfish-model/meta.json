@@ -2,8 +2,8 @@
   "fullName": "google/elephant-goldfish-model",
   "htmlUrl": "https://github.com/google/elephant-goldfish-model",
   "description": "Open-source plugin for designing and reviewing software with agents",
-  "stars": 27595,
-  "forks": 2058,
+  "stars": 28016,
+  "forks": 2088,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -22,7 +22,7 @@
     "prompt-engineering",
     "spec-driven-development"
   ],
-  "score": 83.6,
+  "score": 83.4,
   "license": "Apache-2.0",
   "licenseFile": {
     "path": "LICENSE",
@@ -33,7 +33,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-19T06:11:45.448Z",
+  "lastCollectedAt": "2026-12-23T07:14:55.927Z",
   "skills": [
     {
       "path": "skills/egm-bootstrap/SKILL.md",
@@ -110,11 +110,12 @@
     },
     {
       "path": "skills/egm-brainstorm/SKILL.md",
-      "rawPath": "files/skills/egm-brainstorm/SKILL.md",
-      "sha256": "0afbdb1d20defb7036ca1ea60f7a0927d9cd900a432e71d35a7a3b0774c8b9bd",
-      "bytes": 15183,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/egm-brainstorm/SKILL.c5c068585857.md",
+      "sha256": "c5c068585857e25a9372aaa2d2c4193f11e48385d5276cf1f24c560cbeae15b7",
+      "bytes": 16084,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/SKILL.md",
+      "previousSha256": "0afbdb1d20defb7036ca1ea60f7a0927d9cd900a432e71d35a7a3b0774c8b9bd",
       "bundle": {
         "files": [
           {
@@ -140,22 +141,24 @@
           {
             "path": "skills/egm-brainstorm/test_scenarios.yaml",
             "relPath": "test_scenarios.yaml",
-            "rawPath": "files/skills/egm-brainstorm/test_scenarios.yaml",
-            "sha256": "db99fcf40a4fbc505ac95e231b21805b583c9c1675aee43eb8ec23ab0dc76769",
-            "bytes": 9102,
+            "rawPath": "files/skills/egm-brainstorm/test_scenarios.c53caa82893d.yaml",
+            "sha256": "c53caa82893d1e6bc6f86defe32b2ca140d36825d3a53531627ff964aba71e7c",
+            "bytes": 13636,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/test_scenarios.yaml"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/test_scenarios.yaml",
+            "previousSha256": "db99fcf40a4fbc505ac95e231b21805b583c9c1675aee43eb8ec23ab0dc76769"
           },
           {
             "path": "skills/egm-brainstorm/TEST.md",
             "relPath": "TEST.md",
-            "rawPath": "files/skills/egm-brainstorm/TEST.md",
-            "sha256": "400a936f1b8a622a8ac461c8c21e5b48f28bc32be2b1c3484a9fb64440b1a1fa",
-            "bytes": 970,
+            "rawPath": "files/skills/egm-brainstorm/TEST.191df9341d47.md",
+            "sha256": "191df9341d479cf88d0b4664430e960e5f12cb165b6dd8f85a049431b36d390f",
+            "bytes": 2100,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/TEST.md"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-brainstorm/TEST.md",
+            "previousSha256": "400a936f1b8a622a8ac461c8c21e5b48f28bc32be2b1c3484a9fb64440b1a1fa"
           }
         ],
         "skipped": []
@@ -163,11 +166,12 @@
     },
     {
       "path": "skills/egm-draft/SKILL.md",
-      "rawPath": "files/skills/egm-draft/SKILL.md",
-      "sha256": "3313ba8836a5c00b9d2fdf6c16b60b343adb990ead3a976981ecca85fed3f13a",
-      "bytes": 17292,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/egm-draft/SKILL.f05e3ba25618.md",
+      "sha256": "f05e3ba256189ba785527e48efaf63d8257cf5b0d6a54a8db98474b327369846",
+      "bytes": 15763,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/SKILL.md",
+      "previousSha256": "3313ba8836a5c00b9d2fdf6c16b60b343adb990ead3a976981ecca85fed3f13a",
       "bundle": {
         "files": [
           {
@@ -203,22 +207,24 @@
           {
             "path": "skills/egm-draft/test_scenarios.yaml",
             "relPath": "test_scenarios.yaml",
-            "rawPath": "files/skills/egm-draft/test_scenarios.yaml",
-            "sha256": "6558ddf2c4567bb26ea233bcff8eb1ec704d511a9497410d4041383d28ed57b3",
-            "bytes": 8592,
+            "rawPath": "files/skills/egm-draft/test_scenarios.65425f627621.yaml",
+            "sha256": "65425f6276219304ad9173e8a7e9507bafd549ec46067e592e264309915f5998",
+            "bytes": 14278,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/test_scenarios.yaml"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/test_scenarios.yaml",
+            "previousSha256": "6558ddf2c4567bb26ea233bcff8eb1ec704d511a9497410d4041383d28ed57b3"
           },
           {
             "path": "skills/egm-draft/TEST.md",
             "relPath": "TEST.md",
-            "rawPath": "files/skills/egm-draft/TEST.md",
-            "sha256": "700b94b10584290280662e43caafa06363272d2711c131151c8fdbe6951adc0e",
-            "bytes": 595,
+            "rawPath": "files/skills/egm-draft/TEST.e41791474700.md",
+            "sha256": "e4179147470087016ea3b8c6a1c09de1da43da5498457e3da3713a4c895fcb1c",
+            "bytes": 2336,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/TEST.md"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-draft/TEST.md",
+            "previousSha256": "700b94b10584290280662e43caafa06363272d2711c131151c8fdbe6951adc0e"
           }
         ],
         "skipped": []
@@ -226,11 +232,12 @@
     },
     {
       "path": "skills/egm-drift-report/SKILL.md",
-      "rawPath": "files/skills/egm-drift-report/SKILL.md",
-      "sha256": "dfce3aba442debfd599320ad5d520dd0b92bb974cd82dec22d3535b172992a34",
-      "bytes": 4991,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/egm-drift-report/SKILL.14a4dfaf341e.md",
+      "sha256": "14a4dfaf341eb6e243c3b1fe626cf4fa56303b6391cd0f0fcaac9a28c9584a0e",
+      "bytes": 6504,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/SKILL.md",
+      "previousSha256": "dfce3aba442debfd599320ad5d520dd0b92bb974cd82dec22d3535b172992a34",
       "bundle": {
         "files": [
           {
@@ -256,22 +263,24 @@
           {
             "path": "skills/egm-drift-report/test_scenarios.yaml",
             "relPath": "test_scenarios.yaml",
-            "rawPath": "files/skills/egm-drift-report/test_scenarios.yaml",
-            "sha256": "b21b126b8ec18d362b8f1db33ce2cac9620fc9dbc23e0c1f9ba3a4c551df1814",
-            "bytes": 3957,
+            "rawPath": "files/skills/egm-drift-report/test_scenarios.409d83f30ed8.yaml",
+            "sha256": "409d83f30ed864fbeda42b6f85f31354b699420870e4f5efae8c2f3e98a24c79",
+            "bytes": 6842,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/test_scenarios.yaml"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/test_scenarios.yaml",
+            "previousSha256": "b21b126b8ec18d362b8f1db33ce2cac9620fc9dbc23e0c1f9ba3a4c551df1814"
           },
           {
             "path": "skills/egm-drift-report/TEST.md",
             "relPath": "TEST.md",
-            "rawPath": "files/skills/egm-drift-report/TEST.md",
-            "sha256": "2ea7bf6d3ca5dab25f65ba923a24cceb98ad33b231d210d79a6f869b69ab6699",
-            "bytes": 130,
+            "rawPath": "files/skills/egm-drift-report/TEST.9c2657d6860c.md",
+            "sha256": "9c2657d6860c237687259e417d664abe79203fcaa462a0ba958de95a035cdba5",
+            "bytes": 856,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/TEST.md"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-drift-report/TEST.md",
+            "previousSha256": "2ea7bf6d3ca5dab25f65ba923a24cceb98ad33b231d210d79a6f869b69ab6699"
           }
         ],
         "skipped": []
@@ -332,11 +341,12 @@
     },
     {
       "path": "skills/egm-resolve/SKILL.md",
-      "rawPath": "files/skills/egm-resolve/SKILL.md",
-      "sha256": "c611f39a2442e6bde5fc73dd55300a987b23e24b22e744d4fb7b30c2baaa7a9a",
-      "bytes": 8611,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/egm-resolve/SKILL.93b5091d6547.md",
+      "sha256": "93b5091d654748a77ab50229a7b8010464f1548414af6be1ebca82651f5ffa4e",
+      "bytes": 12798,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/SKILL.md",
+      "previousSha256": "c611f39a2442e6bde5fc73dd55300a987b23e24b22e744d4fb7b30c2baaa7a9a",
       "bundle": {
         "files": [
           {
@@ -362,22 +372,24 @@
           {
             "path": "skills/egm-resolve/test_scenarios.yaml",
             "relPath": "test_scenarios.yaml",
-            "rawPath": "files/skills/egm-resolve/test_scenarios.yaml",
-            "sha256": "6d667608097ff4c80fb861da2c7580cf7b7f5d01290895ea74422890254a0570",
-            "bytes": 1941,
+            "rawPath": "files/skills/egm-resolve/test_scenarios.b29b4b1ae771.yaml",
+            "sha256": "b29b4b1ae7719e32bb55c68c8c28a0b14adf900da599656423d80ad202d2513f",
+            "bytes": 4817,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/test_scenarios.yaml"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/test_scenarios.yaml",
+            "previousSha256": "6d667608097ff4c80fb861da2c7580cf7b7f5d01290895ea74422890254a0570"
           },
           {
             "path": "skills/egm-resolve/TEST.md",
             "relPath": "TEST.md",
-            "rawPath": "files/skills/egm-resolve/TEST.md",
-            "sha256": "e4e0723be01ade8a2cd270c5b49a2f1c35b36c28dccbc5ce9374d3b31604030a",
-            "bytes": 871,
+            "rawPath": "files/skills/egm-resolve/TEST.5f353e948c43.md",
+            "sha256": "5f353e948c438b3b7d591257f33bd9b5b6e7f1d5931658303e9f9d34d28b40af",
+            "bytes": 1428,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/TEST.md"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-resolve/TEST.md",
+            "previousSha256": "e4e0723be01ade8a2cd270c5b49a2f1c35b36c28dccbc5ce9374d3b31604030a"
           }
         ],
         "skipped": []
@@ -385,12 +397,12 @@
     },
     {
       "path": "skills/egm-review-loop/SKILL.md",
-      "rawPath": "files/skills/egm-review-loop/SKILL.59880c1ef5dd.md",
-      "sha256": "59880c1ef5dd4941243aacd0df70aa6a2ed39dba2302b9bfdbddfa172d9eef3d",
-      "bytes": 11173,
-      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "rawPath": "files/skills/egm-review-loop/SKILL.eccb67fe7822.md",
+      "sha256": "eccb67fe7822700292047df03e82f739811c839cffc7d93e36c6d2f9182c9fe2",
+      "bytes": 14284,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/SKILL.md",
-      "previousSha256": "998a9f5320edbcd576d2a815951a2099a476818f519643637faf7d5cb932cb5b",
+      "previousSha256": "59880c1ef5dd4941243aacd0df70aa6a2ed39dba2302b9bfdbddfa172d9eef3d",
       "bundle": {
         "files": [
           {
@@ -416,24 +428,24 @@
           {
             "path": "skills/egm-review-loop/test_scenarios.yaml",
             "relPath": "test_scenarios.yaml",
-            "rawPath": "files/skills/egm-review-loop/test_scenarios.889ad06ba508.yaml",
-            "sha256": "889ad06ba508fa306e99a09484547c92a30927b22825b80abb1d664f8e5492b8",
-            "bytes": 6151,
+            "rawPath": "files/skills/egm-review-loop/test_scenarios.6fb6b4075543.yaml",
+            "sha256": "6fb6b4075543ad6ef87176259d608bb0466d8720f256a61b896192c948088267",
+            "bytes": 8776,
             "executable": false,
-            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
             "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/test_scenarios.yaml",
-            "previousSha256": "6dfa8d74a74f1a65d195cca0787b801e78e061f6517d1400c80bf9ab989ec0b8"
+            "previousSha256": "889ad06ba508fa306e99a09484547c92a30927b22825b80abb1d664f8e5492b8"
           },
           {
             "path": "skills/egm-review-loop/TEST.md",
             "relPath": "TEST.md",
-            "rawPath": "files/skills/egm-review-loop/TEST.50e20cfa4994.md",
-            "sha256": "50e20cfa4994eb3e736fae8d7a8ea65eda3a5600d1a634aa4fd7e90c169ed339",
-            "bytes": 1336,
+            "rawPath": "files/skills/egm-review-loop/TEST.b33294dac5a4.md",
+            "sha256": "b33294dac5a40dc1abb88b8f387ca9d65ec7a58cae81743060502a6caa9abcf8",
+            "bytes": 1805,
             "executable": false,
-            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
             "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review-loop/TEST.md",
-            "previousSha256": "a7a56bd3b142f211da1aea5819f88eeccb3ec93c34a76b7528f886114861294e"
+            "previousSha256": "50e20cfa4994eb3e736fae8d7a8ea65eda3a5600d1a634aa4fd7e90c169ed339"
           }
         ],
         "skipped": []
@@ -441,12 +453,12 @@
     },
     {
       "path": "skills/egm-review/SKILL.md",
-      "rawPath": "files/skills/egm-review/SKILL.563337d83218.md",
-      "sha256": "563337d83218bba5cc060ecf24669dde2a7886fe7a197917130be94ddf576909",
-      "bytes": 14342,
-      "fetchedAt": "2026-12-19T06:11:45.448Z",
+      "rawPath": "files/skills/egm-review/SKILL.1d9c92c3ddd1.md",
+      "sha256": "1d9c92c3ddd1913ebba14ae2cb114d45f25106d10dbd7cade9f5bcd65cc3294e",
+      "bytes": 17676,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/SKILL.md",
-      "previousSha256": "584a9089f6ff448b0605a221dae264aa5a827b4162a089a471ae81a68621e673",
+      "previousSha256": "563337d83218bba5cc060ecf24669dde2a7886fe7a197917130be94ddf576909",
       "bundle": {
         "files": [
           {
@@ -472,23 +484,24 @@
           {
             "path": "skills/egm-review/test_scenarios.yaml",
             "relPath": "test_scenarios.yaml",
-            "rawPath": "files/skills/egm-review/test_scenarios.680b6e2548ec.yaml",
-            "sha256": "680b6e2548ec0bb245632104140b2a161289647131b0be99511aff3a742b671b",
-            "bytes": 14769,
+            "rawPath": "files/skills/egm-review/test_scenarios.566f90e4ef17.yaml",
+            "sha256": "566f90e4ef1701370397d9cae8cf4ddf6782b752e9f099ff61ca207c81fef23f",
+            "bytes": 19762,
             "executable": false,
-            "fetchedAt": "2026-12-19T06:11:45.448Z",
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
             "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/test_scenarios.yaml",
-            "previousSha256": "2ab5df607efb2ed8fab2ddc0217dfc31706ed488c213695a1f247266dfac5d5a"
+            "previousSha256": "680b6e2548ec0bb245632104140b2a161289647131b0be99511aff3a742b671b"
           },
           {
             "path": "skills/egm-review/TEST.md",
             "relPath": "TEST.md",
-            "rawPath": "files/skills/egm-review/TEST.md",
-            "sha256": "db67291768c3e7d3205d71d54394701adc8c9fa25a4cd3252fb0a820d3364974",
-            "bytes": 1196,
+            "rawPath": "files/skills/egm-review/TEST.4fea72d01cb6.md",
+            "sha256": "4fea72d01cb67ac2921747de4b74c3f569b154949b43a7a207e705f8e78aa6e6",
+            "bytes": 1993,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/TEST.md"
+            "fetchedAt": "2026-12-23T07:14:55.927Z",
+            "sourceUrl": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm-review/TEST.md",
+            "previousSha256": "db67291768c3e7d3205d71d54394701adc8c9fa25a4cd3252fb0a820d3364974"
           }
         ],
         "skipped": []

@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 123165,
-  "forks": 20575,
+  "stars": 123814,
+  "forks": 20672,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-20T06:18:43.017Z",
+  "lastCollectedAt": "2026-12-23T07:14:55.927Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -218,12 +218,12 @@
     },
     {
       "path": "skills/paperclip/SKILL.md",
-      "rawPath": "files/skills/paperclip/SKILL.9acf6f04cdeb.md",
-      "sha256": "9acf6f04cdeb446e7740159853ca0252953a0ea07295c6e450c443917b43b68c",
-      "bytes": 88293,
-      "fetchedAt": "2026-12-20T06:18:43.017Z",
+      "rawPath": "files/skills/paperclip/SKILL.6bf74c293097.md",
+      "sha256": "6bf74c293097705eeab8bc75abac00a57846fab441d97be94d141435c5570d3e",
+      "bytes": 88370,
+      "fetchedAt": "2026-12-23T07:14:55.927Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
-      "previousSha256": "d6aa9669ee0715998d3666f778b98464692645a20604b08ad7adb299158e625e",
+      "previousSha256": "9acf6f04cdeb446e7740159853ca0252953a0ea07295c6e450c443917b43b68c",
       "bundle": {
         "files": [
           {

@@ -6,10 +6,10 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md"
 source_path: "autoplan/SKILL.md"
-collected_at: "2026-12-18T06:34:53.193Z"
-raw_sha256: "77e66628a743dda8101b4f0c1c4c085921d8e980cbfea2d6bb08ca7834152982"
+collected_at: "2026-12-23T07:14:55.927Z"
+raw_sha256: "6c62abf9e3c2413fd43912fc1564bf9af140dba5df250573c86eb30d781bc43e"
 curated_by: rules-v1
-safety_flags: ["medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request"]
+safety_flags: ["medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
 > Safety flags (automated scan; review manually before use): medium touches credential file paths (bin/owned-read.ts); medium dynamic code execution (eval/exec) (bin/owned-read.ts); medium touches credential file paths (bin/phase-publication-hook.ts); medium dynamic code execution (eval/exec) (bin/phase-publication-hook.ts)
 
@@ -57,7 +57,7 @@ Be expansive when deciding what to build. Be precise when executing the decision
 
 ## Scope gate (small-feature check)
 
-Interactive only (`SESSION_KIND: interactive`); skip when `SESSION_KIND` is `unattended` (`gstack-autoplan next --kind feature`), `spawned`, `headless`, or `--ceo-only`/`--full`/explicit full run. Estimate touched files from plan/diff — if `<= 3` files (low-risk: no auth/security, storage/migrations/sync/merge gates, billing/money, new LLM calls, or multi-subsystem boundaries), **STOP** and ask once naming the count:
+Interactive only (`SESSION_KIND: interactive`; skip `unattended`, `spawned`, `headless`, `--ceo-only`, `--full`). If `<= 3` files and low-risk (no auth/security, storage/migrations/gates, billing, new LLM calls, or multi-subsystem), **STOP** and ask once with count:
 - A) Fast-path to focused `/plan-eng-review` or direct fix (recommended) — on A, run `true autoplan-small-feature` and end with `GSTACK_RESULT: skill=autoplan status=complete run=-`
 - B) Run the full `/autoplan` pipeline
 
@@ -92,7 +92,8 @@ sections. Read a section in full before doing its step; do not work from memory.
 
 Phases MUST run in strict order: CEO → Design (if UI scope) → DX (if developer-facing scope) → Eng. Eng runs LAST, always. Keep ONE phase active: native `Read` of phase + methodology, preliminary gates + snapshot, native + enabled outside results, reload `phase-close` and send completion before advancing. Pending is not unavailable. Never skip native passes/required sections or read raw agent transcripts. Compaction recovery and `autoplan-accepted:<phase>` live in `sections/intake-and-preflight.md`.
 
-## Phase 0 & 0.5: Intake & Preflight
+## Phase 0, 0.25 (Prior Art) & 0.5: Intake & Preflight
+Substantive features run Phase 0.25 prior-art grounding before CEO/Design/DX/Eng (UI-independent).
 > **STOP.** Before starting Phase 0 (also reload on compaction recovery), Read `~/.claude/skills/gstack/autoplan/sections/intake-and-preflight.md` and execute it
 > in full. Do not work from memory — that section is the source of truth for this step.
 

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md"
 source_path: "skills/paperclip/SKILL.md"
-collected_at: "2026-12-20T06:18:43.017Z"
-raw_sha256: "9acf6f04cdeb446e7740159853ca0252953a0ea07295c6e450c443917b43b68c"
+collected_at: "2026-12-23T07:14:55.927Z"
+raw_sha256: "6bf74c293097705eeab8bc75abac00a57846fab441d97be94d141435c5570d3e"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","medium:credential-access","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -421,7 +421,7 @@ Five issue-thread interaction kinds are supported. Pick the smallest kind that f
 | `request_confirmation`          | Single yes/no decision bound to a target (e.g. accept a plan revision, approve a launch).    | Multi-select choices, free-form answers, or proposing tasks a responder can pick from.             |
 | `request_checkbox_confirmation` | A responder selects any subset of a known list (up to 200 options) and then confirms or rejects. | Yes/no decisions (use `request_confirmation`), or proposing new tasks (use `suggest_tasks`).        |
 | `request_item_verdicts`         | A responder approves/rejects/defers individual known items, potentially over multiple submits. | One-shot multi-select decisions (use `request_checkbox_confirmation`) or task creation choices.    |
-| `request_decision_view`         | A responder reviews rich multi-part content (copy tabs, inline edits, visual comparisons, rollout controls) in a sandboxed interactive HTML/JS surface and submits structured JSON + summary. | Simple yes/no (`request_confirmation`), plain lists (`request_checkbox_confirmation`), or short Q&A (`ask_user_questions`). |
+| `request_decision_view`         | When enabled on the instance (`decision_view` in `request_human_input`), a responder reviews or edits multiple items side-by-side (customer replies, launch copy tabs, visual picks, diffs, budgets) in a sandboxed HTML/JS surface and submits structured JSON + summary. | Simple yes/no (`request_confirmation`), plain lists (`request_checkbox_confirmation`), or short Q&A (`ask_user_questions`). |
 | `ask_user_questions`            | Short structured form: a handful of typed questions, each with answers/options/text.         | Selecting many items from a long list, or single accept/reject decisions.                          |
 | `suggest_tasks`                 | Proposing concrete tasks for a responder to accept; accepted tasks become real tasks (one nesting level). | Confirming a plan or an arbitrary selection. Tasks are the unit; not arbitrary ids.                |
 | `decision`                      | Effects span other issues, create a cross-issue bundle, or must stand alone from one thread. | The response belongs only to the current issue; use an issue-thread interaction instead.           |
