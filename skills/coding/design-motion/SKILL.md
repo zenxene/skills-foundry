@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-motion/SKILL.md"
 source_path: "design-motion/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "d7485a1b7a852a011c2a1d2525ac489ab223c6d5e6fbb1b3a748141b80129691"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "62d46ff8452c3bf81c175fade7247cef9ea1cdde55ddef28d41ec5a5bed609b3"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:dangerous-command","medium:dangerous-command","low:extern
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/design-motion/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/design-motion/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/design-motion/sections/preamble.md`
 
@@ -191,7 +191,7 @@ The phase defaults follow the cycle: dissolve at cycle − 1.0 s, empty beat fro
 - **rest**: the last frame before the dissolve equals `still.png`: every story came back to the design. A story that leaves an inline `translate(0)` on an element fails this; clear the inline style at rest.
 - **overflow**: outside the mask, nothing moves. App frame: every frame equals the empty first frame. Cards: every story frame equals the still. `--mask-grow <px>` covers shadows.
 
-Read `cap/contact-sheet.png` for ghosting, pops, content moving ahead of its card, and stories too timid to see. Fix, recapture and recheck, at most three rounds; then report what still fails, unexported. `FFMPEG_MISSING`: relay its install line and stop.
+Read `cap/contact-sheet.png` for ghosting, pops, content moving ahead of its card, and stories too timid to see. Fix, recapture and recheck until it is clean; when a fix changes nothing, report what still fails, unexported. `FFMPEG_MISSING`: relay its install line and stop.
 
 ## Step 7: Export and report
 

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md"
 source_path: "land-and-deploy/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "cddc6bb4dd689e27e0f068855934dd7dbdcd9f6872f2e743ce49a7787ad2dafe"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "450dc517db55550bc478723c9174d064be59fb7345233f981093b7985d4a842f"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:external-request","medium:external-request","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:dangerous-command","medium:external-request","medium:exte
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/land-and-deploy/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/land-and-deploy/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/land-and-deploy/sections/preamble.md`
 
@@ -269,7 +269,7 @@ IFS=$'\t' read -r BASE_VERSION BASE_VPATH < <(~/.claude/skills/gstack/bin/gstack
 git fetch -q origin "$BASE_BRANCH"
 read -r MODE CL < <(~/.claude/skills/gstack/bin/gstack-ship-policy show-effective --base "$BASE_BRANCH" --json |
   jq -r 'select(.valid).policy | "\(.queue_mode) \(.changelog)"')
-Q=$(bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version --base "$BASE_BRANCH" \
+Q=$(bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version --base "$BASE_BRANCH" \
   --exclude-pr "$PR_NUMBER" --bump patch --current-version "$BASE_VERSION" 2>/dev/null || echo '{"offline":true}')
 Q=$(echo "$Q" | jq -r --arg v "$BRANCH_VERSION" '[.claimed[]? | select(.version == $v).pr] as $c | if .no_version
   then "NO_VERSION" elif $c != [] then "STOP also claimed by #\($c[0])" elif .offline or (.complete | not)

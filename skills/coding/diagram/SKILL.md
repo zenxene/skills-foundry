@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/diagram/SKILL.md"
 source_path: "diagram/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "4c16cf88efdbe585a285febef64521feb51c0acc4c836ce0ca5d98720c07a85c"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "774847645642c3ac9e165beeac40ff951d83728f576569846ae1123b16c9d9a6"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -48,9 +48,9 @@ Probe;err/doc;cmd+rev,stderr,gaps,null=ok,1x
 ## Ground Rules
 Ban:`env`,bare `printenv`,`set`/`-x`,`export`/`-p`/`-n`/`$(...)`,`declare -p`/`-x`,`typeset -p`,`git config --list`/`-l`,`ps aux`/`-ef`/`-o args`,`docker top ... args`,`docker inspect` Env;Use:git config --get,[ -n "${NAME:-}" ] && echo set,~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT,gstack-pr-wait <n> --until green
 ## Completion Status & Questions
-DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;E/S:err;RIFC:Full
+DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;RIFC:Full
 ```bash
-~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
+~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
 - Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 
@@ -132,7 +132,7 @@ corrupt it):
 
 ```bash
 SRC=$(base64 < <outdir>/<slug>.mmd | tr -d '\n')
-bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-render.ts "<staged>" --wait-selector '#done' \
+bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run ~/.claude/skills/gstack/bin/gstack-render.ts "<staged>" --wait-selector '#done' \
   --eval "window.__renderMermaid('diagram-1', atob('$SRC')).then(s => (window.__svg = s))" --out <outdir>/<slug>.svg \
   --eval "window.__rasterize(window.__svg, 1950)" --out <outdir>/<slug>.png \
   --eval "window.__mermaidToExcalidraw(atob('$SRC')).then(j => (window.__scene = j))" --out <outdir>/<slug>.excalidraw
@@ -178,7 +178,7 @@ JSON is full of quotes and backslashes:
 
 ```bash
 SCENE=$(base64 < <outdir>/<slug>.excalidraw | tr -d '\n')
-bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-render.ts "<staged>" --wait-selector '#done' \
+bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run ~/.claude/skills/gstack/bin/gstack-render.ts "<staged>" --wait-selector '#done' \
   --eval "window.__excalidrawToSvg(atob('$SCENE')).then(s => (window.__svg = s))" --out <outdir>/<slug>.svg \
   --eval "window.__rasterize(window.__svg, 1950)" --out <outdir>/<slug>.png
 ```

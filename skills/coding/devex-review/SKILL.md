@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md"
 source_path: "devex-review/SKILL.md"
-collected_at: "2026-12-23T07:14:55.927Z"
-raw_sha256: "5c798f3465b8f09ba376fb695c2a130272cd761c5affcfa044d745f2bbcb1c4a"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "575b3504f63c61b927f5a321743064ae567dcc2a3b299eb1f863b6289f377587"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:dangerous-command"]
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/devex-review/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/devex-review/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/devex-review/sections/preamble.md`
 
@@ -142,9 +142,8 @@ Applies to any non-READY BROWSER SETUP result (absent, stopped, timed-out, unava
 
 ```bash
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
-B=""
-[ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
-[ -z "$B" ] && B="$HOME/.claude/skills/gstack/browse/dist/browse"
+B="$HOME/.claude/skills/gstack/browse/dist/browse"
+[ ! -x "$B" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
 [ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure" && echo "READY: $B" || echo "NEEDS_SETUP"
 ```
 
@@ -617,8 +616,8 @@ After completing the review, read the review log and config to display the dashb
 ```
 
 **1. Choose the records to display.** Use the latest record for each row below.
-Do not use a record older than 7 days to clear a row, and never substitute an older
-success for a newer failure. Ship metrics are not review records.
+A record never expires because of its age. Never substitute an older success for a
+newer failure. Ship metrics are not review records.
 
 | Row | Choose the latest of | Status suffix |
 |---|---|---|
@@ -650,8 +649,8 @@ and outside_status; retain partial coverage. These details do not clear Eng Revi
   Show recorded cycles, completed/converged fields and missing source/phase
   coverage. Unknown coverage is not a pass.
 - **Plan records** (plan-ceo-review, plan-eng-review, plan-design-review and
-  codex-plan-review) use the 7-day window, not the working-tree fingerprint.
-  If `plan_sha256` is set, compare the plan file and report a mismatch.
+  codex-plan-review) use the plan and commit checks below, not the working-tree fingerprint.
+  If `plan_sha256` is set, compare the plan file; a mismatch makes the record stale.
   Compare the recorded commit with `---HEAD---`; if different, run
   `git rev-list --count STORED_COMMIT..HEAD` and report
   "Note: {skill} review from {date} may be stale — {N} commits since review".
@@ -659,7 +658,7 @@ and outside_status; retain partial coverage. These details do not clear Eng Revi
   suggest a re-run. Omit notes when all reviews are current.
 
 **3. Choose the historical verdict.** CLEARED requires the selected Eng Review
-to be `clean`, within 7 days and fresh under step 2. Otherwise report NOT CLEARED
+to be `clean` and fresh under step 2. Otherwise report NOT CLEARED
 and its missing, stale or open-issue reason. If `skip_eng_review` is true, show
 "SKIPPED (global)" for Eng Review and CLEARED for this dashboard.
 Eng Review is required by default; `gstack-config set skip_eng_review true` disables that requirement.
@@ -759,7 +758,7 @@ rule) with exactly one: the exact unbolded line \`NO UNRESOLVED DECISIONS\` (a b
 does NOT count), OR a \`**UNRESOLVED DECISIONS:**\` header + one bullet per open item
 (last bullet = final line; add \`+ N unresolved from prior reviews\` only when N > 0).
 This avoids double-counting: list THIS review's open items from context; for prior reviews
-sum \`unresolved\` over the latest fresh row per skill (dashboard 7-day window) after you
+sum \`unresolved\` over the latest row per skill after you
 DROP the current skill's row; emit the sentinel only when both are zero.
 
 ### Write to the plan file

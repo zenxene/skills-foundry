@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md"
 source_path: "retro/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "1a90d94ecd96c8dbd49840511cc3538d29294e2ba919dfa1fa3ffc465455e650"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "7dc0aa400f9efdc74925d8cbbb6cc7d7abfb68f239b05c772c5071b67eafa102"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -16,7 +16,7 @@ safety_flags: ["low:external-request"]
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/retro/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/retro/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/retro/sections/preamble.md`
 
@@ -583,7 +583,7 @@ DISCOVER_BIN=""
 [ -x ~/.claude/skills/gstack/bin/gstack-global-discover ] && DISCOVER_BIN=~/.claude/skills/gstack/bin/gstack-global-discover
 [ -z "$DISCOVER_BIN" ] && [ -x .claude/skills/gstack/bin/gstack-global-discover ] && DISCOVER_BIN=.claude/skills/gstack/bin/gstack-global-discover
 [ -z "$DISCOVER_BIN" ] && which gstack-global-discover >/dev/null 2>&1 && DISCOVER_BIN=$(which gstack-global-discover)
-[ -z "$DISCOVER_BIN" ] && [ -f bin/gstack-global-discover.ts ] && DISCOVER_BIN="bun --no-env-file --config=/dev/null run bin/gstack-global-discover.ts"
+[ -z "$DISCOVER_BIN" ] && [ -f bin/gstack-global-discover.ts ] && DISCOVER_BIN="bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run bin/gstack-global-discover.ts"
 echo "DISCOVER_BIN: $DISCOVER_BIN"
 ```
 

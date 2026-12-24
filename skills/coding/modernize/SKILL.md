@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/modernize/SKILL.md"
 source_path: "modernize/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "290bf159eef93e79415319f0f960c930adcb0da4af7c4c6bdd0e34673abf1419"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "e4321c228dd91e9905fc2ac93cff1249961eec8d1737c2292a4ed25122d4ddb0"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["low:external-request","low:external-request"]
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/modernize/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/modernize/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/modernize/sections/preamble.md`
 
@@ -138,6 +138,9 @@ ask (AskUserQuestion) before any push, close or comment. If the session is
 unattended, the verdict and its evidence are the handoff and nothing is pushed, closed or posted.
 
 ## Step 4 (MODERNIZE only): Rebase and prove intent survived
+
+This step puts the PR's files in this folder and runs its tests. Whether to trust
+its author is the user's call, as with any code they open.
 
 ```bash
 git switch -C "modernize/$HEAD_BRANCH" "$HEAD_REF"

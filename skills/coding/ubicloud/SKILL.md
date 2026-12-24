@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/ubicloud/SKILL.md"
 source_path: "ubicloud/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "770a6dbe925a41f8716536f278a3071c4c797886c81f7a451b52fe8b4c59d758"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "33301f5481744540445e8e6a15417ab62225c8b5210bd37e8cc98e39976b71d9"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:dangerous-command"]
 ---
@@ -20,7 +20,7 @@ safety_flags: ["medium:dangerous-command","medium:dangerous-command"]
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/ubicloud/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/ubicloud/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/ubicloud/sections/preamble.md`
 

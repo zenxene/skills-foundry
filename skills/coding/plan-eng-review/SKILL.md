@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md"
 source_path: "plan-eng-review/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "5f5866aea2c8878d9be0f0afe1b69261142d2351301f6b909a3492aed583a75d"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "a34ffa0807f9d03a087709e14a6ec492b09ecc007c07eb99694dc80cb92f1c72"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:external-request","low:external-request","low:external-request"]
 ---
@@ -46,7 +46,7 @@ After target selection: decision brief, transport, continuous D-numbering; setup
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/plan-eng-review/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/plan-eng-review/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/plan-eng-review/sections/preamble.md`
 
@@ -121,7 +121,7 @@ Act on `DESIGN_PLAN_COPY`/`STALE_DESIGN_DOC` only if target matches & writes per
 
 > Before Step 0, require resolved scope. For plan-mode auto-selection, verify you publicly identified the plan before review. If missing, send "Scope gate: plan mode — auto-selected B (reviewing <target>)." now; do not claim an unshown earlier announcement.
 
-Scope Challenge is mandatory before Section 1. **Concrete harm only:** never invent restrictions without concrete named harm (public commits/posts, external send, secrets, authz/injection, destructive actions, spend, account risk); authorized analysis on configured AI model endpoints is not public exposure (still flag opt-outs); narrowing options state coverage cost and never default `(recommended)` without named harm.
+Scope Challenge is mandatory before Section 1. **Concrete harm only:** never invent restrictions without concrete named harm (public commits/posts, external send, secrets, authz/injection, destructive actions, spend, account risk); narrowing options state coverage cost and never default `(recommended)` without named harm.
 **Complexity gate:** While a complexity question is pending, do not start Section 1, call ExitPlanMode, or write plan findings.
 
 > **STOP.** Before starting the Scope Challenge, Read `~/.claude/skills/gstack/plan-eng-review/sections/review-sections.md` and execute it

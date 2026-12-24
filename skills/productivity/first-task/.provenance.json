@@ -1,7 +1,7 @@
 {
   "key": "paperclipai/paperclip:server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
-  "rawSha256": "9a30b88841b9b172527f09094356bdb77c37341444dedc5435dd2b9f17ba994f",
+  "rawPath": "raw/paperclipai__paperclip/files/server/src/onboarding-assets/first-task/skills/first-task/SKILL.8703643a1d55.md",
+  "rawSha256": "8703643a1d556f04c9299fac7d47133e3d432087b552dc8a1052409c9fd1daef",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md"

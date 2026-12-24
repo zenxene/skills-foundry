@@ -1,7 +1,7 @@
 {
   "key": "garrytan/gstack:SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/SKILL.65c3fd72394a.md",
-  "rawSha256": "65c3fd72394a9336b882d75a8c4b0f1b3f6944753b7acea5303728b4c39a42c2",
+  "rawPath": "raw/garrytan__gstack/files/SKILL.d93aff9d43cc.md",
+  "rawSha256": "d93aff9d43ccfebae30212e8fee2483b3a324368db0d2f52246bfcc8f0bce1a6",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
@@ -32,6 +32,7 @@
     "scripts/eval-bg.ts",
     "scripts/eval-compare.ts",
     "scripts/eval-flake-rank.ts",
+    "scripts/eval-frontier.ts",
     "scripts/eval-list.ts",
     "scripts/eval-readiness.ts",
     "scripts/eval-select.ts",
@@ -66,7 +67,6 @@
     "scripts/lib/paid-report.ts",
     "scripts/lib/paid-rerun.ts",
     "scripts/lib/paid-select.ts",
-    "scripts/lib/paid-types.ts",
     "scripts/model-policy-freshness.ts",
     "scripts/models.ts",
     "scripts/modules-cli.ts",

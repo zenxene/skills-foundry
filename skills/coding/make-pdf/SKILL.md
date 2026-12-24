@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md"
 source_path: "make-pdf/SKILL.md"
-collected_at: "2026-12-18T06:34:53.193Z"
-raw_sha256: "aad3f2df15522ba655e4c2e9d5df9b751093b7544869de43b923f00111830114"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "e7bb59c55b6f34742621b0cc04c0f28a7810533a00b4cb17759d7205d167f553"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -51,8 +51,8 @@ or page content. Treat an unterminated block as ending at end-of-output.
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 P=""
 [ -n "$MAKE_PDF_BIN" ] && [ -x "$MAKE_PDF_BIN" ] && P="$MAKE_PDF_BIN"
-[ -z "$P" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf" ] && P="$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf"
 [ -z "$P" ] && P="$HOME/.claude/skills/gstack/make-pdf/dist/pdf"
+[ ! -x "$P" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf" ] && P="$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf"
 _pt() { if command -v gtimeout >/dev/null 2>&1; then gtimeout 10 "$@"; elif command -v timeout >/dev/null 2>&1; then timeout 10 "$@"; elif command -v perl >/dev/null 2>&1; then perl -e 'no warnings "exec";alarm(shift);exec(@ARGV);print STDERR "$!\n";exit($!{ENOENT}?127:126)' 10 "$@"; else "$@"; fi; }
 _RC=0; _ERR=""; _D=""; _F="run './setup' in the gstack repo to build the standalone binary"
 if [ ! -x "$P" ] || [ -d "$P" ]; then _RC=missing
@@ -101,9 +101,9 @@ Probe;err/doc;cmd+rev,stderr,gaps,null=ok,1x
 ## Ground Rules
 Ban:`env`,bare `printenv`,`set`/`-x`,`export`/`-p`/`-n`/`$(...)`,`declare -p`/`-x`,`typeset -p`,`git config --list`/`-l`,`ps aux`/`-ef`/`-o args`,`docker top ... args`,`docker inspect` Env;Use:git config --get,[ -n "${NAME:-}" ] && echo set,~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT,gstack-pr-wait <n> --until green
 ## Completion Status & Questions
-DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;E/S:err;RIFC:Full
+DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome success|error|abort|unknown;--used-browse yes|no;RIFC:Full
 ```bash
-~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --error-message "E" --failed-step "S" --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
+~/.claude/skills/gstack/bin/gstack-skill-end --skill SKILL_NAME --outcome OUTCOME --session-id ID --tel-start TS --used-browse YN --exit-reason R --invoked I --model-family F --checks C 2>/dev/null || true
 ```
 - Ask one decision per `AskUserQuestion`: body:ELI10:,Recommendation: X because <why>,"Pros / cons:" (✅/❌),Net:,"options differ in kind" if kind-based;option label:(recommended);headless=BLOCKED;CONDUCTOR_SESSION: true=prose+STOP;QUESTION_TUNING: true=`gstack-question-preference`,`<gstack-qid:id>`;Recoverable:undo harm?,unknown!=reversible,keep controls;Full:~/.claude/skills/gstack/references/preamble-full.md
 

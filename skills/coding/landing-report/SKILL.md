@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/landing-report/SKILL.md"
 source_path: "landing-report/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "702a6cbb56a98683eda957a0a35138d598f1e91172278bad52c3d84b0c426049"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "c470c827a090affd9b5f837de83f57e331450faa526bacbe3bb1652ccd864a55"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -18,7 +18,7 @@ safety_flags: []
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/landing-report/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/landing-report/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/landing-report/sections/preamble.md`
 
@@ -95,7 +95,7 @@ Call the util once per bump level into a private per-run directory:
 ```bash
 LANDING_DIR=$(mktemp -d "${TMPDIR:-/tmp}/gstack-landing.XXXXXX") || exit 1
 for LEVEL in micro patch minor major; do
-  bun --no-env-file --config=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version \
+  bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run ~/.claude/skills/gstack/bin/gstack-next-version \
     --base "$BASE_BRANCH" \
     --bump "$LEVEL" \
     ${BASE_VERSION:+--current-version} ${BASE_VERSION:+"$BASE_VERSION"} \

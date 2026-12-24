@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md"
 source_path: "office-hours/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "295e1b398b79eb4f628f6f07d735a776a8bd1dd25cbd1beab24e315d97e3508f"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "baf147d3e099b7bd2cfee5c1982f148ab4a6ca3fd48157d208f52d8831be6d13"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:dangerous-command","medium:external-request","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:dangerous-command","medium:dangerous-command","medium:ext
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/office-hours/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/office-hours/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/office-hours/sections/preamble.md`
 

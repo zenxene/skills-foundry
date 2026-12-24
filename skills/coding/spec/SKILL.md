@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/spec/SKILL.md"
 source_path: "spec/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "7ffcc0fe4b7c2a6f21f32cad0a5d36286242d29c86bd5496f31fdeb27b267f42"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "b6a5c7c2562e63564e7a947b6514ee9473ba59db5d7dd6873c6f1560951562ee"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:credential-access","medium:credential-access","medium:dan
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/spec/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/spec/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/spec/sections/preamble.md`
 
@@ -552,7 +552,7 @@ Add to the standard template:
   passed the "is this worth building" bar.
 - **After `/spec`:** if the spec describes architectural or design risk that
   needs review before implementation starts, suggest `/plan-eng-review` (or
-  `/autoplan` for the full review gauntlet).
+  `/autoplan --full` for the full review gauntlet).
 - **For implementation:** the issue itself is the handoff. The implementer can
   open it and execute without re-asking the user.
   **Implementation model:** relay model/source from `"$HOME/.claude/skills/gstack/bin/gstack-models" resolve --role implementation --provider anthropic`. gstack cannot change this session. Recommend only; no spawn or config edits unless asked. On error, relay its repair, not a model. [Policy setup](https://github.com/garrytan/gstack/blob/main/docs/model-policy.md).

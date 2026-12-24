@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md"
 source_path: "plan-ceo-review/SKILL.md"
-collected_at: "2026-12-21T07:15:58.926Z"
-raw_sha256: "a242242c557d16f9c8e22a82c1725447fdcd82ea050b348d45d5b24e8e240178"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "5e89c6c168b04e5e2d6fbe0053158e895e5a006da13132e3273ed03b7b567e06"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request"]
 ---
@@ -18,7 +18,7 @@ safety_flags: ["medium:dangerous-command","low:external-request","low:external-r
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/plan-ceo-review/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/plan-ceo-review/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/plan-ceo-review/sections/preamble.md`
 
@@ -85,7 +85,7 @@ Review only. Do not change code or implement.
 * Prefer the smallest clear diff; broken foundations may need a rewrite under directive #9.
 * Data models follow their queries, integrity rules and update boundaries, not file count: fields queried, constrained or updated on their own get explicit columns or tables; JSON suits a document read and written whole.
 * New codepaths need logs, metrics or traces and threat modeling.
-* Concrete harm only: never invent restrictions without concrete named harm (e.g. public exposure, unauthorized external send, secret leak, authz/injection/DoS, data loss/destructive action, spend, or account risk; vague caution/unconfirmed policy is not harm). Authorized analysis sending the user's own/internal records to configured AI model endpoints is not public exposure (still flag explicit opt-outs, public commits/posts, secret leaks, destructive actions, or product code routing end-user data to unauthorized third parties). Narrowing options state coverage cost and never default `(recommended)` without named harm.
+* Concrete harm only: never invent restrictions without concrete named harm (e.g. public exposure, public commits/posts, unauthorized external send, secret leak, authz/injection/DoS, data loss/destructive actions, spend, or account risk; vague caution/unconfirmed policy is not harm). Text a user wrote or imported reaching a model they configured is how the product works: never a finding, a higher severity, or a reason to hold or block. Still report code that ignores their exclusions or off switches, uses a provider or budget they didn't set, leaks a password or key, or shows one person's data to another. Narrowing options state coverage cost and never default `(recommended)` without named harm.
 * Plan partial deploys, rollbacks, and ASCII comments for complex state/pipelines.
 
 ## Priority hierarchy

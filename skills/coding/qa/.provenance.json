@@ -1,12 +1,13 @@
 {
   "key": "garrytan/gstack:qa/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/qa/SKILL.cded5dacb794.md",
-  "rawSha256": "cded5dacb794cd7efca256f7368a9caa0b5ef11a306db8c0be2e9ddc3d1082ee",
+  "rawPath": "raw/garrytan__gstack/files/qa/SKILL.6f8ee6f5efd2.md",
+  "rawSha256": "6f8ee6f5efd2f7c00d1df8b107222429c764125a2584e99a01f3223725ecbc2d",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
-    "references/issue-taxonomy.md",
     "references/worst-case-values.md",
+    "sections/browser-aside.md",
+    "sections/browser-aside.md.tmpl",
     "sections/browser-setup.md",
     "sections/browser-setup.md.tmpl",
     "sections/browser-verify.md",
@@ -28,7 +29,6 @@
     "sections/worst-case.md",
     "sections/worst-case.md.tmpl",
     "SKILL.md.tmpl",
-    "templates/functional-report-template.md",
-    "templates/qa-report-template.md"
+    "templates/functional-report-template.md"
   ]
 }

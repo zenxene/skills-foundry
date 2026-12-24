@@ -1,9 +1,0 @@
-{
-  "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/packages/skills-catalog/catalog/bundled/paperclip-operations/status-card-query/SKILL.md",
-  "rawSha256": "c4ab7619252d36ef8a4f1892a721fd52223ca567680eeed4820ffa69e2891395",
-  "generatedBy": "curate.mjs",
-  "files": [
-    "SKILL.md"
-  ]
-}

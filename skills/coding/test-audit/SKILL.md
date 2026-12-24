@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md"
 source_path: "test-audit/SKILL.md"
-collected_at: "2026-12-21T07:15:58.926Z"
-raw_sha256: "600e7caf0ad8f639bcdc6c1c8a538a570c3b07db5dc4d5aba2fdef36c255d174"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "c83e8b782e5ea8827509281a367ee195501d224d1a86aa312e9c9a3eecbc14e5"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -16,7 +16,7 @@ safety_flags: []
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/test-audit/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/test-audit/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/test-audit/sections/preamble.md`
 

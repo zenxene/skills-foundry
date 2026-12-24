@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md"
 source_path: "skillify/SKILL.md"
-collected_at: "2026-12-17T07:18:09.332Z"
-raw_sha256: "482de7eb5621935261d37295a2e62479204a32b3973e71bc73c0293dc8418c8b"
+collected_at: "2026-12-24T07:26:26.365Z"
+raw_sha256: "db856093a665fd18a11b1287038ecf509a65af266e53293e40d667a32ff1542f"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -16,7 +16,7 @@ safety_flags: []
 
 ## Shared preamble (load first)
 
-This skill follows gstack shared preamble `45dd687aefbf` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/skillify/sections/preamble.md` in full before the command below.
+This skill follows gstack shared preamble `06283b2a5fac` (Claims Need Evidence, ground rules, state root, completion status and AskUserQuestion pointer). A section or subsection here with a shared heading replaces the shared one. Unless the next line loaded that file: if your Read of that file, headed by this id, is still in context, do not read it again; otherwise Read `~/.claude/skills/gstack/skillify/sections/preamble.md` in full before the command below.
 
 !`~/.claude/skills/gstack/bin/gstack-skill-load preamble ~/.claude/skills/gstack/skillify/sections/preamble.md`
 
@@ -352,9 +352,9 @@ If the test fails:
 
 1. Read the test output. If the failure is a fixable parser bug,
    rewrite `script.ts` and `script.test.ts` (still inside the staged
-   dir) and retry — at most twice. Show the diff to the user before
+   dir) and retry. Show the diff to the user before
    each retry.
-2. If still failing after two retries, OR the failure is an
+2. If a rewrite changes nothing, OR the failure is an
    environmental issue (SDK import, daemon connection):
 
    ```ts
