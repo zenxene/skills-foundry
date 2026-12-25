@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:skills/microsoft-teams/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/microsoft-teams/SKILL.md",
+  "rawSha256": "3b8345a5b0baadc43957351f96bf868fa911bac54ce9749836bf6ff938520986",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

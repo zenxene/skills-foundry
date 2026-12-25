@@ -1,13 +1,13 @@
 ---
 name: "plan-design-review"
-description: "Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, review ux plan. (gstack)"
+description: "Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack)"
 category: coding
 license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md"
 source_path: "plan-design-review/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "3bfe27cfb298545f13abc62c26727f281dc484c4300e1dec2a5da18fad475ed5"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "59bda62186e7129df6ee5ce6fb2bd816acafa8f149650ff9ac32c90022f2bad9"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request","low:external-request"]
 ---

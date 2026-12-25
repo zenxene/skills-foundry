@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md"
 source_path: "retro/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "7dc0aa400f9efdc74925d8cbbb6cc7d7abfb68f239b05c772c5071b67eafa102"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "fdb19b31951a36735768e82af0104a655ecdb1737f0f301244fc53cb89efdce6"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -294,8 +294,8 @@ Conditional rows (skip each when its input is absent or empty in the window):
 
 ```
 | Backlog Health | N open (X P0/P1, Y P2) · Z completed this period |
-| Skill Usage | /gstack-ship(12) /qa(8) /review(5) · 3 safety hook fires |
-| Friction by skill | /gstack-ship 7 in 12 runs (4 questions, 3 aborts) · /qa 5 in 6 (5 questions) |
+| Skill Usage | /gstack-ship(12) /browse(8) /review(5) · 3 safety hook fires |
+| Friction by skill | /gstack-ship 7 in 12 runs (4 questions, 3 aborts) · /browse 5 in 6 (5 questions) |
 | Eureka Moments | 2 this period |
 ```
 

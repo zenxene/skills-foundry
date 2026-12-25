@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md"
 source_path: "skills/paperclip/SKILL.md"
-collected_at: "2026-12-23T07:14:55.927Z"
-raw_sha256: "6bf74c293097705eeab8bc75abac00a57846fab441d97be94d141435c5570d3e"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "7ae2710583b7f10639b835efd0d30ac9811a2034f282f4085123b2e76cafe65d"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","medium:credential-access","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -278,6 +278,14 @@ Headers: X-Paperclip-Run-Id: $PAPERCLIP_RUN_ID
 - **`instructions`** must stand on their own: what each run should do and deliver, written out in full (no `{{placeholders}}`). Each run starts fresh from them.
 - **`message`** is one plain sentence in your own voice. Say "task" and "routine"; never "issue", cron, trigger or other internals.
 - The person sees a card with your offer and can accept or decline. Accepting creates the routine with you as its agent, in the task's project and under the task's responsibilities. You are not woken by their answer, so do not wait for it or mention the offer in other comments.
+
+### Recommend a vetted routine template (Installable Routines)
+
+When Installable Routines is enabled (`enableInstallableRoutines`), Paperclip exposes a vetted routine template catalog alongside bespoke routine offers:
+
+- **Search first:** Call `search_routine_templates` (`GET /api/companies/{companyId}/routine-templates?q=&category=&connection=&role=`) to see matching templates, their company-specific connection readiness, suggested agent, and `alreadyInstalled` status. Skip templates where `alreadyInstalled: true` unless the person explicitly asks for another copy.
+- **Inspect before recommending:** Call `get_routine_template` (`GET /api/companies/{companyId}/routine-templates/{templateRef}`) to read the full `instructions`, `setupFields` (with auto-filled defaults), and `defaultSchedule`.
+- **Drop an inline recommendation card:** Call `recommend_routine_template` (`POST /api/issues/{issueId}/routine-template-offers` with `templateRef`, one plain-language `reason`, `idempotencyKey`, and optional `title`, `assigneeAgentId`, `projectId`, `schedule`, `timezone`, `setupValues`, or `customizedInstructions`). The card is inline and non-blocking; the person can customize and install or dismiss it in one click without waking you.
 
 ### Areas and responsibilities
 

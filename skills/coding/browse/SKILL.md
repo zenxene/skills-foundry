@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md"
 source_path: "browse/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "04abe2ce78c470251d6a35669b04736cba5716d151305ce040a3d392ef58f7b7"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "ae2adb76c5ae6b27580ffec7098627078521377c34f94620a423747883cf4354"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:external-request","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:prompt-injection","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -297,10 +297,10 @@ sections. Read a section in full before doing its step; do not work from memory.
 
 ## What this skill is for
 
-One-off browser work that does not deserve a full /qa or /design-review pass: open a URL
+One-off browser work that needs no skill of its own: open a URL
 and report what loads, click through a flow and say what changed, grab a screenshot for a
 bug report, check a page for console errors, confirm a deploy actually rendered. The
-bigger skills (/qa, /qa-only, /design-review, /scrape, /benchmark, /canary) drive the
+bigger skills (/scrape, /benchmark, /canary) drive the
 same browser under the same contract — reach for them when you need their rubric, not
 just eyes.
 

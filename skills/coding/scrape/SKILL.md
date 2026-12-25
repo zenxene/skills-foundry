@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md"
 source_path: "scrape/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "9096332f60ee54384ded252d9a271222e558c5c43088561b0b43d63d76910766"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "9bffb16d38a96f3e46b8cfe359c40959ca6616d45ff91732702f1dc792b5532e"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -191,7 +191,7 @@ If the intent implies writes — verbs like *submit*, *post*, *send*, *log
 in*, *click X*, *fill the form*, *delete*, *create*, *order*, *book* —
 respond:
 
-> "/scrape is read-only. For a mutating flow, ask for a /qa flow (it
+> "/scrape is read-only. For a mutating flow, use /browse (it
 > drives the same Aside browser under the mutating-action consent rule) or
 > drive it yourself in Aside."
 
@@ -303,7 +303,7 @@ blindly.
 
 ## What this skill does NOT do
 
-- Mutating actions (ask for a /qa flow, or the user drives it in Aside)
+- Mutating actions (use /browse, or the user drives it in Aside)
 - Sign-in the user has not already done in Aside — no typed credentials
   (fallback browser only: /setup-browser-cookies or `$B handoff`)
 - Multi-page crawls (this is one page per call)

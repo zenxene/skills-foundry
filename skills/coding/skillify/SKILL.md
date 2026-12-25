@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md"
 source_path: "skillify/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "db856093a665fd18a11b1287038ecf509a65af266e53293e40d667a32ff1542f"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "3a66d6057680c8a2808f884d88407d6bb096b0bd54ad10a7e834ea724f497409"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -459,7 +459,7 @@ End the skill with one line: "Skill '<name>' committed at <tier>. Future
 ## What this skill does NOT do
 
 - Codify match-path /scrape results (matched skills are already codified)
-- Codify mutating flows (drive those with /qa)
+- Codify mutating flows (drive those with /browse)
 - Run skills (that's `$B skill run` — codified skills are run via /scrape's
   match path or directly)
 - Edit existing skills ($EDITOR + the skill dir is the surface — `$B skill

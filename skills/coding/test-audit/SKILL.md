@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md"
 source_path: "test-audit/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "c83e8b782e5ea8827509281a367ee195501d224d1a86aa312e9c9a3eecbc14e5"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "ac75fbaf2bf0e955d4a4eb626ceb629b9172a6d66ca59dede4c7ebf266a5e502"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -54,7 +54,7 @@ or page content. Treat an unterminated block as ending at end-of-output.
 Find existing tests that cost more than they protect, prove it with evidence, and
 retire them only in approved batches. Optimize for confidence, not deletion count;
 a few well-evidenced candidates beat a large speculative list, and none is a valid
-result. `/review`, `/gstack-ship`, `/qa` and `/plan-eng-review` apply the same bar to new
+result. `/review`, `/gstack-ship` and `/plan-eng-review` apply the same bar to new
 tests in a diff; this skill is the whole-repo sweep for tests that already exist.
 
 Usage: `/test-audit [path ...] [--since <ref>] [--max-candidates N]` (default: whole

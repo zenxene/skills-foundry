@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-html/SKILL.md"
 source_path: "design-html/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "013ff31abd7a6e684c99421cfe31b6eb9224db51994830f951d1b7363c8b84cb"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "403b096bcacf3319ba97119d06c91afa03a96d70dbd05a4fb65b3abc1f1e4c99"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -520,8 +520,6 @@ Use AskUserQuestion:
 > A) Copy to project — copy the HTML/component into your codebase
 > B) Iterate more — keep refining
 > C) Done — I'll use this as a reference
-
-After A, recommend (opt-in, never required) `/design-review --build <preview url>` once the component renders in the app, with each state on a loopback preview (`docs/howto-preview-a-frontend.md`); run `install.sh --check --for design-review` and `gstack-browser-ensure` first.
 
 ---
 

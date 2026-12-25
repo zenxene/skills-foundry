@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 124027,
-  "forks": 20711,
+  "stars": 124238,
+  "forks": 20752,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-24T07:26:26.365Z",
+  "lastCollectedAt": "2026-12-25T07:40:02.666Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -71,6 +71,18 @@
             "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/LICENSE"
           }
         ],
+        "skipped": []
+      }
+    },
+    {
+      "path": "skills/microsoft-teams/SKILL.md",
+      "rawPath": "files/skills/microsoft-teams/SKILL.md",
+      "sha256": "3b8345a5b0baadc43957351f96bf868fa911bac54ce9749836bf6ff938520986",
+      "bytes": 6778,
+      "fetchedAt": "2026-12-25T07:40:02.666Z",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/microsoft-teams/SKILL.md",
+      "bundle": {
+        "files": [],
         "skipped": []
       }
     },
@@ -206,11 +218,12 @@
     },
     {
       "path": "skills/paperclip-proactive-automation/SKILL.md",
-      "rawPath": "files/skills/paperclip-proactive-automation/SKILL.md",
-      "sha256": "3aad69f0f5b9b1ab7db368bea603d35449b8ff10aab972bd69868f1f0fade14c",
-      "bytes": 11614,
-      "fetchedAt": "2026-12-15T20:20:23.818Z",
+      "rawPath": "files/skills/paperclip-proactive-automation/SKILL.c6a5f3778bd1.md",
+      "sha256": "c6a5f3778bd15f7acd2fe8ca7d8e3348783fdec818ce4c006e10554e4427b43b",
+      "bytes": 12700,
+      "fetchedAt": "2026-12-25T07:40:02.666Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-proactive-automation/SKILL.md",
+      "previousSha256": "3aad69f0f5b9b1ab7db368bea603d35449b8ff10aab972bd69868f1f0fade14c",
       "bundle": {
         "files": [],
         "skipped": []
@@ -218,23 +231,24 @@
     },
     {
       "path": "skills/paperclip/SKILL.md",
-      "rawPath": "files/skills/paperclip/SKILL.6bf74c293097.md",
-      "sha256": "6bf74c293097705eeab8bc75abac00a57846fab441d97be94d141435c5570d3e",
-      "bytes": 88370,
-      "fetchedAt": "2026-12-23T07:14:55.927Z",
+      "rawPath": "files/skills/paperclip/SKILL.7ae2710583b7.md",
+      "sha256": "7ae2710583b7f10639b835efd0d30ac9811a2034f282f4085123b2e76cafe65d",
+      "bytes": 89614,
+      "fetchedAt": "2026-12-25T07:40:02.666Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
+      "previousSha256": "6bf74c293097705eeab8bc75abac00a57846fab441d97be94d141435c5570d3e",
       "bundle": {
         "files": [
           {
             "path": "skills/paperclip/references/api-reference.md",
             "relPath": "references/api-reference.md",
-            "rawPath": "files/skills/paperclip/references/api-reference.74a9579aef17.md",
-            "sha256": "74a9579aef171ce6726b6e7a1ca896889594beb2527c3964af66fa74e9907bdc",
-            "bytes": 117766,
+            "rawPath": "files/skills/paperclip/references/api-reference.a892c6bfeea5.md",
+            "sha256": "a892c6bfeea5a94fbeda013cee5fdc498a6137e099df4665187422d9b4ee91a2",
+            "bytes": 119854,
             "executable": false,
-            "fetchedAt": "2026-12-18T06:34:53.193Z",
+            "fetchedAt": "2026-12-25T07:40:02.666Z",
             "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/references/api-reference.md",
-            "previousSha256": "51c1cc3c301feeb1087c0547f850085c7606f36ed3d26f548a70ef471514898f"
+            "previousSha256": "74a9579aef171ce6726b6e7a1ca896889594beb2527c3964af66fa74e9907bdc"
           },
           {
             "path": "skills/paperclip/references/artifacts.md",
@@ -1532,11 +1546,12 @@
     },
     {
       "path": ".agents/skills/fix-failed-paperclip-run/SKILL.md",
-      "rawPath": "files/.agents/skills/fix-failed-paperclip-run/SKILL.md",
-      "sha256": "6047bc841950ec7a52a1e2ee9990bc76af1789a57efdeb3413f31bad42527fb9",
-      "bytes": 15866,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/.agents/skills/fix-failed-paperclip-run/SKILL.9823e2a5fc26.md",
+      "sha256": "9823e2a5fc268794c62d0603952e0f4c35cbcdcafd1027f33ef13993aa92e9f1",
+      "bytes": 17147,
+      "fetchedAt": "2026-12-25T07:40:02.666Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-failed-paperclip-run/SKILL.md",
+      "previousSha256": "6047bc841950ec7a52a1e2ee9990bc76af1789a57efdeb3413f31bad42527fb9",
       "bundle": {
         "files": [
           {
@@ -2998,7 +3013,6 @@
       "bytes": 16690,
       "fetchedAt": "2026-12-24T07:26:26.365Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
-      "previousSha256": "9a30b88841b9b172527f09094356bdb77c37341444dedc5435dd2b9f17ba994f",
       "bundle": {
         "files": [],
         "skipped": []

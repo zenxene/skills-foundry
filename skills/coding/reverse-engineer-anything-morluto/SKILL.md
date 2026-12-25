@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
 source_path: ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
-collected_at: "2026-12-21T07:15:58.926Z"
-raw_sha256: "6ff5f0c9a731da5d6272bebf950fa2f5ee5c032c8885ea5bc54be5de6885459f"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "1f241075d60b1006bc7c411a25a541943d0cb10f01a58b67df015a389097a9a8"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -271,6 +271,8 @@ explicit path or endpoint and do not need it.
     [EVM bytecode guide](https://github.com/morluto/rea/blob/main/docs/guides/evm/evm-bytecode.md).
   - Solidity metadata comparison. `verify_solidity_metadata`.
     [metadata guide](https://github.com/morluto/rea/blob/main/docs/guides/evm/solidity-metadata.md).
+  - Solidity source lines for bytecode PCs. `map_solidity_source`.
+    [source mapping guide](https://github.com/morluto/rea/blob/main/docs/guides/evm/solidity-metadata.md#map-bytecode-pcs-to-source).
   - Go binaries. `inspect_go_binary`.
     [Go binary guide](https://github.com/morluto/rea/blob/main/docs/guides/native/go-binaries.md).
   - Rust binaries. `inspect_rust_binary`.

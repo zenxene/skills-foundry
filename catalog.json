@@ -1,7 +1,7 @@
 {
   "generatedBy": "curate.mjs",
   "counts": {
-    "curated": 403,
+    "curated": 401,
     "quarantined": 4,
     "duplicate-of": 6
   },
@@ -36,7 +36,7 @@
       "sourcePath": ".agents/skills/add-product-e2e-eval/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/add-product-e2e-eval/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "2246b9d7feb87c1635dad5b185d755ba47c74d22a6a00aaef0f47c86a8cad5a4",
@@ -88,7 +88,7 @@
       "sourcePath": "test/fixtures/context-bill/tree-a/alpha/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/alpha/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "62f83cef9ac668b5b148813ae23b015f8df662a4f9fab194968e1c4a7ea01f86",
@@ -1830,7 +1830,7 @@
       "sourcePath": "autoplan/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/autoplan/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "6eb8dec9299cf24baf12798e6429455e2fe9c4276c5690607015ef2b0f8228e5",
@@ -1958,7 +1958,7 @@
       "sourcePath": "benchmark/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "7def0a0115c323106d39b90556f909068226ac7f3d02fc062cbaeb3553a045fe",
@@ -2048,7 +2048,7 @@
       "sourcePath": "benchmark-models/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "acf2724890434b004a237c715eb7114ea3043e0cba09688c3b3058778325f702",
@@ -2108,7 +2108,7 @@
       "sourcePath": "test/fixtures/context-bill/tree-a/beta/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/test/fixtures/context-bill/tree-a/beta/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "b7f1b6821ff7d715d9994ae46e521d6128c84544e7f0e3d36b468420aa7a7071",
@@ -2762,7 +2762,7 @@
         {
           "relPath": "test/",
           "reason": "over-bundle-cap",
-          "count": 246,
+          "count": 242,
           "examples": [
             "test/activity.test.ts",
             "test/address-guard.test.ts",
@@ -2776,11 +2776,11 @@
       "sourcePath": "browse/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "04abe2ce78c470251d6a35669b04736cba5716d151305ce040a3d392ef58f7b7",
-      "rawPath": "raw/garrytan__gstack/files/browse/SKILL.04abe2ce78c4.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "ae2adb76c5ae6b27580ffec7098627078521377c34f94620a423747883cf4354",
+      "rawPath": "raw/garrytan__gstack/files/browse/SKILL.ae2adb76c5ae.md",
       "path": "skills/coding/browse/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/browse/SKILL.md",
       "dependencies": [
@@ -2809,8 +2809,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/browse/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/browse/SKILL.md",
-          "sha256": "f00aec6beab6b000df62b49f98798de30dd03ce4e7c66ba4e2b058cded5ff03e",
-          "bytes": 35245
+          "sha256": "5bddcc81897ce1f9add253908259bbd56d3b9bbedf6e917fe83e9c6d2d771668",
+          "bytes": 35189
         },
         {
           "relPath": "bin/find-browse",
@@ -2876,8 +2876,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/browse/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/browse/SKILL.md.tmpl",
-          "sha256": "c7faace8d6507aef9674786abd258958403ab0797706080ee38b83aacb6a4715",
-          "bytes": 6234
+          "sha256": "5cbf5ddeedcb9bc87cba4e0cb9d5a3b63bbf8da83226b84ab93a32f98348541f",
+          "bytes": 6178
         },
         {
           "relPath": "src/action-settle.ts",
@@ -3457,8 +3457,8 @@
           "relPath": "src/snapshot.ts",
           "path": "skills/coding/browse/src/snapshot.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/browse/src/snapshot.ts",
-          "sha256": "6cdc6e74e8ed82ad34d8c5a5de1d14423bfff30c0d395242049ab9ba3f060e95",
-          "bytes": 37128
+          "sha256": "46dfe644f17aacaa5f4061b8d8d68222e2d71b32c94cb8f820e22236efa058be",
+          "bytes": 37123
         },
         {
           "relPath": "src/socks-bridge.ts",
@@ -3533,7 +3533,7 @@
       "sourcePath": "build-check/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "bf63fdc848f8dd8ec0c39bf5e0e5e1be5c8b18fbc8e72693e1fcd5a380e5b1bc",
@@ -3606,7 +3606,7 @@
       "sourcePath": "canary/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/canary/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "d7cb897f2125b832d2242138106ac0ac397ca890858e6b44b8184e374a98a3a7",
@@ -3670,218 +3670,41 @@
     {
       "key": "garrytan/gstack:captain/SKILL.md",
       "name": "captain",
-      "description": "Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack)",
+      "description": "Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack)",
       "category": "coding",
       "status": "curated",
       "reason": null,
       "flags": [],
       "skippedFiles": [],
-      "missingReferences": [
-        {
-          "reference": "docs/captain-without-capy.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "docs/shelved-attempt.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "docs/ship-policy.md",
-          "reason": "referenced but not in source bundle"
-        }
-      ],
+      "missingReferences": [],
       "bundleCollected": true,
       "sourceRepo": "garrytan/gstack",
       "sourcePath": "captain/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "f2ee7cd273b73ca4caca493ad1deb4bddebed92a13881d6c671408f8883c4479",
-      "rawPath": "raw/garrytan__gstack/files/captain/SKILL.f2ee7cd273b7.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "5d950925c433d3dfbe39ba80cca19d0870cdaa4d2329e54f473c53aca4792090",
+      "rawPath": "raw/garrytan__gstack/files/captain/SKILL.5d950925c433.md",
       "path": "skills/coding/captain/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/SKILL.md",
-      "dependencies": [
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "capy/skill/gstack/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:capy/skill/gstack/SKILL.md",
-          "name": "gstack-garrytan",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "../../crew/docs/captain.md",
-          "resolvedPath": "crew/docs/captain.md",
-          "kind": "repo-file",
-          "status": "not-collected"
-        },
-        {
-          "reference": "../../ETHOS.md",
-          "resolvedPath": "ETHOS.md",
-          "kind": "repo-file",
-          "status": "not-collected"
-        },
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:SKILL.md",
-          "name": "gstack",
-          "status": "curated",
-          "via": "name-reference"
-        }
-      ],
-      "bundleComplete": false,
+      "dependencies": [],
+      "bundleComplete": true,
       "files": [
         {
           "relPath": "SKILL.md",
           "path": "skills/coding/captain/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/SKILL.md",
-          "sha256": "388987b016dcba0eebfd0d3a73d3a66a1f87406e541f41d19d2ae57836e0364f",
-          "bytes": 27833
-        },
-        {
-          "relPath": "sections/preamble.md",
-          "path": "skills/coding/captain/sections/preamble.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/sections/preamble.md",
-          "sha256": "067348ad0e58df859851387698ad0b9663ccdee42a1a31ea524495894762b941",
-          "bytes": 1352
+          "sha256": "f04dda478f165892e6fa995feb27021db6e21ee9522b74a7cf1134719a2513dd",
+          "bytes": 6740
         },
         {
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/captain/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/SKILL.md.tmpl",
-          "sha256": "9fe5f619c4cf3f842db0c7b1c8f8d59047f29f940e7c9ad3d35cc55118ae8619",
-          "bytes": 25570
-        },
-        {
-          "relPath": "templates/AGENTS.md",
-          "path": "skills/coding/captain/templates/AGENTS.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/AGENTS.md",
-          "sha256": "2ef75058cb7ea46a83aa9f9e79afeaff03c120cd2228b9d08d804c7a72a6c233",
-          "bytes": 2184
-        },
-        {
-          "relPath": "templates/automation-flaky-pass.md",
-          "path": "skills/coding/captain/templates/automation-flaky-pass.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/automation-flaky-pass.md",
-          "sha256": "fc073877a02c5806da19fb0bf4b829c06b02c670588eb5e5a78fec962902253c",
-          "bytes": 2777
-        },
-        {
-          "relPath": "templates/automation-issue-intake.md",
-          "path": "skills/coding/captain/templates/automation-issue-intake.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/automation-issue-intake.md",
-          "sha256": "5b1e1355cd24b5ed066f5881ad00aedddc9bdecef14a9a49f9688d7d4a37832d",
-          "bytes": 5208
-        },
-        {
-          "relPath": "templates/brief.md",
-          "path": "skills/coding/captain/templates/brief.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/brief.md",
-          "sha256": "468adcf8747c1f22a7f9e0b544d17a75a5c036637594a7391ee6ecb3df1cd47a",
-          "bytes": 4850
-        },
-        {
-          "relPath": "templates/CREW.md",
-          "path": "skills/coding/captain/templates/CREW.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/CREW.md",
-          "sha256": "727f1a8b6ed8600da341ad3aac5635be692bf7a7d2ff804ac3a269f5cff7629a",
-          "bytes": 10370
-        },
-        {
-          "relPath": "templates/DIGEST.md",
-          "path": "skills/coding/captain/templates/DIGEST.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/DIGEST.md",
-          "sha256": "81e8b57d41c170e37f26b1c39ab24a2d63d1b68b2dfb121125f69cf97ccef326",
-          "bytes": 1230
-        },
-        {
-          "relPath": "templates/flaky-ledger.md",
-          "path": "skills/coding/captain/templates/flaky-ledger.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/flaky-ledger.md",
-          "sha256": "475465acc6b34952dee1aaa8438d261c708abe8374f3135a18e2324cace082f6",
-          "bytes": 1089
-        },
-        {
-          "relPath": "templates/merge-ask.md",
-          "path": "skills/coding/captain/templates/merge-ask.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/merge-ask.md",
-          "sha256": "a740878b0fff754d3844b94d7f5bd0c75ffb93c434c1ea8fda69a8f42fb95bdd",
-          "bytes": 1153
-        },
-        {
-          "relPath": "templates/merge-train-peer.md",
-          "path": "skills/coding/captain/templates/merge-train-peer.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/merge-train-peer.md",
-          "sha256": "a76af10c5da7456a5c90738310cf2f23fc335fbb13205443a560428510c528bc",
-          "bytes": 2580
-        },
-        {
-          "relPath": "templates/NOTES.md",
-          "path": "skills/coding/captain/templates/NOTES.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/NOTES.md",
-          "sha256": "f30e789679eae4361ffc340d2cb77acfe93bfa6cd93def5538043222de53e4a2",
-          "bytes": 912
-        },
-        {
-          "relPath": "templates/plan-ask.md",
-          "path": "skills/coding/captain/templates/plan-ask.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/plan-ask.md",
-          "sha256": "f381516237c8e52f27578cee5275c782a2153a16ad7d3a99ab4da266d4fd4868",
-          "bytes": 1769
-        },
-        {
-          "relPath": "templates/postmortem.md",
-          "path": "skills/coding/captain/templates/postmortem.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/postmortem.md",
-          "sha256": "2c53a79b94089742903c755b7d7566261c56bb92c911bd7a0895230d36bb76e5",
-          "bytes": 3616
-        },
-        {
-          "relPath": "templates/READY.md",
-          "path": "skills/coding/captain/templates/READY.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/READY.md",
-          "sha256": "6bd953f1b9529de16c8ab38015227b05319d7a901ed05b4ab13861d700c67b25",
-          "bytes": 3880
-        },
-        {
-          "relPath": "templates/report.md",
-          "path": "skills/coding/captain/templates/report.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/report.md",
-          "sha256": "ab7fe8603dd702c9f8db3b00eb6dc93f07e47619e2e8368f3e52d561ad0079a6",
-          "bytes": 1900
-        },
-        {
-          "relPath": "templates/self-audit.md",
-          "path": "skills/coding/captain/templates/self-audit.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/self-audit.md",
-          "sha256": "9106c93be2ef07d340fc426e25fc9ae8b11aba976ca4f78df4e0ccb4fc2b217d",
-          "bytes": 3330
-        },
-        {
-          "relPath": "templates/slot-call.md",
-          "path": "skills/coding/captain/templates/slot-call.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/slot-call.md",
-          "sha256": "bd44f28d06e9ead2ce57898e9e5853c566d12a224d1151e23683cd0d15009d0e",
-          "bytes": 1951
-        },
-        {
-          "relPath": "templates/spend-audit.md",
-          "path": "skills/coding/captain/templates/spend-audit.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/spend-audit.md",
-          "sha256": "c35a714ee4f8880f92a7c6f82f6f7af16985f4b23f6a0c9af08f3516f0f0dda6",
-          "bytes": 8903
-        },
-        {
-          "relPath": "templates/spend-ceiling.md",
-          "path": "skills/coding/captain/templates/spend-ceiling.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/captain/templates/spend-ceiling.md",
-          "sha256": "fa9f5cd71db497a61bc960cbc45dd6074412b107873ed33f10f0a19c6042f179",
-          "bytes": 6451
+          "sha256": "059a7c757e5c5acd3a5aa3a5002102f2b21433ef8912f9586d328239aaa51924",
+          "bytes": 6394
         }
       ]
     },
@@ -4237,7 +4060,7 @@
       "sourcePath": "careful/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/careful/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "f4eb4203e4a04107a958d2e44c2078257ca30f8f63a6c9b639c51ecda6893c36",
@@ -4279,7 +4102,7 @@
       "sourcePath": ".agents/skills/check-pr/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/check-pr/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "cb86c773967c69bb02cefed278d282ec8a82b24e9addeec5f44c15c8307b7cbe",
@@ -4351,7 +4174,7 @@
       "sourcePath": "ci-audit/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "476e379422c85a6e36c60d504d1ed2aac8469ab05862a474368083af9700b7c4",
@@ -4460,7 +4283,7 @@
       "sourcePath": "codex/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/codex/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "af250753fce825aae0d09af9838a25bed068e8a64fce204a8ddb699b3f360807",
@@ -4542,15 +4365,15 @@
           "relPath": "sections/review-mode.md",
           "path": "skills/coding/codex/sections/review-mode.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/codex/sections/review-mode.md",
-          "sha256": "aced1f6e0e55db32a68f60a25da8d0cdbd64eec279f8108fda04ca7d59a8f6f3",
-          "bytes": 14117
+          "sha256": "97de4dd5c8d0dba08169f6cc57156541cdcbb421264a5bb35f8a4352fd2a387b",
+          "bytes": 14500
         },
         {
           "relPath": "sections/review-mode.md.tmpl",
           "path": "skills/coding/codex/sections/review-mode.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/codex/sections/review-mode.md.tmpl",
-          "sha256": "da78778533d7d4fb04f526271e1e2b87ce4c26a1e9a10bc905f4f61522903615",
-          "bytes": 12715
+          "sha256": "b1b800b32b772af753035acac29bf3e91916a1dfa44c3fe2bcec9f545b3256ee",
+          "bytes": 13098
         },
         {
           "relPath": "SKILL.md.tmpl",
@@ -4585,7 +4408,7 @@
       "sourcePath": "complexity-killer/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/complexity-killer/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "89ac4b3c57cc54d62357e8e30f5c64f4f2e908930591ae2184f841303c4e44bb",
@@ -4653,7 +4476,7 @@
       "sourcePath": "context-restore/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/context-restore/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "4c52eb87a4b3cb21b9b773b52d0b97bf1ee6c38530679f9c14a5aa85060f5f5a",
@@ -4734,7 +4557,7 @@
       "sourcePath": "context-save/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/context-save/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "887580ec8120aa3a69aa5d2019c27b1eae18d6ac389910e96c5474ea23345db1",
@@ -5816,7 +5639,7 @@
       "sourcePath": ".agents/skills/create-connector/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-connector/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "8e3cf0b07d157662d222811019fe01aad8b7a80c055d34f7fdec1f8e611d5e96",
@@ -5919,7 +5742,7 @@
       "sourcePath": ".agents/skills/create-issue-interaction-ui/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-issue-interaction-ui/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "8d64dd458b80585f9b95d78afbabeda08de47fed4bb2328707156d7874249ca8",
@@ -6014,7 +5837,7 @@
       "sourcePath": "design-consultation/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-consultation/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "97787d927e1b5a24a8bf49b7ab8e87245600e6a5c13396cede61a77153ccf377",
@@ -6111,7 +5934,7 @@
       "sourcePath": ".claude/skills/design-guide/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.claude/skills/design-guide/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "07781469e7a386e6c87b4453fbbf2928e7d06e30a8a9818ea0ce2498ed9301d0",
@@ -6201,10 +6024,6 @@
           "reason": "referenced but not in source bundle"
         },
         {
-          "reference": "docs/howto-preview-a-frontend.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
           "reference": "docs/state-root.md",
           "reason": "referenced but not in source bundle"
         },
@@ -6218,11 +6037,11 @@
       "sourcePath": "design-html/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-html/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "013ff31abd7a6e684c99421cfe31b6eb9224db51994830f951d1b7363c8b84cb",
-      "rawPath": "raw/garrytan__gstack/files/design-html/SKILL.013ff31abd7a.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "403b096bcacf3319ba97119d06c91afa03a96d70dbd05a4fb65b3abc1f1e4c99",
+      "rawPath": "raw/garrytan__gstack/files/design-html/SKILL.403b096bcacf.md",
       "path": "skills/coding/design-html/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-html/SKILL.md",
       "dependencies": [
@@ -6251,8 +6070,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/design-html/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-html/SKILL.md",
-          "sha256": "f3a738b5430d57fccee626ec8170fa3963c9496a6ddc6dd5aecbc263ec1a5370",
-          "bytes": 30509
+          "sha256": "56f611c88a3980f8318cd3f302e6501838ed40429a00b9bc2239bd6ce7e3be8e",
+          "bytes": 30230
         },
         {
           "relPath": "sections/craft.md",
@@ -6272,15 +6091,15 @@
           "relPath": "sections/detector-install-offer.md",
           "path": "skills/coding/design-html/sections/detector-install-offer.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-html/sections/detector-install-offer.md",
-          "sha256": "a4f2fa9557677bb0ec0f0a242570812855fd37de179fbf0bb81d681dacf41204",
-          "bytes": 3716
+          "sha256": "52293aff3aa232fd0da486757c02dc6b18ac72971366bbd6cbca783d030bbf63",
+          "bytes": 3654
         },
         {
           "relPath": "sections/detector-install-offer.md.tmpl",
           "path": "skills/coding/design-html/sections/detector-install-offer.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-html/sections/detector-install-offer.md.tmpl",
-          "sha256": "5cab78a89c6ed9d150e194308c9149487a99561ff7e2a9569c7c2881f0573090",
-          "bytes": 413
+          "sha256": "506ece635983b14a56f0926f5ec2d3a176efa224b99172cf679a8471e73fb090",
+          "bytes": 351
         },
         {
           "relPath": "sections/doctrine.md",
@@ -6328,8 +6147,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/design-html/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-html/SKILL.md.tmpl",
-          "sha256": "e9a909b6f587b8bf016b4a0603449886c9e525b52797bff96ea48f8252212c82",
-          "bytes": 19972
+          "sha256": "73f04b6f7eefb4d9d3ca209b82393fc2a2ca95bbc4947b0204d65244af315730",
+          "bytes": 19693
         }
       ]
     },
@@ -6412,7 +6231,7 @@
       "sourcePath": "design-motion/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-motion/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "62d46ff8452c3bf81c175fade7247cef9ea1cdde55ddef28d41ec5a5bed609b3",
@@ -6528,261 +6347,6 @@
       ]
     },
     {
-      "key": "garrytan/gstack:design-review/SKILL.md",
-      "name": "design-review",
-      "description": "Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)",
-      "category": "coding",
-      "status": "curated",
-      "reason": null,
-      "flags": [
-        {
-          "id": "dangerous-command",
-          "severity": "medium",
-          "note": "dynamic code execution (eval/exec)",
-          "evidence": "exec(",
-          "file": "sections/test-bootstrap.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "sections/test-bootstrap.md"
-        },
-        {
-          "id": "dangerous-command",
-          "severity": "medium",
-          "note": "dynamic code execution (eval/exec)",
-          "evidence": "exec(",
-          "file": "SKILL.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "http://127.0.0.1:5300/settings?as=owner",
-          "file": "sections/build-loop.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "http://127.0.0.1:5300/settings?as=owner",
-          "file": "sections/build-loop.md.tmpl"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://…`",
-          "file": "sections/craft-audit.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://github.com/elayadesign/redesign-skill",
-          "file": "sections/craft-audit.md.tmpl"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://gstack.dev/schemas/section-manifest.json",
-          "file": "sections/manifest.json"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://myapp.com`,",
-          "file": "SKILL.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://myapp.com`,",
-          "file": "SKILL.md.tmpl"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://github.com/garrytan/gstack/blob/main/docs/howto-preview-a-frontend.md",
-          "file": "templates/preview-fixtures.mjs"
-        }
-      ],
-      "skippedFiles": [],
-      "missingReferences": [
-        {
-          "reference": "bin/gstack-paths",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "docs/first-use-check.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "docs/state-root.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "sections/command-list.md",
-          "reason": "referenced but not in source bundle"
-        }
-      ],
-      "bundleCollected": true,
-      "sourceRepo": "garrytan/gstack",
-      "sourcePath": "design-review/SKILL.md",
-      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-review/SKILL.md",
-      "license": "MIT",
-      "stars": 145588,
-      "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "1da43d49c8286de076749718ea6c8803e859202385a4cd4160da38b63db33b9e",
-      "rawPath": "raw/garrytan__gstack/files/design-review/SKILL.1da43d49c828.md",
-      "path": "skills/coding/design-review/SKILL.md",
-      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/SKILL.md",
-      "dependencies": [
-        {
-          "reference": "browse/SKILL.md",
-          "resolvedPath": "browse/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:browse/SKILL.md",
-          "name": "browse",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "capy/skill/gstack/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:capy/skill/gstack/SKILL.md",
-          "name": "gstack-garrytan",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:SKILL.md",
-          "name": "gstack",
-          "status": "curated",
-          "via": "name-reference"
-        }
-      ],
-      "bundleComplete": false,
-      "files": [
-        {
-          "relPath": "SKILL.md",
-          "path": "skills/coding/design-review/SKILL.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/SKILL.md",
-          "sha256": "dd1c3400ce44dd090144bd7091b29a04339739f5f9d55646f850abef431146e8",
-          "bytes": 79252
-        },
-        {
-          "relPath": "sections/build-loop.md",
-          "path": "skills/coding/design-review/sections/build-loop.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/build-loop.md",
-          "sha256": "2c26f089ade267c1e074e4c1aef5d66ed4b775e4f9d6b9b19245348db1de0024",
-          "bytes": 5629
-        },
-        {
-          "relPath": "sections/build-loop.md.tmpl",
-          "path": "skills/coding/design-review/sections/build-loop.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/build-loop.md.tmpl",
-          "sha256": "ea1de4a28f8fddedee8d8760ba49053ac6f67811cfcb8a811f4667dbce834ae7",
-          "bytes": 5416
-        },
-        {
-          "relPath": "sections/craft-audit.md",
-          "path": "skills/coding/design-review/sections/craft-audit.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/craft-audit.md",
-          "sha256": "c32eda814b30b80a24aaf83a0f2a284e4b592afb6d5725243176ffb92f4d29af",
-          "bytes": 6316
-        },
-        {
-          "relPath": "sections/craft-audit.md.tmpl",
-          "path": "skills/coding/design-review/sections/craft-audit.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/craft-audit.md.tmpl",
-          "sha256": "0672e7e5a90a6a0a11457ea464df1bba22077f59d1967c63ee507b0839b5e3be",
-          "bytes": 3132
-        },
-        {
-          "relPath": "sections/manifest.json",
-          "path": "skills/coding/design-review/sections/manifest.json",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/manifest.json",
-          "sha256": "13634da540843da1af3f80bb31a399519f0f046b8148205d31313d8c74a6a5e1",
-          "bytes": 1461
-        },
-        {
-          "relPath": "sections/motion-review.md",
-          "path": "skills/coding/design-review/sections/motion-review.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/motion-review.md",
-          "sha256": "4a96042772bab986779b22fa354b657b8bede82f7d8ff6b618ac67556db1ca31",
-          "bytes": 3081
-        },
-        {
-          "relPath": "sections/motion-review.md.tmpl",
-          "path": "skills/coding/design-review/sections/motion-review.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/motion-review.md.tmpl",
-          "sha256": "ff7c3b6c10e6500f44384eff06d6878bf2e630d3c73290cf3b135ba57374207d",
-          "bytes": 1054
-        },
-        {
-          "relPath": "sections/outside-voices.md",
-          "path": "skills/coding/design-review/sections/outside-voices.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/outside-voices.md",
-          "sha256": "41c145bba59609e320439c382dc91c163b98ae6fa2943beebb5e32ae47836bf7",
-          "bytes": 10572
-        },
-        {
-          "relPath": "sections/outside-voices.md.tmpl",
-          "path": "skills/coding/design-review/sections/outside-voices.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/outside-voices.md.tmpl",
-          "sha256": "67d06edb059271e8c9df4f307175e244f4c782f069f5b1b1807f37a50bafdb95",
-          "bytes": 26
-        },
-        {
-          "relPath": "sections/preamble.md",
-          "path": "skills/coding/design-review/sections/preamble.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/preamble.md",
-          "sha256": "067348ad0e58df859851387698ad0b9663ccdee42a1a31ea524495894762b941",
-          "bytes": 1352
-        },
-        {
-          "relPath": "sections/test-bootstrap.md",
-          "path": "skills/coding/design-review/sections/test-bootstrap.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/test-bootstrap.md",
-          "sha256": "4af235688e028466e7fe4fa783fae143327e2b0750d0d5e4e6d6bdbdba9a3142",
-          "bytes": 15896
-        },
-        {
-          "relPath": "sections/test-bootstrap.md.tmpl",
-          "path": "skills/coding/design-review/sections/test-bootstrap.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/sections/test-bootstrap.md.tmpl",
-          "sha256": "96f3c95ada2d717380b04d2a7f3ae7b1cc97b5d6f5bdad3a164d34a54e03120c",
-          "bytes": 19
-        },
-        {
-          "relPath": "SKILL.md.tmpl",
-          "path": "skills/coding/design-review/SKILL.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/SKILL.md.tmpl",
-          "sha256": "b42a2fa9c31b67d5527ef597c3416b3bfb85b31f2504e32fa54cb58befad2312",
-          "bytes": 13047
-        },
-        {
-          "relPath": "templates/preview-fixtures.mjs",
-          "path": "skills/coding/design-review/templates/preview-fixtures.mjs",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/design-review/templates/preview-fixtures.mjs",
-          "sha256": "3955ce18085f212009083c98d1a43ccd28aeaf6543cfafe7efa0368a6912b603",
-          "bytes": 16661
-        }
-      ]
-    },
-    {
       "key": "garrytan/gstack:design-shotgun/SKILL.md",
       "name": "design-shotgun",
       "description": "Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack)",
@@ -6849,7 +6413,7 @@
       "sourcePath": "design-shotgun/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-shotgun/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "fb7a9378dffcb753550ec333b37066f611f7d98f7dea887042f349c09924f8ee",
@@ -6963,7 +6527,7 @@
       "sourcePath": "design-taste/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-taste/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "5bf88e325c5d16ef4b2bbee6696fbd6bc1171f51f2d68a91aae1e734e6b991d5",
@@ -7023,7 +6587,7 @@
       "sourcePath": "deslop-shared-libs/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/deslop-shared-libs/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "6067310976c12e5c656522e2972c467c2f24326bb4f06cb34d484cb75cdad9e2",
@@ -7096,7 +6660,7 @@
       "sourcePath": "devex-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "575b3504f63c61b927f5a321743064ae567dcc2a3b299eb1f863b6289f377587",
@@ -7177,7 +6741,7 @@
       "sourcePath": "diagram/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/diagram/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "774847645642c3ac9e165beeac40ff951d83728f576569846ae1123b16c9d9a6",
@@ -7343,7 +6907,7 @@
       "sourcePath": ".agents/skills/directions-lab/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/directions-lab/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "6381a08c83a255573bc01be9f106f3c5656604f64ccc2f1415081bff3fcfc75e",
@@ -7912,7 +7476,7 @@
       "sourcePath": ".agents/skills/doc-maintenance/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/doc-maintenance/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "eac79ba2d971da0089d8a0c272c4bd97d950584b3954284f1773809663db581e",
@@ -8016,7 +7580,7 @@
       "sourcePath": "document-generate/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "b35c4781c578efe6af7665a4cbd37576fff798c94af791a8b012209d5d551bcd",
@@ -8098,7 +7662,7 @@
       "sourcePath": "document-release/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "119ec0864a28c494c2488f863f6e1c7ac9ce639169d1e6ca5c93ed6295c4ffe5",
@@ -9375,7 +8939,7 @@
       "sourcePath": "eval-plan/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "60d29f1133837607359226e33a44f1d977ba008640d606bb738583918e5d76d5",
@@ -9592,7 +9156,7 @@
       "sourcePath": "freeze/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/freeze/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "f8acbc85338b0a654d0a57d48fb50740eecaa7984d323bff9e93133adf9cc842",
@@ -10063,13 +9627,6 @@
           "file": "scripts/test-paid-shards.ts"
         },
         {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "scripts/test-pr-profile.ts"
-        },
-        {
           "id": "credential-access",
           "severity": "medium",
           "note": "touches credential file paths",
@@ -10247,7 +9804,7 @@
         {
           "relPath": "bin/",
           "reason": "over-bundle-cap",
-          "count": 240,
+          "count": 238,
           "examples": [
             "bin/dev-setup",
             "bin/dev-teardown",
@@ -10257,10 +9814,11 @@
         {
           "relPath": "lib/",
           "reason": "credential-named-file",
-          "count": 2,
+          "count": 3,
           "examples": [
             "lib/pregate/checks/secrets.ts",
-            "lib/review-secret-excerpt.ts"
+            "lib/review-secret-excerpt.ts",
+            "lib/ship-push-secrets.ts"
           ]
         },
         {
@@ -10289,7 +9847,7 @@
         {
           "relPath": "scripts/",
           "reason": "over-bundle-cap",
-          "count": 123,
+          "count": 122,
           "examples": [
             "scripts/lib/paid-types.ts",
             "scripts/lib/published-text.ts",
@@ -10312,11 +9870,11 @@
       "sourcePath": "SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "d93aff9d43ccfebae30212e8fee2483b3a324368db0d2f52246bfcc8f0bce1a6",
-      "rawPath": "raw/garrytan__gstack/files/SKILL.d93aff9d43cc.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "e1d19f226784d86f966b14eaf5a6765aeb121352823482c0cda8a82fd616e355",
+      "rawPath": "raw/garrytan__gstack/files/SKILL.e1d19f226784.md",
       "path": "skills/coding/gstack/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/SKILL.md",
       "dependencies": [
@@ -10344,15 +9902,6 @@
           "kind": "skill",
           "key": "garrytan/gstack:browser-skills/hackernews-frontpage/SKILL.md",
           "name": "hackernews-frontpage",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "captain/templates/",
-          "resolvedPath": "captain/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:captain/SKILL.md",
-          "name": "captain",
           "status": "curated",
           "via": "name-reference"
         },
@@ -10417,8 +9966,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/gstack/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/SKILL.md",
-          "sha256": "bcca853e4dc92743166677f6a9d50d2ae7740bf36dfca2701b7713592263e51f",
-          "bytes": 21787
+          "sha256": "1f5ca95fbfc31f71feb5d4c04cf798ba1cbbe21e413f35f772befb54fa36e9a0",
+          "bytes": 21412
         },
         {
           "relPath": "bin/gstack-paths",
@@ -10448,8 +9997,8 @@
           "relPath": "bin/gstack-skill-start",
           "path": "skills/coding/gstack/bin/gstack-skill-start",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/bin/gstack-skill-start",
-          "sha256": "8fccca31e262ab81fad750b2a88e63f53940c2247d26a96bfe39a6cecbffa8ca",
-          "bytes": 58937,
+          "sha256": "644b000e2362b71325944a31d107bfb5046b0eba8d34e06079dc2cb7b5b326e4",
+          "bytes": 59893,
           "executable": true
         },
         {
@@ -10464,8 +10013,8 @@
           "relPath": "references/preamble-full.md",
           "path": "skills/coding/gstack/references/preamble-full.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/references/preamble-full.md",
-          "sha256": "2185065b87877fa2f78dce3318f8a0a92038f41ba9f7488fbd1f0819f2e0c69b",
-          "bytes": 31182
+          "sha256": "cebe5d35fd530380d20913c9f8fa734cd682468b41ce30994adb32b7d3cf9c5b",
+          "bytes": 31160
         },
         {
           "relPath": "scripts/analytics.ts",
@@ -10590,8 +10139,8 @@
           "relPath": "scripts/discover-skills.ts",
           "path": "skills/coding/gstack/scripts/discover-skills.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/discover-skills.ts",
-          "sha256": "49698f3e57cd50d54692206443efc4efefea83472a55fef95d2265ed782431e8",
-          "bytes": 5083
+          "sha256": "e0006a61b0f6367b72938360bdbc47cbb41a87899bef39894bed3e8dadee6fe1",
+          "bytes": 5358
         },
         {
           "relPath": "scripts/e2e-shard-reuse.ts",
@@ -10689,15 +10238,15 @@
           "relPath": "scripts/free-test-durations-windows.json",
           "path": "skills/coding/gstack/scripts/free-test-durations-windows.json",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/free-test-durations-windows.json",
-          "sha256": "54afa427e917e13a442f9da440b2f31dbb7445a99db6511f411eea9e6b002d1b",
-          "bytes": 47445
+          "sha256": "0ee9a7f26feccf98285f2f0414d1d876ad10944207cc7f3fca795f6a963b25ae",
+          "bytes": 46698
         },
         {
           "relPath": "scripts/free-test-durations.json",
           "path": "skills/coding/gstack/scripts/free-test-durations.json",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/free-test-durations.json",
-          "sha256": "1c726386d563aa2340afcaf577c5c5e4135d9d5a861687c8b33cdc8acdd5b789",
-          "bytes": 89357
+          "sha256": "893512e2dd17b25005519c3e773edcfa742be5eb828ea39c5d8fa3369fefde39",
+          "bytes": 87977
         },
         {
           "relPath": "scripts/free-test-seed-allowlist.json",
@@ -10752,8 +10301,8 @@
           "relPath": "scripts/gen-skill-docs.ts",
           "path": "skills/coding/gstack/scripts/gen-skill-docs.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/gen-skill-docs.ts",
-          "sha256": "807e5e21e5f353c94f5ccf161a3010d7cbb9b77d9a64bd9c798357cc013dbab7",
-          "bytes": 76429
+          "sha256": "1fea18326ef87e963761d74ee73a0d654a4d093a85c7541d663618d6543db232",
+          "bytes": 76738
         },
         {
           "relPath": "scripts/gstack-schema-pack.ts",
@@ -10836,8 +10385,8 @@
           "relPath": "scripts/lib/paid-cases.ts",
           "path": "skills/coding/gstack/scripts/lib/paid-cases.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/lib/paid-cases.ts",
-          "sha256": "6dd785286a3da13318f410d53d9ec5da8152dbca8a572cf64291b40d4cedfd96",
-          "bytes": 15717
+          "sha256": "a571b4ac220875d60fa79d4edeab432de4a53b2f667cc03fafe85c6f813b443b",
+          "bytes": 15573
         },
         {
           "relPath": "scripts/lib/paid-plan.ts",
@@ -10928,8 +10477,8 @@
           "relPath": "scripts/paid-test-durations.json",
           "path": "skills/coding/gstack/scripts/paid-test-durations.json",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/paid-test-durations.json",
-          "sha256": "95833454076d9fc93695c715551a59be6568c81c4b16169f46aaa03864053d65",
-          "bytes": 12177
+          "sha256": "ae22c2019a7c4962bf778ac54fe6dcd20568ef26261fb18399bad5e063777805",
+          "bytes": 11373
         },
         {
           "relPath": "scripts/pr-dependencies.ts",
@@ -10949,8 +10498,8 @@
           "relPath": "scripts/preflight-codex-overlap.ts",
           "path": "skills/coding/gstack/scripts/preflight-codex-overlap.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/preflight-codex-overlap.ts",
-          "sha256": "f61bd3e1583dc5a48f6e0a61245b6b9af4f82d595a29b2cbff239dca3fbbeae6",
-          "bytes": 11279
+          "sha256": "169988963caa2212cb91770a84c9b75a6516322cd54b1377634b4d909bfbbdb9",
+          "bytes": 11273
         },
         {
           "relPath": "scripts/prompt-audit-manifest.ts",
@@ -10977,8 +10526,8 @@
           "relPath": "scripts/question-registry.ts",
           "path": "skills/coding/gstack/scripts/question-registry.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/question-registry.ts",
-          "sha256": "81d4a1052ef5d3d8ee67f5a30424075330a5f92ed0ddcde9c9abe1dc5b764ac8",
-          "bytes": 23777
+          "sha256": "f990116b33d4404eba5e88aebb5d3570fd24f134102d44ecbdbca3534b3b17d7",
+          "bytes": 23080
         },
         {
           "relPath": "scripts/resolve-codex-generation-model.ts",
@@ -11072,8 +10621,8 @@
           "relPath": "scripts/test-free-shards.ts",
           "path": "skills/coding/gstack/scripts/test-free-shards.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/test-free-shards.ts",
-          "sha256": "c583b6eaf6199236df34cbb859f3187988345fb886a9a430fd55d603a682f586",
-          "bytes": 125300,
+          "sha256": "59efeb8c228a0d4945cd0875c67631363245a20dba01620967e6171d226b0b63",
+          "bytes": 125268,
           "executable": true
         },
         {
@@ -11102,8 +10651,8 @@
           "relPath": "scripts/test-pr-profile.ts",
           "path": "skills/coding/gstack/scripts/test-pr-profile.ts",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack/scripts/test-pr-profile.ts",
-          "sha256": "6a658632544e9948630cffef373a786f37488f543d012444e7697666281ab06c",
-          "bytes": 44445
+          "sha256": "3a503b6de4a66fb6a184813322e32061b8db5505f19aeea6d285c6cfed2391dc",
+          "bytes": 43817
         },
         {
           "relPath": "scripts/test-regression-fast.ts",
@@ -11207,11 +10756,11 @@
       "sourcePath": "capy/skill/gstack/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/capy/skill/gstack/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "1d8341ee3124aab3eb008845c6860f4142f273890ffd92d49555c77b91447473",
-      "rawPath": "raw/garrytan__gstack/files/capy/skill/gstack/SKILL.1d8341ee3124.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "50b2fa85fead78431fcc07184b63b1c20e485d3051c360bd6a24df2e5420232a",
+      "rawPath": "raw/garrytan__gstack/files/capy/skill/gstack/SKILL.50b2fa85fead.md",
       "path": "skills/coding/gstack-garrytan/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack-garrytan/SKILL.md",
       "dependencies": [
@@ -11223,6 +10772,12 @@
           "name": "autoplan",
           "status": "curated",
           "via": "name-reference"
+        },
+        {
+          "reference": "../../../crew/docs/captain.md",
+          "resolvedPath": "crew/docs/captain.md",
+          "kind": "repo-file",
+          "status": "not-collected"
         },
         {
           "reference": "ship/SKILL.md",
@@ -11249,36 +10804,36 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/gstack-garrytan/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack-garrytan/SKILL.md",
-          "sha256": "f5f7f364081e13a4d428e65514fd5dc8ab18cfa0dbaae6a0661e45af6968434a",
-          "bytes": 17257
+          "sha256": "17b567b3db5f280a09e1194337e09f9d3eb3492e252d3990ccf760bb629e7437",
+          "bytes": 16327
         },
         {
           "relPath": "captain.md",
           "path": "skills/coding/gstack-garrytan/captain.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack-garrytan/captain.md",
-          "sha256": "02b27641e6a6e13a2ead3ca687989474c23529fb2f0f0c7ec3e560213eeda09c",
-          "bytes": 25303
+          "sha256": "6cfa99236575887ddac6a9deb0f5091feb5c63a7c52ad486e006209e43ef937b",
+          "bytes": 16161
         },
         {
           "relPath": "factory.md",
           "path": "skills/coding/gstack-garrytan/factory.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack-garrytan/factory.md",
-          "sha256": "8a1d362d5c1d51c1361f5b1d12b820b257c2808466c5232686fcee76acb55662",
-          "bytes": 2972
+          "sha256": "b52fd9d0eecb9dd207a9639b1f48e4f8b04fe1579f9fe77eac0b3764e90c6fe7",
+          "bytes": 2980
         },
         {
           "relPath": "lane-card.md",
           "path": "skills/coding/gstack-garrytan/lane-card.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack-garrytan/lane-card.md",
-          "sha256": "ad10b24dbca1a55186b0e52cc7eabc2b8c075f13d98dd4c226bedb88e2564cc1",
-          "bytes": 7302
+          "sha256": "886576c2ec3cecfbe66228e1cfc5409475aff641a507080d855ff0d73b6ab936",
+          "bytes": 5524
         },
         {
           "relPath": "scripts/install.sh",
           "path": "skills/coding/gstack-garrytan/scripts/install.sh",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/gstack-garrytan/scripts/install.sh",
-          "sha256": "0cbf0963e6aff54b7864e962cc7598eaaa567ddf950e1e8bfc756803ec533107",
-          "bytes": 21725,
+          "sha256": "11f63aa72bfc090c08d19966d2a2645d0c26983c833402483033b4756c44ea77",
+          "bytes": 23807,
           "executable": true
         }
       ]
@@ -11298,7 +10853,7 @@
       "sourcePath": "openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-22T07:33:04.480Z",
       "rawSha256": "8f38f0fda3794f38985fa75c0f0ed13888994f6a186635141783cf8ada87ae4a",
@@ -11332,7 +10887,7 @@
       "sourcePath": "openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-office-hours/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "a98c457ce55cc5adca6776710d47c9ff1f0a67771d6f03e5bc56e0fcfb4ad138",
@@ -11366,7 +10921,7 @@
       "sourcePath": "openclaw/skills/gstack-openclaw-retro/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-retro/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "46425d5caf9220505d4ffeb88e15604895e34b8bacc147f723886051f56593b9",
@@ -11405,7 +10960,7 @@
       "sourcePath": "qm/sandbox/skills/gstack-plan/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-plan/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "7b0364afddd8adbf96a71209fb8d0d0912ca185da5f5c7401f5d70b81df523c2",
@@ -11462,7 +11017,7 @@
       "sourcePath": "qm/sandbox/skills/gstack-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "85f2e48ce35279121746304efef3389e9e73bd907c6ac96c690c0f6861bbf705",
@@ -11494,7 +11049,7 @@
     {
       "key": "garrytan/gstack:ship/SKILL.md",
       "name": "gstack-ship",
-      "description": "Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)",
+      "description": "Ship it: merge the base, run tests, check the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)",
       "category": "coding",
       "status": "quarantined",
       "reason": "high-severity safety flags; quarantined pending manual review",
@@ -11620,22 +11175,17 @@
         }
       ],
       "skippedFiles": [],
-      "missingReferences": [
-        {
-          "reference": "docs/review-policy.md",
-          "reason": "referenced but not in source bundle"
-        }
-      ],
+      "missingReferences": [],
       "bundleCollected": true,
       "sourceRepo": "garrytan/gstack",
       "sourcePath": "ship/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ship/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "8f1d5d2367f997e97f929182cbe2ce83d3292ffabf7aff889de939ad7384d044",
-      "rawPath": "raw/garrytan__gstack/files/ship/SKILL.8f1d5d2367f9.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "e3decbc40c9953e81e3056fe212d30a53ac318d6e3fcfbf82152d7056317c33e",
+      "rawPath": "raw/garrytan__gstack/files/ship/SKILL.e3decbc40c99.md",
       "dependencies": [
         {
           "reference": "browse/SKILL.md",
@@ -11658,12 +11208,6 @@
         {
           "reference": "../../docs/pregate.md",
           "resolvedPath": "docs/pregate.md",
-          "kind": "repo-file",
-          "status": "not-collected"
-        },
-        {
-          "reference": "../docs/ship-policy.md",
-          "resolvedPath": "docs/ship-policy.md",
           "kind": "repo-file",
           "status": "not-collected"
         },
@@ -11770,11 +11314,11 @@
       "sourcePath": "gstack-upgrade/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/gstack-upgrade/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "472438856b408f5be1b3eb3609fdce80f015ea3528b55d29db3d767e5e76c79f",
-      "rawPath": "raw/garrytan__gstack/files/gstack-upgrade/SKILL.472438856b40.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "c5448de0789a8a69a31035b546dcdfc2d0aebd77d39dc7adcf59f6a62772fe4b",
+      "rawPath": "raw/garrytan__gstack/files/gstack-upgrade/SKILL.c5448de0789a.md",
       "dependencies": [
         {
           "reference": "gstack/bin/gstack-config",
@@ -11813,7 +11357,7 @@
       "sourcePath": "guard/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/guard/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "570ce4216e5178a6363311d58861eb4fa9c390b771b26e902fa997d3b8229b83",
@@ -12093,7 +11637,7 @@
       "sourcePath": "browser-skills/hackernews-frontpage/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browser-skills/hackernews-frontpage/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "1a4e91d00ffdbdd38d2dc2986cf764b6d7d4d9348fdce19f2c60e92fa4a564da",
@@ -12155,7 +11699,7 @@
       "sourcePath": "health/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/health/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "1e1e6b90116402ef78dab3c5e35981382b98e41fe9ca511988527f90deb1aba3",
@@ -12989,7 +12533,7 @@
       "sourcePath": "ios-clean/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ios-clean/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "89d34008ab19c199448f1c5049f75cbee1dc50e9451737832195ad229db1c8bf",
@@ -13056,7 +12600,7 @@
       "sourcePath": "ios-design-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ios-design-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "9c927123c6f58250f52e58d9385eef215f5f393afd576105daaf1f3618dcfee7",
@@ -13103,8 +12647,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/ios-design-review/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/ios-design-review/SKILL.md.tmpl",
-          "sha256": "66b251302b561e2f06c0f26d3cfe3fb9599bb90c583d45ba1edb1cf505b5a237",
-          "bytes": 4498
+          "sha256": "c81c8c200bc952c27b177358b3fe48f65d47cbae58781074bb9f5ad872737829",
+          "bytes": 4448
         }
       ]
     },
@@ -13123,7 +12667,7 @@
       "sourcePath": "ios-fix/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ios-fix/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "129f2af7d76e6175ff8c1d15e549e7dc29388cf12d010722484813f907589333",
@@ -13366,7 +12910,7 @@
       "sourcePath": "ios-qa/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ios-qa/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "b488ac1d6b02bbaef903ab8a327e6f4cc146f536d13b31fedde699a9c257cf3b",
@@ -13727,7 +13271,7 @@
       "sourcePath": "ios-sync/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ios-sync/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "ffc2f902904290130ac932cbbdebd01af986ca2302d7102aed1b0c807f16cffe",
@@ -13812,7 +13356,7 @@
       "sourcePath": "landing-report/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/landing-report/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "c470c827a090affd9b5f837de83f57e331450faa526bacbe3bb1652ccd864a55",
@@ -14597,7 +14141,7 @@
       "sourcePath": "learn/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/learn/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "cbe816bf307ea62c86d057f95858a55bc054ccd7e274d914854f19039e4f22a1",
@@ -14744,7 +14288,7 @@
       "sourcePath": ".agents/skills/maintain-verification-skill/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-verification-skill/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "188080b393cfc8373eee2de49989960f45af6cea39b490251269ec1bad87fd91",
@@ -15018,7 +14562,7 @@
       "sourcePath": "make-pdf/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "e7bb59c55b6f34742621b0cc04c0f28a7810533a00b4cb17759d7205d167f553",
@@ -15482,7 +15026,7 @@
       "sourcePath": "merge-queue/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/merge-queue/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "501ebda91b46b00b6b9088aa365ca720b4babae973d6257bde3057ca6f8a3982",
@@ -15606,7 +15150,7 @@
       "sourcePath": "modernize/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/modernize/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "e4321c228dd91e9905fc2ac93cff1249961eec8d1737c2292a4ed25122d4ddb0",
@@ -15730,7 +15274,7 @@
       "sourcePath": "office-hours/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "baf147d3e099b7bd2cfee5c1982f148ab4a6ca3fd48157d208f52d8831be6d13",
@@ -15793,15 +15337,15 @@
           "relPath": "sections/design-and-handoff.md",
           "path": "skills/coding/office-hours/sections/design-and-handoff.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/office-hours/sections/design-and-handoff.md",
-          "sha256": "a9ddec64ff3d355b3119c54372f49c841bbe7309c041e115cfe79ff6a203fb1c",
-          "bytes": 42014
+          "sha256": "46eed0dff286f749e2404c2fbb50cd740fb0d7e908fcd2144d817624b6d47e76",
+          "bytes": 42011
         },
         {
           "relPath": "sections/design-and-handoff.md.tmpl",
           "path": "skills/coding/office-hours/sections/design-and-handoff.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/office-hours/sections/design-and-handoff.md.tmpl",
-          "sha256": "2b716d7527e6050dc1cd767e1440259859fe583bb0abef1d96dddc8f2039d3ac",
-          "bytes": 33043
+          "sha256": "4ebf5d7d8d0f61ee4f8d3b2d0bd7877dc0cd27dffc68a966a45a833231e7dc23",
+          "bytes": 33040
         },
         {
           "relPath": "sections/landscape.md",
@@ -15982,11 +15526,11 @@
       "sourcePath": "open-gstack-browser/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "0a5dd31e0d9114ab24f7f3d91de8e525f0ffb0ca1351ba394d5035137783c0cd",
-      "rawPath": "raw/garrytan__gstack/files/open-gstack-browser/SKILL.0a5dd31e0d91.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "19ebfad9e59a70bfe764c48328beb30cde982415f0d502978a961ac99f206676",
+      "rawPath": "raw/garrytan__gstack/files/open-gstack-browser/SKILL.19ebfad9e59a.md",
       "path": "skills/coding/open-gstack-browser/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/open-gstack-browser/SKILL.md",
       "dependencies": [
@@ -16015,15 +15559,15 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/open-gstack-browser/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/open-gstack-browser/SKILL.md",
-          "sha256": "df4ad3ad4399a647d1a3c97d185b6ddd257220f01554523baca5739de66bec13",
-          "bytes": 13781
+          "sha256": "743a506fbec0f5cd7bdca216fdcf821fcfed5a87e8ddea8b6b2c257c8db87176",
+          "bytes": 13716
         },
         {
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/open-gstack-browser/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/open-gstack-browser/SKILL.md.tmpl",
-          "sha256": "77bd4553f180673497dceda62505fb85e681fe048143766f2ed88726413fff9a",
-          "bytes": 9081
+          "sha256": "73d2bd8a04b554a0d0dbc2d2cd5c47fa5b2057e4fcfddf22140a1ce7c30d68d7",
+          "bytes": 9016
         }
       ]
     },
@@ -16057,7 +15601,7 @@
       "sourcePath": "pair-agent/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "ae7f77bd7e717e428e7f2b715169bb5727a679df26395c638f6fd6adad70be1a",
@@ -16139,7 +15683,7 @@
       "sourcePath": ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "a3b8cb9be7a8777e42abd6499c101704fd7de074e645c47a4f3ddc5f58eb17cb",
@@ -16173,7 +15717,7 @@
       "sourcePath": ".agents/skills/paperclip-evals/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-evals/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "04d804a4c6bff3cb561eb484d321a110d709313445d5ab2a171a592aff1b76fb",
@@ -16288,7 +15832,7 @@
       "sourcePath": "plan-ceo-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-ceo-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "5e89c6c168b04e5e2d6fbe0053158e895e5a006da13132e3273ed03b7b567e06",
@@ -16372,15 +15916,15 @@
           "relPath": "sections/review-sections.md",
           "path": "skills/coding/plan-ceo-review/sections/review-sections.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-ceo-review/sections/review-sections.md",
-          "sha256": "eb62697ac1ea55af31db74192aeb5fc203b6f8270dfc5e9b6915565f9ae5dbe9",
-          "bytes": 128221
+          "sha256": "a2c4a4e87662c2b106f6b4dad785396a139b95fde400d0720145b1f8ab72fdc9",
+          "bytes": 128194
         },
         {
           "relPath": "sections/review-sections.md.tmpl",
           "path": "skills/coding/plan-ceo-review/sections/review-sections.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-ceo-review/sections/review-sections.md.tmpl",
-          "sha256": "4608c0799108f5402428f3668bd0ba00542613a82437355ff874a6c63738c5ce",
-          "bytes": 71761
+          "sha256": "b3996feb04d0e5ce02884faa91423ab39517fb6107c0ad758b90b53fbc4f71a7",
+          "bytes": 71734
         },
         {
           "relPath": "SKILL.md.tmpl",
@@ -16394,7 +15938,7 @@
     {
       "key": "garrytan/gstack:plan-design-review/SKILL.md",
       "name": "plan-design-review",
-      "description": "Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, review ux plan. (gstack)",
+      "description": "Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack)",
       "category": "coding",
       "status": "curated",
       "reason": null,
@@ -16444,11 +15988,11 @@
       "sourcePath": "plan-design-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "3bfe27cfb298545f13abc62c26727f281dc484c4300e1dec2a5da18fad475ed5",
-      "rawPath": "raw/garrytan__gstack/files/plan-design-review/SKILL.3bfe27cfb298.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "59bda62186e7129df6ee5ce6fb2bd816acafa8f149650ff9ac32c90022f2bad9",
+      "rawPath": "raw/garrytan__gstack/files/plan-design-review/SKILL.59bda62186e7.md",
       "path": "skills/coding/plan-design-review/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-design-review/SKILL.md",
       "dependencies": [
@@ -16477,8 +16021,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/plan-design-review/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-design-review/SKILL.md",
-          "sha256": "2df8e68040c71ee3ea170cf73be962a603a3e2395b0eee406a297742b19beb4f",
-          "bytes": 49215
+          "sha256": "af071fe95c806b7c3fc761ccfe3b10e16e80e75ca3a6a148af0e0916732db0b3",
+          "bytes": 49169
         },
         {
           "relPath": "sections/checklist.md",
@@ -16512,22 +16056,22 @@
           "relPath": "sections/review-sections.md",
           "path": "skills/coding/plan-design-review/sections/review-sections.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-design-review/sections/review-sections.md",
-          "sha256": "88b60c6affecbde96d37b7755448db07dabc368264437b886764b12d131ee1d7",
-          "bytes": 48320
+          "sha256": "4cbad7ebabf0c18923c105d86d479a05e9debb3d965cb3685d9bbf3703f3f1b6",
+          "bytes": 48355
         },
         {
           "relPath": "sections/review-sections.md.tmpl",
           "path": "skills/coding/plan-design-review/sections/review-sections.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-design-review/sections/review-sections.md.tmpl",
-          "sha256": "180a13fa324e8dd5b58bb608267791037c7d6da0c06bee6eaa827407f11a62a2",
-          "bytes": 20181
+          "sha256": "59c5816a00bda568c22363028996297edaf8998aa9431ae77fbc337e211f21b3",
+          "bytes": 20216
         },
         {
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/plan-design-review/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-design-review/SKILL.md.tmpl",
-          "sha256": "9d606512aaeea15973be1641773fc7539ab37779eb96f3a3d37dc82be61faf5d",
-          "bytes": 16854
+          "sha256": "9ad4ff45a3815ef831d61539f18e4f1173da67daf898e53f7a343c0220984825",
+          "bytes": 16806
         }
       ]
     },
@@ -16589,7 +16133,7 @@
       "sourcePath": "plan-devex-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-devex-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "3dbb710c16d208dc11a1ae97b35e83c2385f0bdff42301d675991ded6159ba52",
@@ -16727,7 +16271,7 @@
       "sourcePath": "plan-eng-review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "a34ffa0807f9d03a087709e14a6ec492b09ecc007c07eb99694dc80cb92f1c72",
@@ -16795,15 +16339,15 @@
           "relPath": "sections/review-sections.md",
           "path": "skills/coding/plan-eng-review/sections/review-sections.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-eng-review/sections/review-sections.md",
-          "sha256": "1eba220b486b17357d6144d4490d06efde0807c2bdf6668671bf21ae5125f4c1",
-          "bytes": 119576
+          "sha256": "b2a98fbb65e4a514a908f44c5e8f8d07da9503fd396ceb170a6c0f1329188481",
+          "bytes": 119541
         },
         {
           "relPath": "sections/review-sections.md.tmpl",
           "path": "skills/coding/plan-eng-review/sections/review-sections.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/plan-eng-review/sections/review-sections.md.tmpl",
-          "sha256": "b0950820783397877cb8ebdd0938d74537ad47df63bd6aa919ddcfbcf2cb1e5b",
-          "bytes": 41841
+          "sha256": "d8ffaf160a88df94a61b39af0cacdac6ca76aaf7179f7ee44e38b6f89ba19125",
+          "bytes": 41838
         },
         {
           "relPath": "SKILL.md.tmpl",
@@ -16838,7 +16382,7 @@
       "sourcePath": "plan-tune/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "b2180087a21fff53659286c70a3ffe8033478cf4355efc4b1076517e8d13d359",
@@ -17187,7 +16731,7 @@
       "sourcePath": "port/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/port/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "41bc64bf6bf2e3fd96f0b5e2d9c687662c587b0af97cad072607eb1875e7a165",
@@ -17343,300 +16887,6 @@
       ]
     },
     {
-      "key": "garrytan/gstack:qa/SKILL.md",
-      "name": "qa",
-      "description": "Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack)",
-      "category": "coding",
-      "status": "curated",
-      "reason": null,
-      "flags": [
-        {
-          "id": "dangerous-command",
-          "severity": "medium",
-          "note": "dynamic code execution (eval/exec)",
-          "evidence": "exec(",
-          "file": "sections/browser-setup.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "sections/exploratory.md"
-        },
-        {
-          "id": "dangerous-command",
-          "severity": "medium",
-          "note": "dynamic code execution (eval/exec)",
-          "evidence": "exec(",
-          "file": "sections/test-bootstrap.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "SKILL.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "SKILL.md.tmpl"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "templates/functional-report-template.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://workspace.example.test/projects/2026/q4/customer-onboarding-redesign/files?view=grid&sort=modified",
-          "file": "references/worst-case-values.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://gstack.dev/schemas/section-manifest.json",
-          "file": "sections/manifest.json"
-        }
-      ],
-      "skippedFiles": [],
-      "missingReferences": [],
-      "bundleCollected": true,
-      "sourceRepo": "garrytan/gstack",
-      "sourcePath": "qa/SKILL.md",
-      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qa/SKILL.md",
-      "license": "MIT",
-      "stars": 145588,
-      "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "6f8ee6f5efd2f7c00d1df8b107222429c764125a2584e99a01f3223725ecbc2d",
-      "rawPath": "raw/garrytan__gstack/files/qa/SKILL.6f8ee6f5efd2.md",
-      "path": "skills/coding/qa/SKILL.md",
-      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/SKILL.md",
-      "dependencies": [
-        {
-          "reference": "browse/SKILL.md",
-          "resolvedPath": "browse/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:browse/SKILL.md",
-          "name": "browse",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "capy/skill/gstack/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:capy/skill/gstack/SKILL.md",
-          "name": "gstack-garrytan",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:SKILL.md",
-          "name": "gstack",
-          "status": "curated",
-          "via": "name-reference"
-        }
-      ],
-      "bundleComplete": true,
-      "files": [
-        {
-          "relPath": "SKILL.md",
-          "path": "skills/coding/qa/SKILL.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/SKILL.md",
-          "sha256": "4fbc098210d3f0f3c74ca7cd1d1a29622ad3dbdc3a2310028fd467b34ee92cb1",
-          "bytes": 8161
-        },
-        {
-          "relPath": "references/worst-case-values.md",
-          "path": "skills/coding/qa/references/worst-case-values.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/references/worst-case-values.md",
-          "sha256": "6727b3ba932010efdbb593379a3acff447cf68140471c60cb7290070a10acd7a",
-          "bytes": 5120
-        },
-        {
-          "relPath": "sections/browser-aside.md",
-          "path": "skills/coding/qa/sections/browser-aside.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/browser-aside.md",
-          "sha256": "0fe8e24231e54dc6915c3f131e54286946f186c7baf8efb692b70a1a0421d152",
-          "bytes": 4260
-        },
-        {
-          "relPath": "sections/browser-aside.md.tmpl",
-          "path": "skills/coding/qa/sections/browser-aside.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/browser-aside.md.tmpl",
-          "sha256": "fec5fe0683cc4b204c9e9ab379debb9891d84e5801133c06248f56d85e9d64b4",
-          "bytes": 56
-        },
-        {
-          "relPath": "sections/browser-setup.md",
-          "path": "skills/coding/qa/sections/browser-setup.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/browser-setup.md",
-          "sha256": "9cf538a38d6a6520b9e40ee0f81c4ea91cc90e83f1d86e46ba201fd391d9a4bd",
-          "bytes": 4280
-        },
-        {
-          "relPath": "sections/browser-setup.md.tmpl",
-          "path": "skills/coding/qa/sections/browser-setup.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/browser-setup.md.tmpl",
-          "sha256": "8af562ed997a1b33f4e7a46792d38db1946e448c799031666ac1cba31d2f8d1f",
-          "bytes": 2036
-        },
-        {
-          "relPath": "sections/browser-verify.md",
-          "path": "skills/coding/qa/sections/browser-verify.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/browser-verify.md",
-          "sha256": "05b7dcd39956c64f25b0a440a3c8f8c150ffe38388c7bc071a0ddde3a650386c",
-          "bytes": 639
-        },
-        {
-          "relPath": "sections/browser-verify.md.tmpl",
-          "path": "skills/coding/qa/sections/browser-verify.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/browser-verify.md.tmpl",
-          "sha256": "840c0171b72cae06db3802a9a68a7ffa8f49159b10d5e33a2d3a30862c25b1a9",
-          "bytes": 518
-        },
-        {
-          "relPath": "sections/exploratory.md",
-          "path": "skills/coding/qa/sections/exploratory.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/exploratory.md",
-          "sha256": "c89649d846cdc5a5a9c731587dee6bc9567ab8874d8a21dc3b30c4bf78d94b28",
-          "bytes": 7034
-        },
-        {
-          "relPath": "sections/exploratory.md.tmpl",
-          "path": "skills/coding/qa/sections/exploratory.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/exploratory.md.tmpl",
-          "sha256": "86e8688e70547a9815c344380395010b15bfed400f13f5f441447e23cc9dd9b1",
-          "bytes": 19
-        },
-        {
-          "relPath": "sections/fix-loop-and-report.md",
-          "path": "skills/coding/qa/sections/fix-loop-and-report.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/fix-loop-and-report.md",
-          "sha256": "a67859b91a4ca07f6fc276b2c417b1f83e1dbfd4f290149d6c61671fb5e81322",
-          "bytes": 3125
-        },
-        {
-          "relPath": "sections/fix-loop-and-report.md.tmpl",
-          "path": "skills/coding/qa/sections/fix-loop-and-report.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/fix-loop-and-report.md.tmpl",
-          "sha256": "096638f0ea23e8a944a41186fc44ecc557c62f65bc683402c5cc604bf29a06ca",
-          "bytes": 1725
-        },
-        {
-          "relPath": "sections/manifest.json",
-          "path": "skills/coding/qa/sections/manifest.json",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/manifest.json",
-          "sha256": "6358abd51bb78f33eaccde5525de4516f5a21ac9ce441b82ddfcebff5aad32f6",
-          "bytes": 1582
-        },
-        {
-          "relPath": "sections/preamble.md",
-          "path": "skills/coding/qa/sections/preamble.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/preamble.md",
-          "sha256": "067348ad0e58df859851387698ad0b9663ccdee42a1a31ea524495894762b941",
-          "bytes": 1352
-        },
-        {
-          "relPath": "sections/qa-patterns.md",
-          "path": "skills/coding/qa/sections/qa-patterns.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/qa-patterns.md",
-          "sha256": "cf1af5e4c4ffd21af9b086df274bb88c88a6f3118b457343f2771126009b08c6",
-          "bytes": 2614
-        },
-        {
-          "relPath": "sections/qa-patterns.md.tmpl",
-          "path": "skills/coding/qa/sections/qa-patterns.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/qa-patterns.md.tmpl",
-          "sha256": "989d5adb8b713e89b8088bed530b8417c8a81ed771ee16d012203f2bb8cd5724",
-          "bytes": 19
-        },
-        {
-          "relPath": "sections/scope.md",
-          "path": "skills/coding/qa/sections/scope.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/scope.md",
-          "sha256": "0c68df4f1e022fd411931cc6eff9f52e12f79926409326344fcbbf490a41fd2b",
-          "bytes": 1400
-        },
-        {
-          "relPath": "sections/scope.md.tmpl",
-          "path": "skills/coding/qa/sections/scope.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/scope.md.tmpl",
-          "sha256": "8295c67794823f87c4ad353cb6079c1080eda358ff509a4f19d65db1bda37129",
-          "bytes": 13
-        },
-        {
-          "relPath": "sections/system-functional.md",
-          "path": "skills/coding/qa/sections/system-functional.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/system-functional.md",
-          "sha256": "2ed84ca1bb4982b1be602157fd5b36fc8b6241b90e3a6eec68002fec27c9348b",
-          "bytes": 3831
-        },
-        {
-          "relPath": "sections/system-functional.md.tmpl",
-          "path": "skills/coding/qa/sections/system-functional.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/system-functional.md.tmpl",
-          "sha256": "71b031aac28a2d16323c0ef039ca39874315c936fe2077cb1608440b16891a26",
-          "bytes": 18
-        },
-        {
-          "relPath": "sections/test-bootstrap.md",
-          "path": "skills/coding/qa/sections/test-bootstrap.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/test-bootstrap.md",
-          "sha256": "099a41162b571e6e28d6ca014bf791de687363df9b4193a11ec16a7159580e03",
-          "bytes": 7273
-        },
-        {
-          "relPath": "sections/test-bootstrap.md.tmpl",
-          "path": "skills/coding/qa/sections/test-bootstrap.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/test-bootstrap.md.tmpl",
-          "sha256": "522472f116f0d4a606f24983c62a050232a1e48aa7bcc4c20483d43aed2417fc",
-          "bytes": 5657
-        },
-        {
-          "relPath": "sections/worst-case.md",
-          "path": "skills/coding/qa/sections/worst-case.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/worst-case.md",
-          "sha256": "45955189f514c3062894942997d741bf74249309312d5a52126031678b375348",
-          "bytes": 9276
-        },
-        {
-          "relPath": "sections/worst-case.md.tmpl",
-          "path": "skills/coding/qa/sections/worst-case.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/sections/worst-case.md.tmpl",
-          "sha256": "099ecc4aa3eb3136b09eb53e496ad06929047a593394d444bdabef60afc0776d",
-          "bytes": 9159
-        },
-        {
-          "relPath": "SKILL.md.tmpl",
-          "path": "skills/coding/qa/SKILL.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/SKILL.md.tmpl",
-          "sha256": "4f109b137c532075c84b65f34acfcf0284a4d9e6da2b7a1cd66840c38933bfd1",
-          "bytes": 3832
-        },
-        {
-          "relPath": "templates/functional-report-template.md",
-          "path": "skills/coding/qa/templates/functional-report-template.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa/templates/functional-report-template.md",
-          "sha256": "4523947bfc0cb521adefbfd7caeb1b6ed34e6ba3d2e6a950e15da1a4d41b4ed2",
-          "bytes": 3209
-        }
-      ]
-    },
-    {
       "key": "paperclipai/paperclip:packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
       "name": "qa-acceptance",
       "description": "Produce QA acceptance criteria and a manual validation plan for a feature change — golden path, edge cases, error states, performance limits, and explicit pass/fail evidence.",
@@ -17651,7 +16901,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/quality/qa-acceptance/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "c631b437ab26d104af6cdb963d8f679a9341439041b3cb3ec8835f4ff551b378",
@@ -17667,150 +16917,6 @@
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-acceptance/SKILL.md",
           "sha256": "1ff101c4d304d3b4c518e13cd94ebcb6fe22a45fc3cf983350582f5a995a221d",
           "bytes": 4427
-        }
-      ]
-    },
-    {
-      "key": "garrytan/gstack:qa-only/SKILL.md",
-      "name": "qa-only",
-      "description": "Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack)",
-      "category": "coding",
-      "status": "curated",
-      "reason": null,
-      "flags": [
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "sections/exploratory.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "SKILL.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "SKILL.md.tmpl"
-        },
-        {
-          "id": "external-request",
-          "severity": "low",
-          "note": "contains external links",
-          "evidence": "https://gstack.dev/schemas/section-manifest.json",
-          "file": "sections/manifest.json"
-        }
-      ],
-      "skippedFiles": [],
-      "missingReferences": [
-        {
-          "reference": "sections/browser-setup.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "sections/qa-patterns.md",
-          "reason": "referenced but not in source bundle"
-        },
-        {
-          "reference": "sections/worst-case.md",
-          "reason": "referenced but not in source bundle"
-        }
-      ],
-      "bundleCollected": true,
-      "sourceRepo": "garrytan/gstack",
-      "sourcePath": "qa-only/SKILL.md",
-      "sourceUrl": "https://github.com/garrytan/gstack/blob/main/qa-only/SKILL.md",
-      "license": "MIT",
-      "stars": 145588,
-      "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "b736c85fb9bbe37bd053bca822f43b7770a7164efbbff474d49139d2728b2a92",
-      "rawPath": "raw/garrytan__gstack/files/qa-only/SKILL.b736c85fb9bb.md",
-      "path": "skills/coding/qa-only/SKILL.md",
-      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/SKILL.md",
-      "dependencies": [
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "capy/skill/gstack/SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:capy/skill/gstack/SKILL.md",
-          "name": "gstack-garrytan",
-          "status": "curated",
-          "via": "name-reference"
-        },
-        {
-          "reference": "gstack/bin/gstack-skill-load",
-          "resolvedPath": "SKILL.md",
-          "kind": "skill",
-          "key": "garrytan/gstack:SKILL.md",
-          "name": "gstack",
-          "status": "curated",
-          "via": "name-reference"
-        }
-      ],
-      "bundleComplete": false,
-      "files": [
-        {
-          "relPath": "SKILL.md",
-          "path": "skills/coding/qa-only/SKILL.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/SKILL.md",
-          "sha256": "876e0b0d6d52a414846be70c9a39435f65ea618c47a5ec80b707c76106180d20",
-          "bytes": 9234
-        },
-        {
-          "relPath": "sections/exploratory.md",
-          "path": "skills/coding/qa-only/sections/exploratory.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/sections/exploratory.md",
-          "sha256": "3f61bac33713d05f70b7b551ee2b46a13623b06eb33fb0ee67ace310b43e17a4",
-          "bytes": 8104
-        },
-        {
-          "relPath": "sections/exploratory.md.tmpl",
-          "path": "skills/coding/qa-only/sections/exploratory.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/sections/exploratory.md.tmpl",
-          "sha256": "86e8688e70547a9815c344380395010b15bfed400f13f5f441447e23cc9dd9b1",
-          "bytes": 19
-        },
-        {
-          "relPath": "sections/manifest.json",
-          "path": "skills/coding/qa-only/sections/manifest.json",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/sections/manifest.json",
-          "sha256": "95a723ff26c4e1ced051b732e323b95705d101432a09f16c420a7ac9c28c5cd7",
-          "bytes": 522
-        },
-        {
-          "relPath": "sections/preamble.md",
-          "path": "skills/coding/qa-only/sections/preamble.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/sections/preamble.md",
-          "sha256": "067348ad0e58df859851387698ad0b9663ccdee42a1a31ea524495894762b941",
-          "bytes": 1352
-        },
-        {
-          "relPath": "sections/reporting.md",
-          "path": "skills/coding/qa-only/sections/reporting.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/sections/reporting.md",
-          "sha256": "b9e2a37ba039164983633324f86a2462dd8c36c791f1c1e245da32d0007924e2",
-          "bytes": 4878
-        },
-        {
-          "relPath": "sections/reporting.md.tmpl",
-          "path": "skills/coding/qa-only/sections/reporting.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/sections/reporting.md.tmpl",
-          "sha256": "a37198ff85c84d2b7a2c0b46993173a1e51c2b29ba4d470afe543f0a8ca19eed",
-          "bytes": 4762
-        },
-        {
-          "relPath": "SKILL.md.tmpl",
-          "path": "skills/coding/qa-only/SKILL.md.tmpl",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/qa-only/SKILL.md.tmpl",
-          "sha256": "4d5c2d5d1cab372ed34d66c727b6bc4d762081efd839d4a7aec179353c60c0d0",
-          "bytes": 2948
         }
       ]
     },
@@ -17837,7 +16943,7 @@
       "sourcePath": ".agents/skills/rea-analysis-optimization/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-analysis-optimization/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "554817f8535aba08f642b0ee3e8bc81bc3046cf82c2afb9fd1ce85a7fd07b471",
@@ -17916,7 +17022,7 @@
       "sourcePath": ".agents/skills/rea-artifact-format/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "aa913c5f4ad6ca0c8bff7248ccfbcb48d8bf1c7cad9492f7163cd25043414ae0",
@@ -17964,7 +17070,7 @@
       "sourcePath": ".agents/skills/rea-bug-fix/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "c3c14a12277840f2be0d4bd20dfc134bf03a5ea379fa75a2bf15a650cef4e407",
@@ -18031,7 +17137,7 @@
       "sourcePath": ".agents/skills/rea-changelog-update/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-changelog-update/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "b8f37b542147ebdfcb78cd5c98dc3d0a68aed30f242345cf48e707ffaa5be64e",
@@ -18072,7 +17178,7 @@
       "sourcePath": ".agents/skills/rea-ci-tests-audit/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-ci-tests-audit/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "fa08a3d91216403536b9b1ac70d160be6edc28c9497e0b55eddd32f7bb14195f",
@@ -18138,7 +17244,7 @@
       "sourcePath": ".agents/skills/rea-tool-design/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-tool-design/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "2d76570363526eabe93f0d073204d34c28eede931485967bc10bab9f4f56ca44",
@@ -18293,11 +17399,11 @@
       "sourcePath": "retro/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "7dc0aa400f9efdc74925d8cbbb6cc7d7abfb68f239b05c772c5071b67eafa102",
-      "rawPath": "raw/garrytan__gstack/files/retro/SKILL.7dc0aa400f9e.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "fdb19b31951a36735768e82af0104a655ecdb1737f0f301244fc53cb89efdce6",
+      "rawPath": "raw/garrytan__gstack/files/retro/SKILL.fdb19b31951a.md",
       "path": "skills/coding/retro/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/retro/SKILL.md",
       "dependencies": [
@@ -18326,8 +17432,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/retro/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/retro/SKILL.md",
-          "sha256": "df48124d3e5683f7253300dfcb30baa9da1e9dc462097fdd9f2005ab92a256bc",
-          "bytes": 49231
+          "sha256": "933eeeb6c1eed52791dbd23b0911b40a8be1f144a873375b2cca101b63f93e5b",
+          "bytes": 49239
         },
         {
           "relPath": "sections/manifest.json",
@@ -18361,8 +17467,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/retro/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/retro/SKILL.md.tmpl",
-          "sha256": "508ecdacaab7d0a47065808925fc570678c710e19160f8e23e4798c413d598ea",
-          "bytes": 42457
+          "sha256": "b67b7b081708464f75287c6100e95885f4f92091f3daa8ad325c83bcc5c2c5cb",
+          "bytes": 42465
         }
       ]
     },
@@ -18445,11 +17551,11 @@
       "sourcePath": ".agents/skills/reverse-engineer-anything/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
-      "collectedAt": "2026-12-21T07:15:58.926Z",
-      "rawSha256": "72c332e56a7a7385aebc98f104e2693c99f296d1ccca6acdd76d4fa7c9dc3aa0",
-      "rawPath": "raw/morluto__rea/files/.agents/skills/reverse-engineer-anything/SKILL.72c332e56a7a.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "3d975977ffca45f334e24a2fbdcb0d49cc1b25486e03516f3cb7210484bf8c1f",
+      "rawPath": "raw/morluto__rea/files/.agents/skills/reverse-engineer-anything/SKILL.3d975977ffca.md",
       "path": "skills/coding/reverse-engineer-anything/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/reverse-engineer-anything/SKILL.md",
       "dependencies": [],
@@ -18459,8 +17565,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/reverse-engineer-anything/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/reverse-engineer-anything/SKILL.md",
-          "sha256": "3ece42fc22f67a42aaa817d91c5fb79fa42f9fdfe263481e486918695985d7c9",
-          "bytes": 35980
+          "sha256": "2e3957995ce7cd9b06bf1bf06e50009b1ec68cb0e0f25db23f838a72ee279707",
+          "bytes": 36181
         },
         {
           "relPath": "references/android-applications.md",
@@ -18508,8 +17614,8 @@
           "relPath": "references/native-and-artifacts.md",
           "path": "skills/coding/reverse-engineer-anything/references/native-and-artifacts.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/reverse-engineer-anything/references/native-and-artifacts.md",
-          "sha256": "39084737855d14b972990e423f9b0d07a6f21b38ca2e03ce71a7b94165fb9ca8",
-          "bytes": 89050
+          "sha256": "8effc4d9651f4d8ee11e9ac232b7613b26d843a52f5d6e7ae2f17ef494e9b15b",
+          "bytes": 89059
         },
         {
           "relPath": "references/runtime-observation.md",
@@ -18606,11 +17712,11 @@
       "sourcePath": ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
       "sourceUrl": "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
       "license": "MIT",
-      "stars": 505955,
+      "stars": 510224,
       "score": 100,
-      "collectedAt": "2026-12-21T07:15:58.926Z",
-      "rawSha256": "6ff5f0c9a731da5d6272bebf950fa2f5ee5c032c8885ea5bc54be5de6885459f",
-      "rawPath": "raw/morluto__rea/files/.cursor-plugin/skills/reverse-engineer-anything/SKILL.6ff5f0c9a731.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "1f241075d60b1006bc7c411a25a541943d0cb10f01a58b67df015a389097a9a8",
+      "rawPath": "raw/morluto__rea/files/.cursor-plugin/skills/reverse-engineer-anything/SKILL.1f241075d60b.md",
       "path": "skills/coding/reverse-engineer-anything-morluto/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/reverse-engineer-anything-morluto/SKILL.md",
       "dependencies": [],
@@ -18620,8 +17726,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/reverse-engineer-anything-morluto/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/reverse-engineer-anything-morluto/SKILL.md",
-          "sha256": "ada2d63f28717b108d9ab611d2b813b4812bb371664b2ceb85262f427fd4a465",
-          "bytes": 36007
+          "sha256": "d34b76e82d56757d455b16880507afd1736c4620c2207c759794e351f29f0e78",
+          "bytes": 36208
         },
         {
           "relPath": "references/android-applications.md",
@@ -18669,8 +17775,8 @@
           "relPath": "references/native-and-artifacts.md",
           "path": "skills/coding/reverse-engineer-anything-morluto/references/native-and-artifacts.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/reverse-engineer-anything-morluto/references/native-and-artifacts.md",
-          "sha256": "39084737855d14b972990e423f9b0d07a6f21b38ca2e03ce71a7b94165fb9ca8",
-          "bytes": 89050
+          "sha256": "8effc4d9651f4d8ee11e9ac232b7613b26d843a52f5d6e7ae2f17ef494e9b15b",
+          "bytes": 89059
         },
         {
           "relPath": "references/runtime-observation.md",
@@ -18737,11 +17843,11 @@
       "sourcePath": "review/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/review/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "91b3790a168dc014220bb14a4d2b4f7dd0965d0879566a3a2a9db57597f5abe9",
-      "rawPath": "raw/garrytan__gstack/files/review/SKILL.91b3790a168d.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "abbf8aeaa7d50f0c17a91820f16ebee2bbd153f8c803494495465f0c97fc613c",
+      "rawPath": "raw/garrytan__gstack/files/review/SKILL.abbf8aeaa7d5.md",
       "path": "skills/coding/review/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/review/SKILL.md",
       "dependencies": [
@@ -18779,7 +17885,7 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/review/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/review/SKILL.md",
-          "sha256": "f1fd6632149d0c6ceac7ab059e3cadd8fe162a414908bf49c12260b50cc7848f",
+          "sha256": "ab6e2002a4566c8755c16a439315fc5b7e0689ee6e9308753b97714333ca216f",
           "bytes": 12300
         },
         {
@@ -18795,6 +17901,13 @@
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/review/greptile-triage.md",
           "sha256": "8eee85efbc6d825acc7cfae5801a56c71ee37d9f96dca270b5e8b24c82c945c5",
           "bytes": 12048
+        },
+        {
+          "relPath": "second-look.md",
+          "path": "skills/coding/review/second-look.md",
+          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/review/second-look.md",
+          "sha256": "b51011322882b73252050ae2545cd8fa331774059017756c9b838bea61bcf46c",
+          "bytes": 4793
         },
         {
           "relPath": "sections/edge-case-audit.md",
@@ -18842,7 +17955,7 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/review/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/review/SKILL.md.tmpl",
-          "sha256": "35a64ea568e041cc1b4c6f74f5455985c12e0f02b56ac4a1e1f4633e5e9b8565",
+          "sha256": "355c6816a766c41c576bdd8f5582722ba6dd0d17ae9b878d360c62f6f3bffdb3",
           "bytes": 5233
         },
         {
@@ -18864,26 +17977,11 @@
     {
       "key": "garrytan/gstack:runaway-stopper/SKILL.md",
       "name": "runaway-stopper",
-      "description": "Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack)",
+      "description": "See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)",
       "category": "coding",
       "status": "curated",
       "reason": null,
-      "flags": [
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "templates/rotation-handoff.md"
-        },
-        {
-          "id": "external-request",
-          "severity": "medium",
-          "note": "contains webhook/messaging endpoints",
-          "evidence": "webhook",
-          "file": "templates/successor-brief.md"
-        }
-      ],
+      "flags": [],
       "skippedFiles": [],
       "missingReferences": [],
       "bundleCollected": true,
@@ -18891,11 +17989,11 @@
       "sourcePath": "runaway-stopper/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "eae24013b2eac631f65a802b7ed22865517e7930a8fc15495f1b74307d13cdf2",
-      "rawPath": "raw/garrytan__gstack/files/runaway-stopper/SKILL.eae24013b2ea.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "0956d27ceb239be5a1c723f24d33a7ccbbbc9de6ff3178005627dcc3b31fb44e",
+      "rawPath": "raw/garrytan__gstack/files/runaway-stopper/SKILL.0956d27ceb23.md",
       "path": "skills/coding/runaway-stopper/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/runaway-stopper/SKILL.md",
       "dependencies": [
@@ -18924,29 +18022,22 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/runaway-stopper/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/runaway-stopper/SKILL.md",
-          "sha256": "6e638000e8aec905920f75a300d9e9b51d56d1fe0d748ab32ecb5a48fe3cca21",
-          "bytes": 12677
+          "sha256": "121f052893d7e619b8f2d05ff0ba9836064287cd9a1d4eee22fbd765e19094d0",
+          "bytes": 6402
+        },
+        {
+          "relPath": "check.js",
+          "path": "skills/coding/runaway-stopper/check.js",
+          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/runaway-stopper/check.js",
+          "sha256": "b7d1a592faad25a50b4ed9e9d6cd9d465299c4c7995a8bc56bbd6478f49ffe3a",
+          "bytes": 15182
         },
         {
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/runaway-stopper/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/runaway-stopper/SKILL.md.tmpl",
-          "sha256": "66bb27df3d7a906b23eb946adea30f07f2c7bf6178bdb2b2fa1b6589bfba6f8c",
-          "bytes": 9407
-        },
-        {
-          "relPath": "templates/rotation-handoff.md",
-          "path": "skills/coding/runaway-stopper/templates/rotation-handoff.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/runaway-stopper/templates/rotation-handoff.md",
-          "sha256": "aa39537129b746dfe25e84b0b6871ece3638e06a4bbadc9c713b8c929bdc95f8",
-          "bytes": 1417
-        },
-        {
-          "relPath": "templates/successor-brief.md",
-          "path": "skills/coding/runaway-stopper/templates/successor-brief.md",
-          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/runaway-stopper/templates/successor-brief.md",
-          "sha256": "37013b4545d88803ad6e31cd0387af8b1bbb1262c117a2e09e0488442e9e1404",
-          "bytes": 1222
+          "sha256": "05a59c8786db2f606feda274ca088dbec655b9b5ecb5777cf2e1d246d45a1512",
+          "bytes": 3374
         }
       ]
     },
@@ -18978,11 +18069,11 @@
       "sourcePath": "scrape/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "9096332f60ee54384ded252d9a271222e558c5c43088561b0b43d63d76910766",
-      "rawPath": "raw/garrytan__gstack/files/scrape/SKILL.9096332f60ee.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "9bffb16d38a96f3e46b8cfe359c40959ca6616d45ff91732702f1dc792b5532e",
+      "rawPath": "raw/garrytan__gstack/files/scrape/SKILL.9bffb16d38a9.md",
       "path": "skills/coding/scrape/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/scrape/SKILL.md",
       "dependencies": [
@@ -19020,15 +18111,15 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/scrape/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/scrape/SKILL.md",
-          "sha256": "2299e744a699f7b18b33a141551c0bee55ee6907debb3b845083b240be06e849",
-          "bytes": 24002
+          "sha256": "0cc83a24cdc10852e8f95cd4a8e599bb68c30eb6968b971bd36144a0a5a4acb4",
+          "bytes": 23988
         },
         {
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/scrape/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/scrape/SKILL.md.tmpl",
-          "sha256": "b0e68c19993936d0ffc090ae03b059914641e8fa32ffc60e20e7e4242185f26d",
-          "bytes": 7770
+          "sha256": "5378e07c80b015355e5f8ca4319b0ebb5c78dec72f2dd41ce692245a0668882f",
+          "bytes": 7756
         }
       ]
     },
@@ -19052,7 +18143,7 @@
       "sourcePath": "setup-browser-cookies/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-browser-cookies/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "fdbcb868cf7e13e19673f7201bb9e0726a724af27c593c2d6d4eca2e6009200b",
@@ -19150,7 +18241,7 @@
       "sourcePath": "setup-deploy/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "84db5f13249ae075b1dd1877efb45ebcfd70207d5aad7b5257cf5d16d7a87593",
@@ -19269,7 +18360,7 @@
       "sourcePath": "setup-gbrain/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-gbrain/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "404917e96b491046c0a688c98111ca36d47f7d3081d32f004d26f62317393139",
@@ -19503,11 +18594,11 @@
       "sourcePath": "skillify/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "db856093a665fd18a11b1287038ecf509a65af266e53293e40d667a32ff1542f",
-      "rawPath": "raw/garrytan__gstack/files/skillify/SKILL.db856093a665.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "3a66d6057680c8a2808f884d88407d6bb096b0bd54ad10a7e834ea724f497409",
+      "rawPath": "raw/garrytan__gstack/files/skillify/SKILL.3a66d6057680.md",
       "path": "skills/coding/skillify/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/skillify/SKILL.md",
       "dependencies": [
@@ -19545,8 +18636,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/skillify/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/skillify/SKILL.md",
-          "sha256": "c73ab735e2627a96a6f8da9c70e3769001b0f07b118d4f7dd3c9de5f7a78f8b5",
-          "bytes": 19244
+          "sha256": "717298537ab37fc4315545d26b16efd58f30486fd1b4e45d628ae79f64b1ebd5",
+          "bytes": 19248
         },
         {
           "relPath": "sections/preamble.md",
@@ -19559,8 +18650,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/skillify/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/skillify/SKILL.md.tmpl",
-          "sha256": "4f020cf80d8f3e4f7ac962ef05e0d83fc24389e9c6c47c1318a53961041a8ed6",
-          "bytes": 15211
+          "sha256": "46ed40f65ffa155f30d0e99968758d88600af0335255dafb03a14d4ed32effe4",
+          "bytes": 15215
         }
       ]
     },
@@ -19643,7 +18734,7 @@
       "sourcePath": "spec/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/spec/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "b6a5c7c2562e63564e7a947b6514ee9473ba59db5d7dd6873c6f1560951562ee",
@@ -19892,7 +18983,7 @@
       "sourcePath": "sync-gbrain/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "82b283b5781cecdcf9d3ec1f696b8eb762ff361c638804452043ac28e01af678",
@@ -20044,11 +19135,11 @@
       "sourcePath": "test-audit/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/test-audit/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
-      "collectedAt": "2026-12-24T07:26:26.365Z",
-      "rawSha256": "c83e8b782e5ea8827509281a367ee195501d224d1a86aa312e9c9a3eecbc14e5",
-      "rawPath": "raw/garrytan__gstack/files/test-audit/SKILL.c83e8b782e5e.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "ac75fbaf2bf0e955d4a4eb626ceb629b9172a6d66ca59dede4c7ebf266a5e502",
+      "rawPath": "raw/garrytan__gstack/files/test-audit/SKILL.ac75fbaf2bf0.md",
       "path": "skills/coding/test-audit/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/test-audit/SKILL.md",
       "dependencies": [
@@ -20077,8 +19168,8 @@
           "relPath": "SKILL.md",
           "path": "skills/coding/test-audit/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/test-audit/SKILL.md",
-          "sha256": "95ec7b9a1390a3bbf6c23ddcf1a7bde3fdf123db8b325c67bcb5447ec9976ccb",
-          "bytes": 16749
+          "sha256": "237381ff9ca67507d7ba3790d60fcc8f2e3f62d91a70d1d2d2dfe101708181ff",
+          "bytes": 16742
         },
         {
           "relPath": "sections/preamble.md",
@@ -20091,8 +19182,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/coding/test-audit/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/coding/test-audit/SKILL.md.tmpl",
-          "sha256": "0a1003cb3ee57bb2136454aed2a710a8d76ed2ebd131f2bc03771620d038fca0",
-          "bytes": 8548
+          "sha256": "1d0a8846eaa9bb9f97feb4953185f3fea14a6a2e77c77ba48601faa8e8366d96",
+          "bytes": 8541
         }
       ]
     },
@@ -20119,7 +19210,7 @@
       "sourcePath": ".agents/skills/test-audit/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/test-audit/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "5944c84f8afd09d4cfbc7df6e2992da702e7eb089d1f219aad54f82442e45b2e",
@@ -20395,7 +19486,7 @@
       "sourcePath": "ubicloud/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ubicloud/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "33301f5481744540445e8e6a15417ab62225c8b5210bd37e8cc98e39976b71d9",
@@ -20462,7 +19553,7 @@
       "sourcePath": "unfreeze/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/unfreeze/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "db6b36886a1ec59524271d011ddc536cff9fd64ddd6ef7ac657ab2dea3e3c4e0",
@@ -20806,7 +19897,7 @@
       "sourcePath": "write-skill/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/write-skill/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "9f41fb5a5856c44cfd007dd3e27be141055d1940d91ccb709890ab119e7fd22d",
@@ -21405,7 +20496,7 @@
       "sourcePath": ".agents/skills/verify-paperclip/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/verify-paperclip/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "056d79e272b9fb7bcc6973842a8d945311177d5aba16cee585495fe5ecf36111",
@@ -30981,7 +30072,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/wireframe/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "6992047cc97b67211cc8c1183718ab9aa26b8afc34c70d54d20558c215daaf48",
@@ -31065,7 +30156,7 @@
       "sourcePath": ".agents/skills/fix-slow-queries/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-slow-queries/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "7b5f6e17ac3429ae08a93f938d6c1ef7a8a53189c52162ec9feb052610b44376",
@@ -35670,7 +34761,7 @@
       "sourcePath": ".agents/skills/add-runner-eval/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/add-runner-eval/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "49c725736955cec9c13db57fb5b3bd53d3660360fb2f1b3568ee9310b1f208a4",
@@ -35713,7 +34804,7 @@
       "sourcePath": "packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/browser/agent-browser/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "362f7b9d02297782bc6f0c093f495b8a0304a75bcf4b42e5c280a42b1f757b7d",
@@ -35826,7 +34917,7 @@
       "sourcePath": "skills/agentmail/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/agentmail/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "f196c03d1d929b2e46711b372b2dc49620bf52f32ef6b414b2471e9f1ffdad10",
@@ -36281,7 +35372,7 @@
       "sourcePath": ".agents/skills/channels-queues-and-workflows/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/channels-queues-and-workflows/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "62a2e3a094c5ab8d78d6b7d99bf693dfde26a1268647783b796dccf60977c40f",
@@ -36580,7 +35671,7 @@
       "sourcePath": ".agents/skills/company-creator/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/company-creator/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "7822fd17cd4e7af4a2d45a5b882aed00aae295b3b662942e9401ebc4011c53f5",
@@ -36673,7 +35764,7 @@
       "sourcePath": "skills/complain/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/complain/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "e7782ba1d01c0db56b81ae0070bb5750b0d4b82d9e438a4428af5fd5c0c07f0b",
@@ -36714,7 +35805,7 @@
       "sourcePath": "packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/teams-catalog/catalog/optional/content/content-machine/skills/content-calendar/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "aa62a332fc3149d6c0d58ca589c6b3910a373d542f16f749ec68ef2f3d7f29e9",
@@ -36833,7 +35924,7 @@
       "sourcePath": ".agents/skills/create-agent-adapter/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-agent-adapter/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "c6eece6ed7303f5464eb8adecd28f77953906e7a300b0f4052108445fc0747d4",
@@ -36896,7 +35987,7 @@
       "sourcePath": ".agents/skills/create-external-bot-integration/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "44398cb3094e1c65961b5e60a735556c73213e2fd14dfb628b9b4bbefd2223bf",
@@ -37000,7 +36091,7 @@
       "sourcePath": ".agents/skills/create-paperclip-bundled-skill/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-paperclip-bundled-skill/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "edbb178cd4d5cc903c692e5716e5be89395b566b2c89959346cb44ad13dc7ee6",
@@ -37048,7 +36139,7 @@
       "sourcePath": ".agents/skills/create-runner-adapter/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-runner-adapter/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "5d112873f396d4d953afb6eba3337bb2b30ecef8b18d07fc2d2e23abf3e2f26e",
@@ -37129,7 +36220,7 @@
       "sourcePath": ".agents/skills/create-verification-skill/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-verification-skill/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "2a75a1161013d7ddc4abf1d3851f5d4b642343a51b012a4bacf52b9bd9d23ee8",
@@ -37299,7 +36390,7 @@
       "sourcePath": "integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/shared/skills/delegate-work/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
@@ -37333,7 +36424,7 @@
       "sourcePath": "integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/delegate-work/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
@@ -37357,7 +36448,7 @@
       "sourcePath": "integrations/assistant-plugins/openai/paperclip/skills/delegate-work/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/openai/paperclip/skills/delegate-work/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "e5a11b8e1d9e6f67bcfa71b3cc1b667fefeda90bb857a16054bb8abc04b9dcb1",
@@ -37381,7 +36472,7 @@
       "sourcePath": "packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/product/design-critique/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "022e619baf6cc25725946279cb8052d22af090dd6cd6dc8c20f17867f71a5d8e",
@@ -37415,7 +36506,7 @@
       "sourcePath": ".agents/skills/diagnose-why-work-stopped/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/diagnose-why-work-stopped/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "e0de2685a6610718bfea6acacc9f59d154744948acfa227bc6a995c15f9106db",
@@ -37690,7 +36781,7 @@
       "sourcePath": "digital-twin/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "e3572b2fdfcc0fa4e99ea0011f31acaf52b6b54e7a5419c22ade252a913d12af",
@@ -37744,8 +36835,8 @@
           "relPath": "SKILL.md.tmpl",
           "path": "skills/productivity/digital-twin/SKILL.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/digital-twin/SKILL.md.tmpl",
-          "sha256": "9c674c75558f8926b669e114f28080ed0d8c1aa2b54de26ea71fcda63df5aa79",
-          "bytes": 6672
+          "sha256": "6b2523c1e0de29c073ab232aa4bfeb67c0956a03fd964227786d4c5d8aeb46e4",
+          "bytes": 6662
         }
       ]
     },
@@ -37883,7 +36974,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "fb0353386c5e5e5e13bcbb3233f044e3dccecf371f429d6328f26c26d7cb6169",
@@ -38002,7 +37093,7 @@
       "sourcePath": "server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/server/src/onboarding-assets/first-task/skills/first-task/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "8703643a1d556f04c9299fac7d47133e3d432087b552dc8a1052409c9fd1daef",
@@ -38036,11 +37127,11 @@
       "sourcePath": ".agents/skills/fix-failed-paperclip-run/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/fix-failed-paperclip-run/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
-      "collectedAt": "2026-12-14T15:39:19.267Z",
-      "rawSha256": "6047bc841950ec7a52a1e2ee9990bc76af1789a57efdeb3413f31bad42527fb9",
-      "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/fix-failed-paperclip-run/SKILL.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "9823e2a5fc268794c62d0603952e0f4c35cbcdcafd1027f33ef13993aa92e9f1",
+      "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/fix-failed-paperclip-run/SKILL.9823e2a5fc26.md",
       "path": "skills/productivity/fix-failed-paperclip-run/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/fix-failed-paperclip-run/SKILL.md",
       "dependencies": [
@@ -38059,8 +37150,8 @@
           "relPath": "SKILL.md",
           "path": "skills/productivity/fix-failed-paperclip-run/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/fix-failed-paperclip-run/SKILL.md",
-          "sha256": "ae905824f3b4d7ff0f2295fcd59bec3981209d2caf73a15157a0c417b4fef5a6",
-          "bytes": 16527
+          "sha256": "dcd62ee208dd12237b4374f544889e73b7ad6a469bd651e0822ae84fede79afd",
+          "bytes": 17808
         },
         {
           "relPath": "references/failure-patterns.md",
@@ -38086,7 +37177,7 @@
       "sourcePath": "integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/shared/skills/follow-up-results/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
@@ -38120,7 +37211,7 @@
       "sourcePath": "integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/follow-up-results/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
@@ -38144,7 +37235,7 @@
       "sourcePath": "integrations/assistant-plugins/openai/paperclip/skills/follow-up-results/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/openai/paperclip/skills/follow-up-results/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "9d2daca1f056500ce46c2bd1f802fd34e4ad8f3fbcc3b80baf7daa5423d6c7d6",
@@ -38183,7 +37274,7 @@
       "sourcePath": ".agents/skills/garden-inbox/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/garden-inbox/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "654c623635faf67cd10ae5bbb4a9a2631a4dc28ce5443f745f141444ddee429c",
@@ -38232,7 +37323,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/software-development/github-pr-workflow/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "f498ec4ebb1779dea37adeb1db8a8b22316282798e35ee02e2fc5ff627d7e261",
@@ -38295,7 +37386,7 @@
       "sourcePath": ".agents/skills/honeycomb-tracing/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "455c06a713467e176d4e3e4cb1e91a056f784faa02541aaf8a1782f29ef94bdf",
@@ -38390,7 +37481,7 @@
       "sourcePath": "packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "0d015e9986e0320c6cfcd145235de9fc3797a935c0224a8dc1f2d95de9befd4a",
@@ -38424,7 +37515,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/issue-triage/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "0eb9b1c74276f23d75859e727e33fbca7ba6cbf8859367e73c414b5491bc80b5",
@@ -38529,7 +37620,7 @@
       "sourcePath": "land-and-deploy/SKILL.md",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md",
       "license": "MIT",
-      "stars": 145588,
+      "stars": 145709,
       "score": 91,
       "collectedAt": "2026-12-24T07:26:26.365Z",
       "rawSha256": "450dc517db55550bc478723c9174d064be59fb7345233f981093b7985d4a842f",
@@ -38592,15 +37683,15 @@
           "relPath": "sections/first-run-validation.md",
           "path": "skills/productivity/land-and-deploy/sections/first-run-validation.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/land-and-deploy/sections/first-run-validation.md",
-          "sha256": "0016f3e416e375e7ab52fd6f1ece4ae6307fc2ca51a5ecdf72bf92f525ec31a8",
-          "bytes": 10399
+          "sha256": "ae0adabe63cf493ca9e4938282eb0f5aef304af08f9881b707c425aa6041b8dc",
+          "bytes": 10278
         },
         {
           "relPath": "sections/first-run-validation.md.tmpl",
           "path": "skills/productivity/land-and-deploy/sections/first-run-validation.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/land-and-deploy/sections/first-run-validation.md.tmpl",
-          "sha256": "1f68e494090d87830e08a6008c2c19af17b164d8fe97f646183991ea48b70ac4",
-          "bytes": 8474
+          "sha256": "816f16efd48a0d5c923f876fff69659e7b14ec5dd5e03bc81c087240601e8571",
+          "bytes": 8353
         },
         {
           "relPath": "sections/manifest.json",
@@ -38613,15 +37704,15 @@
           "relPath": "sections/merge-and-deploy.md",
           "path": "skills/productivity/land-and-deploy/sections/merge-and-deploy.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/land-and-deploy/sections/merge-and-deploy.md",
-          "sha256": "11012e416bc4d7a9e9895c510e2edf05275d8051e8e92bfb08e35fb5dde5ab18",
-          "bytes": 16319
+          "sha256": "ce28ae027d5957b15353a608f253b207d109adb55ed4ceb170398a24637d819b",
+          "bytes": 16513
         },
         {
           "relPath": "sections/merge-and-deploy.md.tmpl",
           "path": "skills/productivity/land-and-deploy/sections/merge-and-deploy.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/land-and-deploy/sections/merge-and-deploy.md.tmpl",
-          "sha256": "b76a30d21caff2bbf69c6f78b30304b8022ea8c7e42a7c2601316fb7fcc34ae3",
-          "bytes": 16196
+          "sha256": "e49d87c6241ad747d578bc14ca6c0f739328fdd6adf0e28ec23c0930aaa08589",
+          "bytes": 16390
         },
         {
           "relPath": "sections/preamble.md",
@@ -38634,15 +37725,15 @@
           "relPath": "sections/readiness-gate.md",
           "path": "skills/productivity/land-and-deploy/sections/readiness-gate.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/land-and-deploy/sections/readiness-gate.md",
-          "sha256": "550a188ca4528c2cb828a0ec4be92546a4d2f78a62b062cde343c1a8d792ee1d",
-          "bytes": 15270
+          "sha256": "24fd5bbc8c6dd8be9736545e88c593b1768a53158b2f4762f6e370f46f64b16e",
+          "bytes": 12582
         },
         {
           "relPath": "sections/readiness-gate.md.tmpl",
           "path": "skills/productivity/land-and-deploy/sections/readiness-gate.md.tmpl",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/land-and-deploy/sections/readiness-gate.md.tmpl",
-          "sha256": "77e5d880f8a620ac13cbd2e351a4a80711f2a0e21b094eb01212774126831dbd",
-          "bytes": 15035
+          "sha256": "6785c115cabcbdaeaca63dacb6a0557d9464be5a4616c6bf679f7c1ae14bfa9c",
+          "bytes": 12226
         },
         {
           "relPath": "SKILL.md.tmpl",
@@ -38859,7 +37950,7 @@
       "sourcePath": "packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-maintainer/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "9df088b7a6ac94e7a640461f0561c140188343053d03f6561cc9f86f771ab7db",
@@ -38910,7 +38001,7 @@
       "sourcePath": ".agents/skills/maintain-storybook/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/maintain-storybook/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "66d685b88d28350f4223cd07bec639db17bfdca30abd22dba8c8193ac7d3c503",
@@ -39122,6 +38213,40 @@
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/marketing-loops/references/seo-operator.md",
           "sha256": "5b3b6c3bbc2af2f07d31bc23eefe2558a0b3aca23c8f88f156a4cff14d2f5a45",
           "bytes": 8377
+        }
+      ]
+    },
+    {
+      "key": "paperclipai/paperclip:skills/microsoft-teams/SKILL.md",
+      "name": "microsoft-teams",
+      "description": "Use the assigned Microsoft Teams bot from Teams conversations, Paperclip tasks, and routines to read shared discussions and collaborate.",
+      "category": "productivity",
+      "status": "curated",
+      "reason": null,
+      "flags": [],
+      "skippedFiles": [],
+      "missingReferences": [],
+      "bundleCollected": true,
+      "sourceRepo": "paperclipai/paperclip",
+      "sourcePath": "skills/microsoft-teams/SKILL.md",
+      "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/microsoft-teams/SKILL.md",
+      "license": "MIT",
+      "stars": 124238,
+      "score": 89.9,
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "3b8345a5b0baadc43957351f96bf868fa911bac54ce9749836bf6ff938520986",
+      "rawPath": "raw/paperclipai__paperclip/files/skills/microsoft-teams/SKILL.md",
+      "path": "skills/productivity/microsoft-teams/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/microsoft-teams/SKILL.md",
+      "dependencies": [],
+      "bundleComplete": true,
+      "files": [
+        {
+          "relPath": "SKILL.md",
+          "path": "skills/productivity/microsoft-teams/SKILL.md",
+          "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/microsoft-teams/SKILL.md",
+          "sha256": "91062e4e9d0e15a56f4d2c899b9482bb90e8bcf82e47f0a55227dc217ce14c64",
+          "bytes": 7388
         }
       ]
     },
@@ -39380,11 +38505,11 @@
       "sourcePath": "skills/paperclip/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
-      "collectedAt": "2026-12-23T07:14:55.927Z",
-      "rawSha256": "6bf74c293097705eeab8bc75abac00a57846fab441d97be94d141435c5570d3e",
-      "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip/SKILL.6bf74c293097.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "7ae2710583b7f10639b835efd0d30ac9811a2034f282f4085123b2e76cafe65d",
+      "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip/SKILL.7ae2710583b7.md",
       "path": "skills/productivity/paperclip/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip/SKILL.md",
       "dependencies": [],
@@ -39394,15 +38519,15 @@
           "relPath": "SKILL.md",
           "path": "skills/productivity/paperclip/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip/SKILL.md",
-          "sha256": "0b9c39fb969686b5b63cb01ce5c19cd7b38bef2d124f805bceaa3969cff1c04d",
-          "bytes": 89488
+          "sha256": "d1b783e57e3a0c91eda0bdf663c8901436a7d2209d3de6a3546b339eaa2e0959",
+          "bytes": 90732
         },
         {
           "relPath": "references/api-reference.md",
           "path": "skills/productivity/paperclip/references/api-reference.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip/references/api-reference.md",
-          "sha256": "74a9579aef171ce6726b6e7a1ca896889594beb2527c3964af66fa74e9907bdc",
-          "bytes": 117766
+          "sha256": "a892c6bfeea5a94fbeda013cee5fdc498a6137e099df4665187422d9b4ee91a2",
+          "bytes": 119854
         },
         {
           "relPath": "references/artifacts.md",
@@ -39509,7 +38634,7 @@
       "sourcePath": "skills/paperclip-board/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-16T12:23:39.190Z",
       "rawSha256": "a223d23794667158f6e7f29da3b6dae402c9079600f2242a8d7d4bc6c8f998cb",
@@ -39551,7 +38676,7 @@
       "sourcePath": ".agents/skills/paperclip-build-responsibility-interview/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-build-responsibility-interview/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-15T20:20:23.818Z",
       "rawSha256": "a321f697c29e16376c54b247507e7167fbedc062017a9640e87eb8e3ccfcc6aa",
@@ -39592,7 +38717,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/product/paperclip-capsules/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "dd659ccb46e105336eb00fbe689b1d5531347fc69493c3156390d40ee413c93e",
@@ -39654,7 +38779,7 @@
       "sourcePath": "skills/paperclip-converting-plans-to-tasks/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-converting-plans-to-tasks/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-12T10:24:42.852Z",
       "rawSha256": "a58770b215d802d3810252c4ecf2020d29ac1d93fb2415694003281e15db76be",
@@ -39688,7 +38813,7 @@
       "sourcePath": "skills/paperclip-create-agent/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-create-agent/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-17T07:18:09.332Z",
       "rawSha256": "8946dec020784e4c8836d4904423bbbee1d12ecd78d7f40262465fa158107679",
@@ -39778,7 +38903,7 @@
       "sourcePath": ".agents/skills/paperclip-create-plugin/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-create-plugin/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "6318d09f9d3aa64d583c577d1e5be2c75173a03d56d9b548db6d2318facf472a",
@@ -39812,7 +38937,7 @@
       "sourcePath": "skills/paperclip-lite/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "889d4658baa426db9f762aa8f10619fd21c036e95ba700f804a1a7465abbfcf9",
@@ -39868,7 +38993,7 @@
       "sourcePath": ".agents/skills/paperclip-model-records-interview/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-model-records-interview/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-15T20:20:23.818Z",
       "rawSha256": "800ba4ac85f45d6bf5d626bcc9a3299db1d6e23b734fe531f12af1bf100c17b9",
@@ -39952,7 +39077,7 @@
       "sourcePath": ".agents/skills/paperclip-page/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-page/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "f60053d667fb791f695dbb00a3b7bf06c1af74748bf27636702c4a0f3768e4cb",
@@ -40056,7 +39181,7 @@
       "sourcePath": "skills-releases/paperclip/v0/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v0/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "5d5d6c01fa558870768fd2ab1250476912b9c7002099664b0ebdb3d0df283279",
@@ -40204,7 +39329,7 @@
       "sourcePath": "skills-releases/paperclip/v7-roster/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills-releases/paperclip/v7-roster/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "53ab290489684cbf116fdd1406a95f6b6f53c9c36358b1bf8bfeae481e253575",
@@ -40312,11 +39437,11 @@
       "sourcePath": "skills/paperclip-proactive-automation/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-proactive-automation/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
-      "collectedAt": "2026-12-15T20:20:23.818Z",
-      "rawSha256": "3aad69f0f5b9b1ab7db368bea603d35449b8ff10aab972bd69868f1f0fade14c",
-      "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-proactive-automation/SKILL.md",
+      "collectedAt": "2026-12-25T07:40:02.666Z",
+      "rawSha256": "c6a5f3778bd15f7acd2fe8ca7d8e3348783fdec818ce4c006e10554e4427b43b",
+      "rawPath": "raw/paperclipai__paperclip/files/skills/paperclip-proactive-automation/SKILL.c6a5f3778bd1.md",
       "path": "skills/productivity/paperclip-proactive-automation/SKILL.md",
       "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip-proactive-automation/SKILL.md",
       "dependencies": [],
@@ -40326,8 +39451,8 @@
           "relPath": "SKILL.md",
           "path": "skills/productivity/paperclip-proactive-automation/SKILL.md",
           "rawUrl": "https://raw.githubusercontent.com/zenxene/skills-foundry/main/skills/productivity/paperclip-proactive-automation/SKILL.md",
-          "sha256": "db0e499d605026be460fa0a8ef2e9276d7ea93c1fca0243b78f2c60c12aea73f",
-          "bytes": 12403
+          "sha256": "a171ae73639f4893eaae7458daad6466325500ad8e30a91d89359f996a8c2b3f",
+          "bytes": 13489
         }
       ]
     },
@@ -40354,7 +39479,7 @@
       "sourcePath": ".agents/skills/paperclip-records/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-records/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-17T07:18:09.332Z",
       "rawSha256": "d8be1d845864930b14d091fa9965336cc0b4aa67bfff180fc19a1f305d354541",
@@ -40403,7 +39528,7 @@
       "sourcePath": "packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/adapters/hermes/skills/paperclip-task-bridge/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "1fb00a9e3f0e650c98ad28cbc3fce0255e9d4e1d03f092a629c7ec8f78c72058",
@@ -40445,7 +39570,7 @@
       "sourcePath": ".agents/skills/paperclip-workflow-coordination/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/paperclip-workflow-coordination/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-15T20:20:23.818Z",
       "rawSha256": "c598e3660153c5197a1a10fc1ff054b53af5c4cd82d2d36ca070a95b9b14fb39",
@@ -40479,7 +39604,7 @@
       "sourcePath": "skills/para-memory-files/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/para-memory-files/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "51e8e591837fb8ab77c39be03d8b32b5e80124bb8af4cb88753f02c12ee05ed3",
@@ -40794,7 +39919,7 @@
       "sourcePath": ".agents/skills/pr-gardening/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-gardening/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "6156f49728c84d169335b47ca98416245cdd755060508aff59edb6c6b1ef0451",
@@ -40874,7 +39999,7 @@
       "sourcePath": ".agents/skills/pr-report/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/pr-report/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "d4abb3074956daddc198a42fa7559c49e3fc16026a800eb0b32c85e7362159d6",
@@ -40922,7 +40047,7 @@
       "sourcePath": ".agents/skills/prcheckloop/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prcheckloop/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "ea5c63f5f8a888b3fb575abbd7982eac7e9d12062f538e0d67796ac36ca98261",
@@ -40964,7 +40089,7 @@
       "sourcePath": "packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/software-development/prepare-mcp-integration/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "e508528adc29b78ea47374df461f05f5ea2c97628427a6fe26edbd3d5a8eef54",
@@ -41013,7 +40138,7 @@
       "sourcePath": ".agents/skills/prepare-paperclip-pr/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prepare-paperclip-pr/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "53e86a5ae756e817c7bfa5679cb24fcc6edf18ff29de11c8d5ffc0f721bf06f3",
@@ -41437,7 +40562,7 @@
       "sourcePath": "packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/finance/ramp/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "698cd69ebf2f2481ed83c8e9477b56ae78288cc4c751d7d35f649ff2483802a3",
@@ -41611,7 +40736,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/reflection-coach/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "db8c2cef617d54cc7c73e598429b085709b415471efe175f6ae1aaf808f1757f",
@@ -41650,7 +40775,7 @@
       "sourcePath": ".agents/skills/release/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/release/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "d9067c2218ef60f11d3f6adbd70162879c25188779aadc3540ff1a32312a93c0",
@@ -41694,7 +40819,7 @@
       "sourcePath": "packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/release-announcement/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "062810ac34e9edc89efa701fec2eee60f16949d1944cc2cae49803cb91e8cbf4",
@@ -41736,7 +40861,7 @@
       "sourcePath": ".agents/skills/release-changelog/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/release-changelog/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "ad800978fec41b3191f0c5ee5c41c468d3ea21c81f1e1ff505783c7a45af62d5",
@@ -42244,7 +41369,7 @@
       "sourcePath": "integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/shared/skills/review-my-team/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
@@ -42278,7 +41403,7 @@
       "sourcePath": "integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/claude/paperclip/skills/review-my-team/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
@@ -42302,7 +41427,7 @@
       "sourcePath": "integrations/assistant-plugins/openai/paperclip/skills/review-my-team/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/integrations/assistant-plugins/openai/paperclip/skills/review-my-team/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "0834b7991bc8f792a375db93d8c827fb00b40e0c22d71dfa2ebdb8e8fb4635eb",
@@ -42326,7 +41451,7 @@
       "sourcePath": ".agents/skills/review-storybook/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/review-storybook/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "17b8db7d9696e99bb48b7d23c460aac4f541e2a6803cba71a61483c629184e3d",
@@ -42769,7 +41894,7 @@
       "sourcePath": ".agents/skills/setup-code-maintenance-bot/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/setup-code-maintenance-bot/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "b09a56f4f7c126d29d19fc990d80983aa9f17fde12c1d3dbdfcf77ad71ff559e",
@@ -42883,7 +42008,7 @@
       "sourcePath": "packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "a0f7385599873910e2fabf400346016a07dacbc7ece27c0e3616ae8fd94ebfbb",
@@ -43015,7 +42140,7 @@
       "sourcePath": "skills/slack/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/slack/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "e9bc09f6c5b3ef15314cd9646dff37f8eb09c22ff4158cab38588adccdfb394c",
@@ -43160,7 +42285,7 @@
       "sourcePath": "skills/suggestion-box/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/suggestion-box/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "27f806e5cc6d7da8b13889d91ad3bd7cebc97bb46160f3293145de78ae2a7440",
@@ -43201,7 +42326,7 @@
       "sourcePath": "packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/skills-catalog/catalog/bundled/paperclip-operations/task-planning/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "48d6501d6ef481d5b19d0e0cd1507436d1cee1acf155e5038e1f0b2f0230d9e1",
@@ -43235,7 +42360,7 @@
       "sourcePath": ".agents/skills/terminal-bench-loop/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/terminal-bench-loop/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "d74a56c49db142ae6dace6b15ced69c9e103b9f31a0a8fdb59eb39c7062f6ee2",
@@ -43303,7 +42428,7 @@
       "sourcePath": "packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-lint/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "9e94b5ed3d7cfed780162e3481245c134de09055e189dd838ec4ce9b687212ed",
@@ -43337,7 +42462,7 @@
       "sourcePath": "packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-query/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "73332d0b2d863efb99b1304f8fdc50d661ab7c664f40aaec07daaab12e187197",
@@ -43428,7 +42553,7 @@
       "sourcePath": ".agents/skills/deal-with-security-advisory/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/deal-with-security-advisory/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "97017b2844429f613000125139add52317a4e1310f556c1b6b9b319499b14462",
@@ -43877,7 +43002,7 @@
       "sourcePath": "packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/paperclip-distill/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "ce0671362eabd720b241a4246668b4ac7933d215953a96cad7d8a8187812306b",
@@ -43919,7 +43044,7 @@
       "sourcePath": ".agents/skills/release-changelog-discord-message/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/release-changelog-discord-message/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "b3a187e5b1e2caaeb4617d1dffa12ef634f53ebf1ffa479c5302d128e20da4eb",
@@ -43963,7 +43088,7 @@
       "sourcePath": "packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/packages/plugins/plugin-llm-wiki/skills/wiki-ingest/SKILL.md",
       "license": "MIT",
-      "stars": 124027,
+      "stars": 124238,
       "score": 89.9,
       "collectedAt": "2026-12-14T15:39:19.267Z",
       "rawSha256": "476b87263892f41012d6291c53a9211915e49e15557dfbe267e905e9ca594e28",

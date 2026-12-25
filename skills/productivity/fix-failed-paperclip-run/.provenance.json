@@ -1,7 +1,7 @@
 {
   "key": "paperclipai/paperclip:.agents/skills/fix-failed-paperclip-run/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/fix-failed-paperclip-run/SKILL.md",
-  "rawSha256": "6047bc841950ec7a52a1e2ee9990bc76af1789a57efdeb3413f31bad42527fb9",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/fix-failed-paperclip-run/SKILL.9823e2a5fc26.md",
+  "rawSha256": "9823e2a5fc268794c62d0603952e0f4c35cbcdcafd1027f33ef13993aa92e9f1",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",

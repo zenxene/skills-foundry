@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md"
 source_path: "open-gstack-browser/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "0a5dd31e0d9114ab24f7f3d91de8e525f0ffb0ca1351ba394d5035137783c0cd"
+collected_at: "2026-12-25T07:40:02.666Z"
+raw_sha256: "19ebfad9e59a70bfe764c48328beb30cde982415f0d502978a961ac99f206676"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -296,7 +296,7 @@ Tell the user:
 > You're all set! Here's what you can do with the connected Chrome:
 >
 > **Watch Claude work in real time:**
-> - Run any gstack skill (`/qa`, `/design-review`, `/benchmark`) and watch
+> - Run any gstack skill (`/browse`, `/canary`, `/benchmark`) and watch
 >   every action happen in the visible Chrome window + Side Panel feed
 > - No cookie import needed — the Playwright browser shares its own session
 >
@@ -311,9 +311,8 @@ Tell the user:
 > - `$B disconnect` — close headed Chrome and return to headless mode
 >
 > **What skills look like in headed mode:**
-> - `/qa` runs its full test suite in the visible browser — you see every page
->   load, every click, every assertion
-> - `/design-review` takes screenshots in the real browser — same pixels you see
+> - `/browse` works in the visible browser — you see every page load and every
+>   click, and its screenshots show the same pixels you see
 > - `/benchmark` measures performance in the headed browser
 
 Then proceed with whatever the user asked to do. If they didn't specify a task,
