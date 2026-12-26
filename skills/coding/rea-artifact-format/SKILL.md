@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.agents/skills/rea-artifact-format/SKILL.md"
 source_path: ".agents/skills/rea-artifact-format/SKILL.md"
-collected_at: "2026-12-12T10:24:42.852Z"
-raw_sha256: "aa913c5f4ad6ca0c8bff7248ccfbcb48d8bf1c7cad9492f7163cd25043414ae0"
+collected_at: "2026-12-26T07:16:02.541Z"
+raw_sha256: "c2a7cb430852cf8c8e5b17df8e325efd51cc2a3ca2b9bfbfac783cf4163835c0"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -24,8 +24,8 @@ Collect real samples with known inputs, such as files compiled from available
 sources or images with published specifications. Compare fields across
 samples and against those inputs. Name a field only when that comparison or a
 specification establishes it; report the rest raw with offsets. Say which
-facts are observed, which are inferred and which are unknown, in the code
-comments, the guide and the pull request.
+facts are observed, which are inferred and which are unknown, in the guide
+and the pull request.
 
 Check every claimed field boundary against all samples, not one: a slot that
 ends at its text's NUL in every example can still be shorter than assumed.

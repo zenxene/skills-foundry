@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.agents/skills/reverse-engineer-anything/SKILL.md"
 source_path: ".agents/skills/reverse-engineer-anything/SKILL.md"
-collected_at: "2026-12-25T07:40:02.666Z"
-raw_sha256: "3d975977ffca45f334e24a2fbdcb0d49cc1b25486e03516f3cb7210484bf8c1f"
+collected_at: "2026-12-26T07:16:02.541Z"
+raw_sha256: "8b31ecf2364954320f7b16982f817747a30cebdc23fdd13c170a7e01033a652f"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -273,6 +273,9 @@ explicit path or endpoint and do not need it.
     [metadata guide](https://github.com/morluto/rea/blob/main/docs/guides/evm/solidity-metadata.md).
   - Solidity source lines for bytecode PCs. `map_solidity_source`.
     [source mapping guide](https://github.com/morluto/rea/blob/main/docs/guides/evm/solidity-metadata.md#map-bytecode-pcs-to-source).
+  - Solidity calldata, return, revert or log decoding with a local ABI.
+    `decode_solidity_abi_payload`.
+    [ABI payload guide](https://github.com/morluto/rea/blob/main/docs/guides/evm/solidity-abi-payloads.md).
   - Go binaries. `inspect_go_binary`.
     [Go binary guide](https://github.com/morluto/rea/blob/main/docs/guides/native/go-binaries.md).
   - Rust binaries. `inspect_rust_binary`.
@@ -281,7 +284,7 @@ explicit path or endpoint and do not need it.
     [UniFFI guide](https://github.com/morluto/rea/blob/main/docs/guides/native/uniffi-libraries.md).
   - CUDA or HIP code objects. `inspect_gpu_code_objects`.
     [GPU code objects](https://github.com/morluto/rea/blob/main/docs/gpu-code-objects.md).
-  - GGUF or Safetensors. `inspect_model_artifact`.
+  - GGUF, Safetensors or Safetensors shard indexes. `inspect_model_artifact`.
     [model file guide](https://github.com/morluto/rea/blob/main/docs/model-artifacts.md).
   - Unity IL2CPP metadata. `inspect_il2cpp_metadata`.
     [IL2CPP metadata guide](https://github.com/morluto/rea/blob/main/docs/il2cpp-metadata.md).
@@ -302,6 +305,8 @@ explicit path or endpoint and do not need it.
     [initializer guide](https://github.com/morluto/rea/blob/main/docs/guides/native/native-initializers.md).
   - Apple crash reports. `inspect_apple_ips`.
     [Apple IPS guide](https://github.com/morluto/rea/blob/main/docs/apple-ips.md).
+  - Apple provisioning profiles and signed entitlements. `inspect_provisioning_profile`.
+    [provisioning profiles](https://github.com/morluto/rea/blob/main/docs/guides/apple/provisioning-profiles.md).
   - Linux kernel modules and build configuration. `inspect_kernel_module`, `inspect_kernel_build_config`.
     [kernel modules](https://github.com/morluto/rea/blob/main/docs/kernel-modules.md), [kernel build config](https://github.com/morluto/rea/blob/main/docs/guides/native/kernel-build-config.md).
   - Debian packages. `inspect_deb_package`.

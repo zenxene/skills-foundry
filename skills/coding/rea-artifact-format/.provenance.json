@@ -1,7 +1,7 @@
 {
   "key": "morluto/rea:.agents/skills/rea-artifact-format/SKILL.md",
-  "rawPath": "raw/morluto__rea/files/.agents/skills/rea-artifact-format/SKILL.md",
-  "rawSha256": "aa913c5f4ad6ca0c8bff7248ccfbcb48d8bf1c7cad9492f7163cd25043414ae0",
+  "rawPath": "raw/morluto__rea/files/.agents/skills/rea-artifact-format/SKILL.c2a7cb430852.md",
+  "rawSha256": "c2a7cb430852cf8c8e5b17df8e325efd51cc2a3ca2b9bfbfac783cf4163835c0",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
