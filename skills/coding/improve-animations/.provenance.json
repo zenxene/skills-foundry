@@ -1,0 +1,17 @@
+{
+  "key": "emilkowalski/skills:skills/improve-animations/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/improve-animations/SKILL.1c309fd59971.md",
+  "rawSha256": "1c309fd599718e051e81649e497fbea8101bdb0b3cbdd76db8ad637d9005d73c",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "AUDIT.md",
+    "FIND.md",
+    "INTERRUPT.md",
+    "PERFORMANCE.md",
+    "PLAN-TEMPLATE.md",
+    "REMOVE.md",
+    "REVIEW.md",
+    "RULES.md"
+  ]
+}

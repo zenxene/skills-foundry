@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/break-ui/SKILL.md"
 source_path: "skills/break-ui/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "350dec2a6b65dfa36d247e2d7091cb8a9fd121254b0a9a6f11f54c04f3de0683"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "7281833801f56bd58ce01eac6558e672da9a37d9a0f4bc08e30085a6c518142d"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -21,7 +21,7 @@ If the user runs this skill on its own, with no request attached, reply only wit
 
 Otherwise, start on the request.
 
-An adversarial skill. It does one thing: take a piece of UI that looks right with demo data, find the realistic worst case for every value it renders, put both datasets behind a toggle, and report what broke. It does not redesign the component (that's `prototype`), critique its taste (that's `emil-design-eng`), or review its motion (that's `review-animations`).
+An adversarial skill. It does one thing: take a piece of UI that looks right with demo data, find the realistic worst case for every value it renders, put both datasets behind a toggle, and report what broke. It does not redesign the component (that's `prototype`), critique its taste (that's `emil-design-eng`), or review its motion (that's `improve-animations`).
 
 ## Operating Posture
 

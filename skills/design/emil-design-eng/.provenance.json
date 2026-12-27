@@ -1,9 +1,11 @@
 {
   "key": "emilkowalski/skills:skills/emil-design-eng/SKILL.md",
-  "rawPath": "raw/emilkowalski__skills/files/skills/emil-design-eng/SKILL.md",
-  "rawSha256": "4227d85116f3aedbfaf59bead116ce21dbb7071d5134551ae8cca5dc2a52c6a8",
+  "rawPath": "raw/emilkowalski__skills/files/skills/emil-design-eng/SKILL.b610a2eb6287.md",
+  "rawSha256": "b610a2eb62875aecd5197d32b4922c80117b8ea9d4dc0a0291314a67d9ce8ebb",
   "generatedBy": "curate.mjs",
   "files": [
-    "SKILL.md"
+    "SKILL.md",
+    "RECIPES.md",
+    "TECHNIQUES.md"
   ]
 }

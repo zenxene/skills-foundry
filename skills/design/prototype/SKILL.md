@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/prototype/SKILL.md"
 source_path: "skills/prototype/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "2b70c6a84f7dea0edee9be47987684437ebc7aa7d999c0b889b146318bd549b4"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "5f9e58d3eec79fb73af8b276ce7f33560b8583d8bbe7fd29273b67d54b773d14"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -21,7 +21,7 @@ If the user runs this skill on its own, with no request attached, reply only wit
 
 Otherwise, start on the request.
 
-A divergence skill. It does one thing: take a described piece of UI ("a toast", "the pricing card", "a hold-to-delete button"), build several genuinely different versions of it, and put them behind a visual picker so the user can flip through them live and choose a winner. It does not review existing UI (that's `review-animations`), plan fixes for it (that's `improve-animations`), or choose dependencies (that's `pick-ui-library`).
+A divergence skill. It does one thing: take a described piece of UI ("a toast", "the pricing card", "a hold-to-delete button"), build several genuinely different versions of it, and put them behind a visual picker so the user can flip through them live and choose a winner. It does not review or plan fixes for motion that already exists (that's `improve-animations`), or choose dependencies (that's `pick-ui-library`).
 
 ## Operating Posture
 

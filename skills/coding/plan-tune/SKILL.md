@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md"
 source_path: "plan-tune/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "b2180087a21fff53659286c70a3ffe8033478cf4355efc4b1076517e8d13d359"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "a370661f61d9e542be52a5be2877aa08355371abc22615b46a659c8614508697"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -225,31 +225,14 @@ explicit.
    Options: A) Ship now (low ≈ 0.25) / B) Balanced /
    C) Get the design right (high ≈ 0.85)
 
-   After each answer, map A/B/C to the numeric value and save the declared
-   dimension. Write each declaration directly into
-   `$GSTACK_STATE_ROOT/developer-profile.json` under `declared.{dimension}`:
+   Map A/B/C to the numeric values and save every answered dimension, also when the
+   user stops partway (leave out the pairs they didn't answer):
 
    ```bash
-   # Ensure profile exists
-   ~/.claude/skills/gstack/bin/gstack-developer-profile --read >/dev/null
-   # Update declared dimensions atomically
-   GSTACK_STATE_ROOT=$(~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT); : "${GSTACK_STATE_ROOT:?gstack-paths failed; reinstall with ./setup or /gstack-upgrade}"
-   _PROFILE="$GSTACK_STATE_ROOT/developer-profile.json"
-   bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null -e "
-     const fs = require('fs');
-     const p = JSON.parse(fs.readFileSync('$_PROFILE','utf-8'));
-     p.declared = p.declared || {};
-     p.declared.scope_appetite = <Q1_VALUE>;
-     p.declared.risk_tolerance = <Q2_VALUE>;
-     p.declared.detail_preference = <Q3_VALUE>;
-     p.declared.autonomy = <Q4_VALUE>;
-     p.declared.architecture_care = <Q5_VALUE>;
-     p.declared_at = new Date().toISOString();
-     const tmp = '$_PROFILE.tmp';
-     fs.writeFileSync(tmp, JSON.stringify(p, null, 2));
-     fs.renameSync(tmp, '$_PROFILE');
-   "
+   ~/.claude/skills/gstack/bin/gstack-developer-profile --set-declared scope_appetite <Q1_VALUE> risk_tolerance <Q2_VALUE> detail_preference <Q3_VALUE> autonomy <Q4_VALUE> architecture_care <Q5_VALUE>
    ```
+   If it exits non-zero, nothing was saved: show its message and skip step 2, so the
+   questions come back next time.
 
 2. Touch the marker so the Setup gate doesn't re-fire:
    ```bash
@@ -409,19 +392,9 @@ is a trust boundary.
 
 3. After Y, write:
    ```bash
-   GSTACK_STATE_ROOT=$(~/.claude/skills/gstack/bin/gstack-paths --get GSTACK_STATE_ROOT); : "${GSTACK_STATE_ROOT:?gstack-paths failed; reinstall with ./setup or /gstack-upgrade}"
-   _PROFILE="$GSTACK_STATE_ROOT/developer-profile.json"
-   bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null -e "
-     const fs = require('fs');
-     const p = JSON.parse(fs.readFileSync('$_PROFILE','utf-8'));
-     p.declared = p.declared || {};
-     p.declared['<dim>'] = <new_value>;
-     p.declared_at = new Date().toISOString();
-     const tmp = '$_PROFILE.tmp';
-     fs.writeFileSync(tmp, JSON.stringify(p, null, 2));
-     fs.renameSync(tmp, '$_PROFILE');
-   "
+   ~/.claude/skills/gstack/bin/gstack-developer-profile --set-declared <dimension> <new_value>
    ```
+   If it exits non-zero, show its message instead of step 4; nothing was saved.
 
 4. Confirm: "Updated. Your declared profile is now: [inline plain-English summary]."
 

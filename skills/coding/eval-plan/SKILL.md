@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md"
 source_path: "eval-plan/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "60d29f1133837607359226e33a44f1d977ba008640d606bb738583918e5d76d5"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "206993566d32dd4ac195e3cc4ab162d34c9333870f9ac17ccdfb62f83d10260a"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access"]
 ---
@@ -395,17 +395,6 @@ file with 2–3 plain takeaways ("We learned X. You should do X."), leading with
 then what didn't (ETHOS.md, Explain the Number). A null, cut-candidate, stopped, or
 `budget_exhausted` run is shelved work: note why, what reopens it, and where data lives
 (`docs/shelved-attempt.md`), and link it from the verdict.
-
-## Tier 3, after P7 (not in this skill yet)
-
-Deferred until P7 adoption:
-- Generated-world audit: check duplicate IDs, word-like codes, generic phrases; bidirectional mutation tests.
-- Steady state: background queues empty at snapshot time, queue depth gated.
-- Sealed paths: declared in plan; refuse quotes, self-check n-grams, emit provenance line.
-- Off-machine sync: `gstack-detach --sync-cmd <cmd> --sync-every <min>`.
-- Memory preflight: concurrency x per-process RAM, refuse >70% RAM.
-- Power tables: cite committed power output + rule-alternative sensitivity table.
-- QA soak: multi-hour mixed ingest with `CPU pinned, no progress` watchdog.
 
 ---
 

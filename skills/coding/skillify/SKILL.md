@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md"
 source_path: "skillify/SKILL.md"
-collected_at: "2026-12-25T07:40:02.666Z"
-raw_sha256: "3a66d6057680c8a2808f884d88407d6bb096b0bd54ad10a7e834ea724f497409"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "ee13ca9e0b6977ad1c9370961b27e4907c933b4f95c26f92311b0d2fb776aefe"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -115,7 +115,7 @@ A "yes" lets you continue. Anything else: refuse with the message above.
 
 From the prototype intent, extract:
 
-- A short skill name: lowercase letters/digits/dashes, ≤32 chars,
+- A short skill name: lowercase letters/digits/dashes, ≤64 chars,
   starts with a letter, no consecutive dashes. E.g.,
   `lobsters-frontpage`, `gh-issue-list`, `pypi-package-stats`.
 - 3–5 trigger phrases the agent should match against in future `/scrape`

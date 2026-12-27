@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-motion/SKILL.md"
 source_path: "design-motion/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "62d46ff8452c3bf81c175fade7247cef9ea1cdde55ddef28d41ec5a5bed609b3"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "34d63cecc6caa337df89f4d66cf15c8328ba34536e522cf3fa1a6a1117a59d1e"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -104,7 +104,7 @@ _FINALIZED=$(ls -t "$GSTACK_STATE_ROOT/projects/$SLUG/designs/"*/finalized.html 
 **Pick the source** (the user's explicit choice wins):
 
 1. **An approved /design-shotgun PNG.** Resolve it with `~/.claude/skills/gstack/bin/gstack-design-approved "<APPROVED path>"`; on "approved image ... is missing", say so and offer /design-shotgun. Never substitute another image.
-2. **A /design-html `finalized.html`.** The design already exists as live HTML.
+2. **A page from /design-html:** the one the user names, or `FINALIZED` from an older run. The design already exists as live HTML.
 3. **A URL** the user names. A page behind a login: ask for a screenshot and treat it as a PNG.
 4. **A Figma link**, only when `FIGMA_TOKEN: set`. Without the token, ask for an export PNG instead.
 

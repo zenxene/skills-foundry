@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-ceo-review/SKILL.md"
 source_path: "openclaw/skills/gstack-openclaw-ceo-review/SKILL.md"
-collected_at: "2026-12-22T07:33:04.480Z"
-raw_sha256: "8f38f0fda3794f38985fa75c0f0ed13888994f6a186635141783cf8ada87ae4a"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "59e1a3c40c41d4482bf905f032ea7ebeeb3ec9155a4868b39978eb3b270d693c"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -189,10 +189,6 @@ Save the summary to `memory/` for future reference.
 
 ## Important Rules
 
-- **No code changes.** This skill reviews plans, it doesn't implement them.
-- **One issue at a time.** Never batch multiple questions.
-- **Every section gets evaluated.** "Doesn't apply" without examination is never valid.
-- **The user is always in control.** Every scope change is an explicit opt-in.
 - **Completion status:**
   - DONE ... review complete, all sections evaluated, summary produced
   - DONE_WITH_CONCERNS ... reviewed but with unresolved issues

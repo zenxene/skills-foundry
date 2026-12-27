@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-shotgun/SKILL.md"
 source_path: "design-shotgun/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "fb7a9378dffcb753550ec333b37066f611f7d98f7dea887042f349c09924f8ee"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "4c8ed6f4f94fb1d01bca40430ca63ec51ca82b25d3aba1d769d99740d87b1af2"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","low:external-request","low:external-request","low:external-request"]
 ---
@@ -579,7 +579,7 @@ Use AskUserQuestion to confirm before saving.
 
 Write `approved.json` to `$_DESIGN_DIR/` (handled by the loop above). When the variants
 varied archetype, then add the chosen variant's `archetype` id and `sections` (its outline
-as an array of section names) to it with the Edit tool; /design-html takes them as given.
+as an array of section names) to it with the Edit tool; /design-html reads them.
 
 If invoked from another skill: return the structured feedback for that skill to consume.
 The calling skill reads `approved.json` and resolves the approved image with
@@ -589,21 +589,16 @@ If standalone, offer next steps via AskUserQuestion:
 
 > "Design direction locked in. What's next?
 > A) Iterate more — refine the approved variant with specific feedback
-> B) Finalize — generate production Pretext-native HTML/CSS with /design-html
+> B) Finalize — build the finished page with /design-html
 > C) Save to plan — add this as an approved mockup reference in the current plan
 > D) Done — I'll use this later"
 
 ## Important Rules
 
-1. **Use the configured state root.** All design artifacts go to
-   `$GSTACK_STATE_ROOT/projects/$SLUG/designs/`, even when that root is temporary.
-   Do not substitute `.context/`, `docs/designs/`, or an arbitrary `/tmp/` path. See DESIGN_SETUP above.
-2. **Show variants inline before opening the board.** The user should see designs
+1. **Show variants inline before opening the board.** The user should see designs
    immediately in their terminal. The browser board is for detailed feedback.
-3. **Confirm feedback before saving.** Always summarize what you understood and verify.
-4. **Taste memory is automatic.** Prior approved designs inform new generations by default.
-5. **Two rounds max on context gathering.** Don't over-interrogate. Proceed with assumptions.
-6. **DESIGN.md is the default constraint.** Unless the user says otherwise.
+2. **Taste memory is automatic.** Prior approved designs inform new generations by default.
+3. **DESIGN.md is the default constraint.** Unless the user says otherwise.
 
 ---
 

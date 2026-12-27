@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/animate-expo/SKILL.md"
 source_path: "skills/animate-expo/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "3abfc71f1594215e65bee5affae5838869e2bd466c9ecf605e06771ba308c1d7"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "01f8560334c7d21e6886873ed576006fba10d099ebba31b4cbf3707bc39e57dc"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---

@@ -1,0 +1,14 @@
+{
+  "key": "garrytan/gstack:ship/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/ship/SKILL.37fb907b2ecd.md",
+  "rawSha256": "37fb907b2ecda0437245276654d9a23cae7e49fb07cba2ccfef7fdba56d9b2bd",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/apple-release.md",
+    "sections/apple-release.md.tmpl",
+    "sections/manifest.json",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}

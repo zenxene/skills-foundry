@@ -1,13 +1,13 @@
 ---
 name: "fix-layout-shift"
-description: "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the "
+description: "Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number updates, a label change that pushes its neighbors. Use for any layout shift, CL"
 category: coding
 license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/fix-layout-shift/SKILL.md"
 source_path: "skills/fix-layout-shift/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "b94972d62d55869c9ca6c69bcc24f5f00f5d8bd21051f6f76fab54cf46c39d87"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "4267e39d004200e33ab2dca11faa5ee5c467ed1588d29fcc57db812ad1319e79"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -21,7 +21,13 @@ If the user runs this skill on its own, with no request attached, reply only wit
 
 Otherwise, start on the request.
 
-A hunting skill. It does one thing: find content that moves when the user didn't move it, trace each move to its cause, fix that cause, and prove the fix on video. It does not polish visuals (that's `emil-design-eng`), stress-test with long data (that's `break-ui`), or tune motion (that's `review-animations`).
+A hunting skill. It does one thing: find content that moves when the user didn't move it, trace each move to its cause, fix that cause, and prove the fix on video. It does not polish visuals (that's `emil-design-eng`), stress-test with long data (that's `break-ui`), or tune motion (that's `improve-animations`).
+
+## One shift, or the whole app
+
+If the user points at one shift they can already see, don't run the workflow below. Find the symptom in [CATALOG.md](CATALOG.md), fix its cause in their code, and check what the fix leaves open: the state with no data, the longest label, the error. If text changes in place, like a button going from "Save" to "Saved", keep the change announced to screen readers. Reply with the code and a line on the cause. Write out anything new it needs, like a skeleton, instead of using a component that doesn't exist in their app.
+
+The workflow is for "find the layout shifts in my app".
 
 ## Operating Posture
 

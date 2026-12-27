@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/choreograph/SKILL.md"
 source_path: "skills/choreograph/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "3e59090b754b2782e4a12d1f592f972b631d2c7718934e9b5ae27bb3a0276072"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "7090eec6c3fa52c1675a39fc8234d516dc14afac5ae907c2e7b30aa340917d5d"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -21,7 +21,7 @@ If the user runs this skill on its own, with no request attached, reply only wit
 
 Otherwise, start on the request.
 
-This skill handles the relationships *between* animations: order, overlap, timing and stillness. A single animation's easing, duration and origin belong to `animate`. Whether something should animate at all is `find-animation-opportunities` or `remove-animations`. Once two or more things move in response to the same event, the decisions here apply.
+This skill handles the relationships *between* animations: order, overlap, timing and stillness. A single animation's easing, duration and origin belong to `emil-design-eng`. Whether something across the app should animate at all is `/improve-animations find` or `remove`. Once two or more things move in response to the same event, the decisions here apply.
 
 ## Operating Posture
 

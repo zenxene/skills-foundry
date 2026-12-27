@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md"
 source_path: "digital-twin/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "e3572b2fdfcc0fa4e99ea0011f31acaf52b6b54e7a5419c22ade252a913d12af"
+collected_at: "2026-12-27T07:13:59.834Z"
+raw_sha256: "c4d905b7184a746c164c6172e6dc8cbe4951825add9e197f0b6055e815b0e8b0"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","medium:external-request","medium:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -111,7 +111,7 @@ RECEIPT_PATH=$(printf '%s\n' "$OUT" | sed -n 's/^RECEIPT_PATH: //p')
 ~/.claude/skills/gstack/bin/gstack-e2e-receipt summarize "$RECEIPT_PATH" --head HEAD
 ```
 
-To opt into `/gstack-ship` verification, commit `.gstack/e2e.json`: `{"schema_version":1,"enforce":"advisory","suites":{"e2e-twins":{"argv":[...],"required_twins":[...]}}}` (or `enforce: "fail-closed"` with `.gstack/pregate.json` `ship_lanes_from`). Track `contract_parity` separately from `live_smoke`; `self-reported` imports never pass. Optional offline check: `~/.claude/skills/gstack/bin/gstack-e2e-receipt demo`.
+To have `/gstack-ship` run it, name the command among the tests in the project's instructions (`CLAUDE.md` or `AGENTS.md`). Track `contract_parity` separately from `live_smoke`; `self-reported` imports never pass. Optional offline check: `~/.claude/skills/gstack/bin/gstack-e2e-receipt demo`.
 
 ---
 

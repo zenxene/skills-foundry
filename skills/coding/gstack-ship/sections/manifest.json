@@ -1,0 +1,14 @@
+{
+  "$schema": "https://gstack.dev/schemas/section-manifest.json",
+  "skill": "ship",
+  "version": 1,
+  "note": "PASSIVE registry (v2 plan T9 / CM2). Fields are IDs, file paths, human titles, and human-readable trigger text ONLY. The skeleton's decision-tree prose decides WHEN to read a section.",
+  "sections": [
+    {
+      "id": "apple-release",
+      "file": "apple-release.md",
+      "title": "Apple App Store / TestFlight release",
+      "trigger": "releasing an Apple app to the App Store or TestFlight"
+    }
+  ]
+}
