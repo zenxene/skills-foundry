@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md"
 source_path: "open-gstack-browser/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "702477536573cfdb41ed08372cdde96165532ca7ef3d954699f24ee3aec09f46"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "3620ce8a1e6a07a0ead6b159fe7fa0e00a28cfcec3547dc34727fd54d3f24946"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -64,7 +64,7 @@ anti-bot stealth, and custom branding. You see every action in real time.
 ```bash
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 B="$HOME/.claude/skills/gstack/browse/dist/browse"
-[ ! -x "$B" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
+[ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
 if [ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure"; then
   echo "READY: $B"
 else
@@ -206,7 +206,7 @@ Also find the extension path so you can help the user if they need to load it ma
 _EXT_PATH=""
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 [ -f "$HOME/.claude/skills/gstack/extension/manifest.json" ] && _EXT_PATH="$HOME/.claude/skills/gstack/extension"
-[ -z "$_EXT_PATH" ] && [ -n "$_ROOT" ] && [ -f "$_ROOT/.claude/skills/gstack/extension/manifest.json" ] && _EXT_PATH="$_ROOT/.claude/skills/gstack/extension"
+[ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -f "$_ROOT/.claude/skills/gstack/extension/manifest.json" ] && _EXT_PATH="$_ROOT/.claude/skills/gstack/extension"
 echo "EXTENSION_PATH: ${_EXT_PATH:-NOT FOUND}"
 ```
 

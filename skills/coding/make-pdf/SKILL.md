@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md"
 source_path: "make-pdf/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "a2b6fe445e187c6323372031992f34eda4878cf6144fac692f244249523cbfbb"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "140919faf0f10a4076839f529ed2b0ecec6ab7df15062c129eacf4d1d65f963d"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -52,7 +52,7 @@ _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 P=""
 [ -n "$MAKE_PDF_BIN" ] && [ -x "$MAKE_PDF_BIN" ] && P="$MAKE_PDF_BIN"
 [ -z "$P" ] && P="$HOME/.claude/skills/gstack/make-pdf/dist/pdf"
-[ ! -x "$P" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf" ] && P="$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf"
+[ ! -x "$P" ] && [ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf" ] && P="$_ROOT/.claude/skills/gstack/make-pdf/dist/pdf"
 _pt() { if command -v gtimeout >/dev/null 2>&1; then gtimeout 10 "$@"; elif command -v timeout >/dev/null 2>&1; then timeout 10 "$@"; elif command -v perl >/dev/null 2>&1; then perl -e 'no warnings "exec";alarm(shift);exec(@ARGV);print STDERR "$!\n";exit($!{ENOENT}?127:126)' 10 "$@"; else "$@"; fi; }
 _RC=0; _ERR=""; _D=""; _F="run './setup' in the gstack repo to build the standalone binary"
 if [ ! -x "$P" ] || [ -d "$P" ]; then _RC=missing

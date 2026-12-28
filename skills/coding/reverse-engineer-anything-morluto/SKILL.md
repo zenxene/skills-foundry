@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
 source_path: ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "0f6d7d328546197a0eb6417561b8c4e3db847e353800ad15d0810b070a8e9009"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "b8b7ab673080e250de60faa9991b75d78454f00e54237fd7db242b81bd287e6f"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -293,8 +293,8 @@ explicit path or endpoint and do not need it.
     [Maven and Gradle guide](https://github.com/morluto/rea/blob/main/docs/maven-gradle-metadata.md).
   - PE tables and PE or ELF exports. `inspect_pe_certificates`, `inspect_pe_imports`, `inspect_pe_load_config`, `inspect_pe_resources`, `inspect_native_exports`.
     [certificates](https://github.com/morluto/rea/blob/main/docs/pe-certificates.md), [imports](https://github.com/morluto/rea/blob/main/docs/pe-imports.md), [load configuration](https://github.com/morluto/rea/blob/main/docs/pe-load-config.md).
-  - MFC classes and the code that saves their files. `inspect_mfc_classes`.
-    [MFC guide](https://github.com/morluto/rea/blob/main/docs/guides/native/mfc-classes.md).
+  - C++ classes and vftables in PE and ELF files, and MFC file formats. `inspect_cpp_classes`.
+    [C++ class guide](https://github.com/morluto/rea/blob/main/docs/guides/native/cpp-classes.md).
   - Windows shortcuts. `inspect_windows_shortcut`.
     [shortcut guide](https://github.com/morluto/rea/blob/main/docs/guides/native/windows-shortcut.md).
   - ELF, PE or Mach-O hardening. `inspect_binary_hardening`. Use

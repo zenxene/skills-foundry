@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md"
 source_path: "pair-agent/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "ae7f77bd7e717e428e7f2b715169bb5727a679df26395c638f6fd6adad70be1a"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "73a4e1fd35eff039c86fb876d6badbfbab6c03569235145a52b3e8cf5a5ce515"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -77,7 +77,7 @@ The skill will tell you if one is needed and how to set it up.
 ```bash
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 B="$HOME/.claude/skills/gstack/browse/dist/browse"
-[ ! -x "$B" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
+[ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
 if [ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure"; then
   echo "READY: $B"
 else

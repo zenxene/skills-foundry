@@ -2,8 +2,8 @@
   "fullName": "garrytan/gstack",
   "htmlUrl": "https://github.com/garrytan/gstack",
   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-  "stars": 145965,
-  "forks": 21547,
+  "stars": 146119,
+  "forks": 21561,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -11,7 +11,7 @@
     "code-review",
     "codex"
   ],
-  "score": 91,
+  "score": 90.9,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -22,7 +22,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-27T07:13:59.834Z",
+  "lastCollectedAt": "2026-12-28T08:06:15.681Z",
   "skills": [
     {
       "path": "SKILL.md",
@@ -67,13 +67,13 @@
           {
             "path": "bin/gstack-skill-start",
             "relPath": "bin/gstack-skill-start",
-            "rawPath": "files/bin/gstack-skill-start.3510f45a6f8d",
-            "sha256": "3510f45a6f8d169ab394a3d2f752b2cf9429b0d9348c325ecd4314b4df56418d",
-            "bytes": 61090,
+            "rawPath": "files/bin/gstack-skill-start.b35f4c7a753b",
+            "sha256": "b35f4c7a753bf7a9c9c78f6d9167b7b20827bb1945e8eeee213d2758d9694031",
+            "bytes": 61133,
             "executable": true,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/bin/gstack-skill-start",
-            "previousSha256": "644b000e2362b71325944a31d107bfb5046b0eba8d34e06079dc2cb7b5b326e4"
+            "previousSha256": "3510f45a6f8d169ab394a3d2f752b2cf9429b0d9348c325ecd4314b4df56418d"
           },
           {
             "path": "bin/gstack-telemetry-log",
@@ -1162,7 +1162,7 @@
           {
             "relPath": "bin/",
             "reason": "over-bundle-cap",
-            "count": 223,
+            "count": 226,
             "examples": [
               "bin/dev-setup",
               "bin/dev-teardown",
@@ -1170,10 +1170,19 @@
             ]
           },
           {
+            "relPath": "bin/",
+            "reason": "symlink",
+            "count": 1,
+            "examples": [
+              "bin/gstack-redact-prepush"
+            ]
+          },
+          {
             "relPath": "lib/",
             "reason": "credential-named-file",
-            "count": 2,
+            "count": 3,
             "examples": [
+              "lib/memory-page-secrets.ts",
               "lib/pregate/checks/secrets.ts",
               "lib/ship-push-secrets.ts"
             ]
@@ -1181,7 +1190,7 @@
           {
             "relPath": "lib/",
             "reason": "over-bundle-cap",
-            "count": 575,
+            "count": 576,
             "examples": [
               "lib/ablation-audit-blind.ts",
               "lib/ablation-audit-bounds.ts",
@@ -1295,22 +1304,24 @@
     },
     {
       "path": "benchmark-models/SKILL.md",
-      "rawPath": "files/benchmark-models/SKILL.acf272489043.md",
-      "sha256": "acf2724890434b004a237c715eb7114ea3043e0cba09688c3b3058778325f702",
-      "bytes": 10857,
-      "fetchedAt": "2026-12-24T07:26:26.365Z",
+      "rawPath": "files/benchmark-models/SKILL.291a69b3de7f.md",
+      "sha256": "291a69b3de7fad1b8b970bad8ac4d91910189ae171187af58bb88293b21df636",
+      "bytes": 10880,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md",
+      "previousSha256": "acf2724890434b004a237c715eb7114ea3043e0cba09688c3b3058778325f702",
       "bundle": {
         "files": [
           {
             "path": "benchmark-models/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/benchmark-models/SKILL.md.tmpl",
-            "sha256": "f7b648857777cc3d6c133f92e69a87e5f43e5eaec5db0000b6028320ed5e1165",
-            "bytes": 7631,
+            "rawPath": "files/benchmark-models/SKILL.md.0627c9dea776.tmpl",
+            "sha256": "0627c9dea776c38cbf0910f4550e019c2e6ee817c47bbcb91429e7cc0ffc95c9",
+            "bytes": 7643,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md.tmpl"
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md.tmpl",
+            "previousSha256": "f7b648857777cc3d6c133f92e69a87e5f43e5eaec5db0000b6028320ed5e1165"
           }
         ],
         "skipped": []
@@ -1318,11 +1329,12 @@
     },
     {
       "path": "benchmark/SKILL.md",
-      "rawPath": "files/benchmark/SKILL.7def0a0115c3.md",
-      "sha256": "7def0a0115c323106d39b90556f909068226ac7f3d02fc062cbaeb3553a045fe",
-      "bytes": 26553,
-      "fetchedAt": "2026-12-24T07:26:26.365Z",
+      "rawPath": "files/benchmark/SKILL.1017c8e1e7b3.md",
+      "sha256": "1017c8e1e7b38f9f44248cefc93a7d632d5b706da6844c609d60bb99625dd5e6",
+      "bytes": 26648,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md",
+      "previousSha256": "7def0a0115c323106d39b90556f909068226ac7f3d02fc062cbaeb3553a045fe",
       "bundle": {
         "files": [
           {
@@ -1371,23 +1383,24 @@
     },
     {
       "path": "browse/SKILL.md",
-      "rawPath": "files/browse/SKILL.ae2adb76c5ae.md",
-      "sha256": "ae2adb76c5ae6b27580ffec7098627078521377c34f94620a423747883cf4354",
-      "bytes": 30542,
-      "fetchedAt": "2026-12-25T07:40:02.666Z",
+      "rawPath": "files/browse/SKILL.c703d2a05db5.md",
+      "sha256": "c703d2a05db59af3935c3bfa04f96e36f7be25cfbd8a99673a0fced0d647ac80",
+      "bytes": 30637,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/SKILL.md",
+      "previousSha256": "ae2adb76c5ae6b27580ffec7098627078521377c34f94620a423747883cf4354",
       "bundle": {
         "files": [
           {
             "path": "browse/bin/find-browse",
             "relPath": "bin/find-browse",
-            "rawPath": "files/browse/bin/find-browse.66381b96b218",
-            "sha256": "66381b96b218f2a3eb2ddd449a76d52f5ce2f14409ea9890a33b18c7383ebe51",
-            "bytes": 674,
+            "rawPath": "files/browse/bin/find-browse.da02c0d374fc",
+            "sha256": "da02c0d374fca68c83cd2be099378ccc33a1887631406fe4b077441f1b2ea964",
+            "bytes": 941,
             "executable": true,
-            "fetchedAt": "2026-12-24T07:26:26.365Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/bin/find-browse",
-            "previousSha256": "b8384a68c84ff7cce502bf1c1fcf8f9e0aa88565010f67747dfc277215e757d2"
+            "previousSha256": "66381b96b218f2a3eb2ddd449a76d52f5ce2f14409ea9890a33b18c7383ebe51"
           },
           {
             "path": "browse/bin/remote-slug",
@@ -1433,13 +1446,13 @@
           {
             "path": "browse/sections/command-list.md",
             "relPath": "sections/command-list.md",
-            "rawPath": "files/browse/sections/command-list.7b6316be7d58.md",
-            "sha256": "7b6316be7d5844190abb8f342f752f6cfea667a2ffc0c8a7f2266859d54b851e",
-            "bytes": 18674,
+            "rawPath": "files/browse/sections/command-list.99996af2f9cd.md",
+            "sha256": "99996af2f9cd32876a97c281eaedb9262b074c21fb4e9ed49c37b208304b0aeb",
+            "bytes": 18861,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/sections/command-list.md",
-            "previousSha256": "6f3cb1ed8bbdb9aa93efa9a036777ffb8e0a77eb67b9805cfd3149ffe791fe61"
+            "previousSha256": "7b6316be7d5844190abb8f342f752f6cfea667a2ffc0c8a7f2266859d54b851e"
           },
           {
             "path": "browse/sections/command-list.md.tmpl",
@@ -1525,43 +1538,56 @@
           {
             "path": "browse/src/browser-manager.ts",
             "relPath": "src/browser-manager.ts",
-            "rawPath": "files/browse/src/browser-manager.604ba754466e.ts",
-            "sha256": "604ba754466eb425bcacdd221634ad64236df0578b0c7feabbc38f34f83ec559",
-            "bytes": 123362,
+            "rawPath": "files/browse/src/browser-manager.913bc8cfb4f7.ts",
+            "sha256": "913bc8cfb4f79902f6bf0ba3a90da91d55cb7d9f4370799305c6c120ca9d7b95",
+            "bytes": 122986,
             "executable": false,
-            "fetchedAt": "2026-12-26T07:16:02.541Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-manager.ts",
-            "previousSha256": "661263429d2df2a4e62549daa617d4aa99180ec858539d978c61a5e7d52c7095"
+            "previousSha256": "604ba754466eb425bcacdd221634ad64236df0578b0c7feabbc38f34f83ec559"
           },
           {
             "path": "browse/src/browser-skill-commands.ts",
             "relPath": "src/browser-skill-commands.ts",
-            "rawPath": "files/browse/src/browser-skill-commands.ts",
-            "sha256": "1d03b669e8e65b30d45202ac4cda9e1fe389044b08443cd2e2187ff831677a71",
-            "bytes": 17295,
+            "rawPath": "files/browse/src/browser-skill-commands.9929740fd470.ts",
+            "sha256": "9929740fd4706d7fd3f81f12754da353a084fb31504b4c103f57ed829490ad5a",
+            "bytes": 21692,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skill-commands.ts"
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skill-commands.ts",
+            "previousSha256": "1d03b669e8e65b30d45202ac4cda9e1fe389044b08443cd2e2187ff831677a71"
+          },
+          {
+            "path": "browse/src/browser-skill-grants.ts",
+            "relPath": "src/browser-skill-grants.ts",
+            "rawPath": "files/browse/src/browser-skill-grants.ts",
+            "sha256": "99cd978a856496ddfb14d7226186ff429543abf54b0af6e028eb1e543ed20e9b",
+            "bytes": 4280,
+            "executable": false,
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skill-grants.ts"
           },
           {
             "path": "browse/src/browser-skill-write.ts",
             "relPath": "src/browser-skill-write.ts",
-            "rawPath": "files/browse/src/browser-skill-write.ts",
-            "sha256": "5763a7e685779b72406810d87b7ab096e1e0ed8195d28b68202953508a3d0c5b",
-            "bytes": 8697,
+            "rawPath": "files/browse/src/browser-skill-write.83740eb83ebd.ts",
+            "sha256": "83740eb83ebdf922c06b0a7996db38da113da471ecf7922a05df22c84910668d",
+            "bytes": 9428,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skill-write.ts"
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skill-write.ts",
+            "previousSha256": "5763a7e685779b72406810d87b7ab096e1e0ed8195d28b68202953508a3d0c5b"
           },
           {
             "path": "browse/src/browser-skills.ts",
             "relPath": "src/browser-skills.ts",
-            "rawPath": "files/browse/src/browser-skills.ts",
-            "sha256": "98c6d7c72bc274cdce7a65353146a5f9efeb1efef7ae28744cf6881e49e5bfa6",
-            "bytes": 15110,
+            "rawPath": "files/browse/src/browser-skills.21de724c721a.ts",
+            "sha256": "21de724c721adf99ccc49e9f8b56a1b844c6a2aa3db20f0dfc68942ea8b2d00b",
+            "bytes": 16573,
             "executable": false,
-            "fetchedAt": "2026-12-12T12:21:51.408Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skills.ts"
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/browser-skills.ts",
+            "previousSha256": "98c6d7c72bc274cdce7a65353146a5f9efeb1efef7ae28744cf6881e49e5bfa6"
           },
           {
             "path": "browse/src/buffers.ts",
@@ -1634,6 +1660,16 @@
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/cdp-inspector.ts"
           },
           {
+            "path": "browse/src/checked-redirects.ts",
+            "relPath": "src/checked-redirects.ts",
+            "rawPath": "files/browse/src/checked-redirects.ts",
+            "sha256": "993b592ae699bfae109bb899f6c24b07f4756dd77866d7d8a517830e4a117726",
+            "bytes": 8264,
+            "executable": false,
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/checked-redirects.ts"
+          },
+          {
             "path": "browse/src/chromium-profiles.ts",
             "relPath": "src/chromium-profiles.ts",
             "rawPath": "files/browse/src/chromium-profiles.df93138b93bd.ts",
@@ -1698,13 +1734,13 @@
           {
             "path": "browse/src/commands.ts",
             "relPath": "src/commands.ts",
-            "rawPath": "files/browse/src/commands.4958f6a8323d.ts",
-            "sha256": "4958f6a8323dbd33fd2533632dbbe8c8466f04bc63f4d5206ea6058b7bf14680",
-            "bytes": 32724,
+            "rawPath": "files/browse/src/commands.d80d9710a29a.ts",
+            "sha256": "d80d9710a29ab9833424f7e62463d84aa695dbc52527bc5cec5d0ff64da8b2b8",
+            "bytes": 32865,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/commands.ts",
-            "previousSha256": "97443638cdfe88d93b3a74e6ddd9eaa1ecf25f032f7bf83a9e05156064391224"
+            "previousSha256": "4958f6a8323dbd33fd2533632dbbe8c8466f04bc63f4d5206ea6058b7bf14680"
           },
           {
             "path": "browse/src/config.ts",
@@ -1894,13 +1930,13 @@
           {
             "path": "browse/src/find-browse.ts",
             "relPath": "src/find-browse.ts",
-            "rawPath": "files/browse/src/find-browse.696df81441ad.ts",
-            "sha256": "696df81441adf5f200dfffcd2cc5cd49833c4369e2dc7229c6c53b5ad3bb2a65",
-            "bytes": 4265,
+            "rawPath": "files/browse/src/find-browse.c1fded24ee90.ts",
+            "sha256": "c1fded24ee90f54becb7a0f35318ff9d7592b2e13c69a8c866a34442475e4e08",
+            "bytes": 4897,
             "executable": false,
-            "fetchedAt": "2026-12-24T07:26:26.365Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/find-browse.ts",
-            "previousSha256": "5e0945fb51ea9afbcf8ff7dffecb6a9d9909aa5ff9b746dd7c66a360c7e27a02"
+            "previousSha256": "696df81441adf5f200dfffcd2cc5cd49833c4369e2dc7229c6c53b5ad3bb2a65"
           },
           {
             "path": "browse/src/media-extract.ts",
@@ -2312,13 +2348,13 @@
           {
             "path": "browse/src/terminal-agent.ts",
             "relPath": "src/terminal-agent.ts",
-            "rawPath": "files/browse/src/terminal-agent.2145292ed909.ts",
-            "sha256": "2145292ed9090e0a2ff2d169f772719acec5d7e68b22c63f6f4177fe69590c10",
-            "bytes": 55761,
+            "rawPath": "files/browse/src/terminal-agent.97dbb18532e8.ts",
+            "sha256": "97dbb18532e8ec2ed7718090174f231270897d8d78add8f77081097cdf43c590",
+            "bytes": 55795,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/terminal-agent.ts",
-            "previousSha256": "18ffa21f74c0f9f74998dfbfe17acddd5ae0fc6adcf9dc1a0088ea941714908b"
+            "previousSha256": "2145292ed9090e0a2ff2d169f772719acec5d7e68b22c63f6f4177fe69590c10"
           },
           {
             "path": "browse/src/terminal-pty-lifecycle.ts",
@@ -2379,37 +2415,17 @@
             "executable": false,
             "fetchedAt": "2026-12-27T07:13:59.834Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/welcome.html"
-          },
-          {
-            "path": "browse/src/write-commands.ts",
-            "relPath": "src/write-commands.ts",
-            "rawPath": "files/browse/src/write-commands.ts",
-            "sha256": "7c0312e03f12db73723abb88d48e422f9cc3dd0ad710edde5b1a025a69f6f834",
-            "bytes": 66093,
-            "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/write-commands.ts"
-          },
-          {
-            "path": "browse/src/xprotect-heal.ts",
-            "relPath": "src/xprotect-heal.ts",
-            "rawPath": "files/browse/src/xprotect-heal.ts",
-            "sha256": "4e48e2edb9e87f872b37e97ca87dc1498084f5d060f5362ae6c604bb28548a05",
-            "bytes": 17727,
-            "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/browse/src/xprotect-heal.ts"
           }
         ],
         "skipped": [
           {
             "relPath": "src/",
             "reason": "over-bundle-cap",
-            "count": 12,
+            "count": 14,
             "examples": [
-              "src/xvfb.ts",
-              "src/routes/activity.ts",
-              "src/routes/commands.ts"
+              "src/write-commands.ts",
+              "src/xprotect-heal.ts",
+              "src/xvfb.ts"
             ]
           },
           {
@@ -2423,7 +2439,7 @@
           {
             "relPath": "test/",
             "reason": "over-bundle-cap",
-            "count": 231,
+            "count": 233,
             "examples": [
               "test/activity.test.ts",
               "test/address-guard.test.ts",
@@ -2435,23 +2451,24 @@
     },
     {
       "path": "build-check/SKILL.md",
-      "rawPath": "files/build-check/SKILL.bf63fdc848f8.md",
-      "sha256": "bf63fdc848f8dd8ec0c39bf5e0e5e1be5c8b18fbc8e72693e1fcd5a380e5b1bc",
-      "bytes": 7929,
-      "fetchedAt": "2026-12-24T07:26:26.365Z",
+      "rawPath": "files/build-check/SKILL.e892b2d69c9f.md",
+      "sha256": "e892b2d69c9fc07c8bb9aa084ee10d7667820686e6ea327b240c089260482227",
+      "bytes": 8148,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md",
+      "previousSha256": "bf63fdc848f8dd8ec0c39bf5e0e5e1be5c8b18fbc8e72693e1fcd5a380e5b1bc",
       "bundle": {
         "files": [
           {
             "path": "build-check/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/build-check/SKILL.md.8453a24e4bbe.tmpl",
-            "sha256": "8453a24e4bbe764dc30ca4657c5e2460430c34a5b9ea072f5cf9f31a3d845c0b",
-            "bytes": 5167,
+            "rawPath": "files/build-check/SKILL.md.f50111d01b36.tmpl",
+            "sha256": "f50111d01b3637aa104ba44222298c6955f63a20f175d54bf055ee8978d4cac1",
+            "bytes": 5386,
             "executable": false,
-            "fetchedAt": "2026-12-18T06:34:53.193Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md.tmpl",
-            "previousSha256": "9292e31cb4cfedb8fc9c28ac6022e3d3ca3202163400a8cd83adc1670b4b91d1"
+            "previousSha256": "8453a24e4bbe764dc30ca4657c5e2460430c34a5b9ea072f5cf9f31a3d845c0b"
           }
         ],
         "skipped": []
@@ -2459,12 +2476,12 @@
     },
     {
       "path": "canary/SKILL.md",
-      "rawPath": "files/canary/SKILL.714b50ff2f7d.md",
-      "sha256": "714b50ff2f7d7b00ebc4aa5c311334f2c4109949f172b5d1277d380a7004d36b",
-      "bytes": 26498,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/canary/SKILL.cadc3b536dd9.md",
+      "sha256": "cadc3b536dd95a64891b654e1b1b86adfd261d316bd0f60c599f495aaaf6ad88",
+      "bytes": 26593,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/canary/SKILL.md",
-      "previousSha256": "d7cb897f2125b832d2242138106ac0ac397ca890858e6b44b8184e374a98a3a7",
+      "previousSha256": "714b50ff2f7d7b00ebc4aa5c311334f2c4109949f172b5d1277d380a7004d36b",
       "bundle": {
         "files": [
           {
@@ -2500,7 +2517,6 @@
       "bytes": 6383,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md",
-      "previousSha256": "5d950925c433d3dfbe39ba80cca19d0870cdaa4d2329e54f473c53aca4792090",
       "bundle": {
         "files": [
           {
@@ -2591,7 +2607,6 @@
       "bytes": 7742,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ci-audit/SKILL.md",
-      "previousSha256": "476e379422c85a6e36c60d504d1ed2aac8469ab05862a474368083af9700b7c4",
       "bundle": {
         "files": [
           {
@@ -2638,7 +2653,6 @@
       "bytes": 30176,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/codex/SKILL.md",
-      "previousSha256": "af250753fce825aae0d09af9838a25bed068e8a64fce204a8ddb699b3f360807",
       "bundle": {
         "files": [
           {
@@ -2844,11 +2858,12 @@
     },
     {
       "path": "design-consultation/SKILL.md",
-      "rawPath": "files/design-consultation/SKILL.97787d927e1b.md",
-      "sha256": "97787d927e1b5a24a8bf49b7ab8e87245600e6a5c13396cede61a77153ccf377",
-      "bytes": 36165,
-      "fetchedAt": "2026-12-24T07:26:26.365Z",
+      "rawPath": "files/design-consultation/SKILL.e4d19b7f5f95.md",
+      "sha256": "e4d19b7f5f95fd156530b9e6f6a3d5b9328f47d8a476ab04ce8fe425e4a923f5",
+      "bytes": 36285,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-consultation/SKILL.md",
+      "previousSha256": "97787d927e1b5a24a8bf49b7ab8e87245600e6a5c13396cede61a77153ccf377",
       "bundle": {
         "files": [
           {
@@ -2916,7 +2931,6 @@
       "bytes": 4011,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-html/SKILL.md",
-      "previousSha256": "403b096bcacf3319ba97119d06c91afa03a96d70dbd05a4fb65b3abc1f1e4c99",
       "bundle": {
         "files": [
           {
@@ -2941,7 +2955,6 @@
       "bytes": 14596,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-motion/SKILL.md",
-      "previousSha256": "62d46ff8452c3bf81c175fade7247cef9ea1cdde55ddef28d41ec5a5bed609b3",
       "bundle": {
         "files": [
           {
@@ -3064,12 +3077,12 @@
     },
     {
       "path": "design-shotgun/SKILL.md",
-      "rawPath": "files/design-shotgun/SKILL.4c8ed6f4f94f.md",
-      "sha256": "4c8ed6f4f94fb1d01bca40430ca63ec51ca82b25d3aba1d769d99740d87b1af2",
-      "bytes": 33073,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/design-shotgun/SKILL.69f3f5374548.md",
+      "sha256": "69f3f5374548d889f1fe7d2ac13cf990757b9567a6f36fd88f6080b65bee17eb",
+      "bytes": 33098,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/design-shotgun/SKILL.md",
-      "previousSha256": "fb7a9378dffcb753550ec333b37066f611f7d98f7dea887042f349c09924f8ee",
+      "previousSha256": "4c8ed6f4f94fb1d01bca40430ca63ec51ca82b25d3aba1d769d99740d87b1af2",
       "bundle": {
         "files": [
           {
@@ -3207,12 +3220,12 @@
     },
     {
       "path": "devex-review/SKILL.md",
-      "rawPath": "files/devex-review/SKILL.761a0c9ab2d2.md",
-      "sha256": "761a0c9ab2d26199e31b7f2f70c166686d4ed085e3734c8a9eb4348aadd0c65b",
-      "bytes": 53416,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/devex-review/SKILL.766b55c89a51.md",
+      "sha256": "766b55c89a51b00e790ce5f0fb6be678d697209d5a6fb4c3e78577105a493aef",
+      "bytes": 53511,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md",
-      "previousSha256": "575b3504f63c61b927f5a321743064ae567dcc2a3b299eb1f863b6289f377587",
+      "previousSha256": "761a0c9ab2d26199e31b7f2f70c166686d4ed085e3734c8a9eb4348aadd0c65b",
       "bundle": {
         "files": [
           {
@@ -3271,7 +3284,6 @@
       "bytes": 8974,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/digital-twin/SKILL.md",
-      "previousSha256": "e3572b2fdfcc0fa4e99ea0011f31acaf52b6b54e7a5419c22ade252a913d12af",
       "bundle": {
         "files": [
           {
@@ -3316,7 +3328,6 @@
       "bytes": 18458,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md",
-      "previousSha256": "b35c4781c578efe6af7665a4cbd37576fff798c94af791a8b012209d5d551bcd",
       "bundle": {
         "files": [
           {
@@ -3351,7 +3362,6 @@
       "bytes": 12097,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/document-release/SKILL.md",
-      "previousSha256": "119ec0864a28c494c2488f863f6e1c7ac9ce639169d1e6ca5c93ed6295c4ffe5",
       "bundle": {
         "files": [
           {
@@ -3441,7 +3451,6 @@
       "bytes": 25700,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/eval-plan/SKILL.md",
-      "previousSha256": "60d29f1133837607359226e33a44f1d977ba008640d606bb738583918e5d76d5",
       "bundle": {
         "files": [
           {
@@ -3518,11 +3527,12 @@
     },
     {
       "path": "gstack-upgrade/SKILL.md",
-      "rawPath": "files/gstack-upgrade/SKILL.c5448de0789a.md",
-      "sha256": "c5448de0789a8a69a31035b546dcdfc2d0aebd77d39dc7adcf59f6a62772fe4b",
-      "bytes": 24015,
-      "fetchedAt": "2026-12-25T07:40:02.666Z",
+      "rawPath": "files/gstack-upgrade/SKILL.792bf6f192f3.md",
+      "sha256": "792bf6f192f373ccfe322fb973916f82741ac1303e6163138ff9d5a7b1308e57",
+      "bytes": 24033,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/gstack-upgrade/SKILL.md",
+      "previousSha256": "c5448de0789a8a69a31035b546dcdfc2d0aebd77d39dc7adcf59f6a62772fe4b",
       "bundle": {
         "files": [
           {
@@ -3710,13 +3720,13 @@
           {
             "path": "gstack-upgrade/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/gstack-upgrade/SKILL.md.ad92dd4d5af7.tmpl",
-            "sha256": "ad92dd4d5af7327ffda62f75549b3a5563f7627d2baca6d440ee664bf1d37445",
-            "bytes": 24153,
+            "rawPath": "files/gstack-upgrade/SKILL.md.a85a25533ea5.tmpl",
+            "sha256": "a85a25533ea526b1b04fae6086fb9676878859aa202e2e6acb7d328e0c59f598",
+            "bytes": 24171,
             "executable": false,
-            "fetchedAt": "2026-12-25T07:40:02.666Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/gstack-upgrade/SKILL.md.tmpl",
-            "previousSha256": "d96c4134e4e54e3da2215f92bfd1ba94a9bf718236588b1c3685e90bb3e46879"
+            "previousSha256": "ad92dd4d5af7327ffda62f75549b3a5563f7627d2baca6d440ee664bf1d37445"
           }
         ],
         "skipped": []
@@ -4381,19 +4391,18 @@
       "bytes": 25158,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/land-and-deploy/SKILL.md",
-      "previousSha256": "450dc517db55550bc478723c9174d064be59fb7345233f981093b7985d4a842f",
       "bundle": {
         "files": [
           {
             "path": "land-and-deploy/sections/canary.md",
             "relPath": "sections/canary.md",
-            "rawPath": "files/land-and-deploy/sections/canary.e539a6d149bb.md",
-            "sha256": "e539a6d149bb73613e881f0038c9e089d6127441fff1418f1e666e296734b3bd",
-            "bytes": 21768,
+            "rawPath": "files/land-and-deploy/sections/canary.8492ccd3140f.md",
+            "sha256": "8492ccd3140f3de8a7b01b106dceddebac5d6dce06a9efaaa4396d1c5e19d071",
+            "bytes": 21936,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/land-and-deploy/sections/canary.md",
-            "previousSha256": "a1a7b932de5003090d41cc75658b05bb485caa5453c82d148e8b1fb1469f944f"
+            "previousSha256": "e539a6d149bb73613e881f0038c9e089d6127441fff1418f1e666e296734b3bd"
           },
           {
             "path": "land-and-deploy/sections/canary.md.tmpl",
@@ -4611,12 +4620,12 @@
     },
     {
       "path": "make-pdf/SKILL.md",
-      "rawPath": "files/make-pdf/SKILL.a2b6fe445e18.md",
-      "sha256": "a2b6fe445e187c6323372031992f34eda4878cf6144fac692f244249523cbfbb",
-      "bytes": 14937,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/make-pdf/SKILL.140919faf0f1.md",
+      "sha256": "140919faf0f10a4076839f529ed2b0ecec6ab7df15062c129eacf4d1d65f963d",
+      "bytes": 14979,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/make-pdf/SKILL.md",
-      "previousSha256": "e7bb59c55b6f34742621b0cc04c0f28a7810533a00b4cb17759d7205d167f553",
+      "previousSha256": "a2b6fe445e187c6323372031992f34eda4878cf6144fac692f244249523cbfbb",
       "bundle": {
         "files": [
           {
@@ -5345,12 +5354,13 @@
           {
             "path": "office-hours/sections/landscape.md",
             "relPath": "sections/landscape.md",
-            "rawPath": "files/office-hours/sections/landscape.md",
-            "sha256": "69e96281230b66c123de50d4a025b77457713d7bdd1592b5a0a15612dafb71c9",
+            "rawPath": "files/office-hours/sections/landscape.90044ae5c7ec.md",
+            "sha256": "90044ae5c7ec7c71c24caab8e3cbca85991bdf538a408d21a4ee87b2e381dd16",
             "bytes": 6036,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/sections/landscape.md"
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/sections/landscape.md",
+            "previousSha256": "69e96281230b66c123de50d4a025b77457713d7bdd1592b5a0a15612dafb71c9"
           },
           {
             "path": "office-hours/sections/landscape.md.tmpl",
@@ -5510,12 +5520,13 @@
           {
             "path": "office-hours/sections/third-party-actions.md",
             "relPath": "sections/third-party-actions.md",
-            "rawPath": "files/office-hours/sections/third-party-actions.md",
-            "sha256": "978332326eaa4df385515e268d9f1f7ef978625a141bde1559090938d62d5cc0",
-            "bytes": 6218,
+            "rawPath": "files/office-hours/sections/third-party-actions.cea6cd955224.md",
+            "sha256": "cea6cd9552243bab660b69b7e74e44e1ccb4622f697f8dc4b3a8d082865e1f99",
+            "bytes": 6291,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/sections/third-party-actions.md"
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
+            "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/sections/third-party-actions.md",
+            "previousSha256": "978332326eaa4df385515e268d9f1f7ef978625a141bde1559090938d62d5cc0"
           },
           {
             "path": "office-hours/sections/third-party-actions.md.tmpl",
@@ -5530,13 +5541,13 @@
           {
             "path": "office-hours/sections/visual-design.md",
             "relPath": "sections/visual-design.md",
-            "rawPath": "files/office-hours/sections/visual-design.16429c81518b.md",
-            "sha256": "16429c81518b82e13b08e07bb19cd0a36394acf34b06c1e293b80e84db4b6a03",
-            "bytes": 19611,
+            "rawPath": "files/office-hours/sections/visual-design.f828acee5522.md",
+            "sha256": "f828acee5522f1ad11886a029ba67ff17b591573c723275d89e1f2df52f5d5d0",
+            "bytes": 19636,
             "executable": false,
-            "fetchedAt": "2026-12-24T07:26:26.365Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/office-hours/sections/visual-design.md",
-            "previousSha256": "98b2569d0a69b592b8b5b4d08c8d52fb233709e5076edb23ed0b0f89b8cd374e"
+            "previousSha256": "16429c81518b82e13b08e07bb19cd0a36394acf34b06c1e293b80e84db4b6a03"
           },
           {
             "path": "office-hours/sections/visual-design.md.tmpl",
@@ -5564,24 +5575,24 @@
     },
     {
       "path": "open-gstack-browser/SKILL.md",
-      "rawPath": "files/open-gstack-browser/SKILL.702477536573.md",
-      "sha256": "702477536573cfdb41ed08372cdde96165532ca7ef3d954699f24ee3aec09f46",
-      "bytes": 13208,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/open-gstack-browser/SKILL.3620ce8a1e6a.md",
+      "sha256": "3620ce8a1e6a07a0ead6b159fe7fa0e00a28cfcec3547dc34727fd54d3f24946",
+      "bytes": 13252,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md",
-      "previousSha256": "19ebfad9e59a70bfe764c48328beb30cde982415f0d502978a961ac99f206676",
+      "previousSha256": "702477536573cfdb41ed08372cdde96165532ca7ef3d954699f24ee3aec09f46",
       "bundle": {
         "files": [
           {
             "path": "open-gstack-browser/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/open-gstack-browser/SKILL.md.1a1fae6ffaeb.tmpl",
-            "sha256": "1a1fae6ffaeb53ce3d9d2c462ee446175f3af9c98c0e3f9ef86697c94f0ee655",
-            "bytes": 8895,
+            "rawPath": "files/open-gstack-browser/SKILL.md.a546df249b54.tmpl",
+            "sha256": "a546df249b54141002e118849cc3abe81cda08210158c193204a836534d688ea",
+            "bytes": 8914,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md.tmpl",
-            "previousSha256": "73d2bd8a04b554a0d0dbc2d2cd5c47fa5b2057e4fcfddf22140a1ce7c30d68d7"
+            "previousSha256": "1a1fae6ffaeb53ce3d9d2c462ee446175f3af9c98c0e3f9ef86697c94f0ee655"
           }
         ],
         "skipped": []
@@ -5589,11 +5600,12 @@
     },
     {
       "path": "pair-agent/SKILL.md",
-      "rawPath": "files/pair-agent/SKILL.ae7f77bd7e71.md",
-      "sha256": "ae7f77bd7e717e428e7f2b715169bb5727a679df26395c638f6fd6adad70be1a",
-      "bytes": 17103,
-      "fetchedAt": "2026-12-24T07:26:26.365Z",
+      "rawPath": "files/pair-agent/SKILL.73a4e1fd35ef.md",
+      "sha256": "73a4e1fd35eff039c86fb876d6badbfbab6c03569235145a52b3e8cf5a5ce515",
+      "bytes": 17128,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/pair-agent/SKILL.md",
+      "previousSha256": "ae7f77bd7e717e428e7f2b715169bb5727a679df26395c638f6fd6adad70be1a",
       "bundle": {
         "files": [
           {
@@ -5696,13 +5708,13 @@
           {
             "path": "plan-ceo-review/sections/review-sections.md",
             "relPath": "sections/review-sections.md",
-            "rawPath": "files/plan-ceo-review/sections/review-sections.a2c4a4e87662.md",
-            "sha256": "a2c4a4e87662c2b106f6b4dad785396a139b95fde400d0720145b1f8ab72fdc9",
+            "rawPath": "files/plan-ceo-review/sections/review-sections.32293e9ff5aa.md",
+            "sha256": "32293e9ff5aa24739fa8f18dbe325527d8c9869338b5b83c6a6ffdc9b16df96f",
             "bytes": 128194,
             "executable": false,
-            "fetchedAt": "2026-12-25T07:40:02.666Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-ceo-review/sections/review-sections.md",
-            "previousSha256": "eb62697ac1ea55af31db74192aeb5fc203b6f8270dfc5e9b6915565f9ae5dbe9"
+            "previousSha256": "a2c4a4e87662c2b106f6b4dad785396a139b95fde400d0720145b1f8ab72fdc9"
           },
           {
             "path": "plan-ceo-review/sections/review-sections.md.tmpl",
@@ -5732,12 +5744,12 @@
     },
     {
       "path": "plan-design-review/SKILL.md",
-      "rawPath": "files/plan-design-review/SKILL.b656b8f14c8c.md",
-      "sha256": "b656b8f14c8c9dbaba8d3351e4490ba579b33aa46c953ef1d6689a46a1c63715",
-      "bytes": 47500,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/plan-design-review/SKILL.c165094d5a8d.md",
+      "sha256": "c165094d5a8d10e6ddc42e89f9cf2824d1c9e4571b0705c5e6b9b5ee82334b4e",
+      "bytes": 47536,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md",
-      "previousSha256": "59bda62186e7129df6ee5ce6fb2bd816acafa8f149650ff9ac32c90022f2bad9",
+      "previousSha256": "b656b8f14c8c9dbaba8d3351e4490ba579b33aa46c953ef1d6689a46a1c63715",
       "bundle": {
         "files": [
           {
@@ -5806,13 +5818,13 @@
           {
             "path": "plan-design-review/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/plan-design-review/SKILL.md.9ad4ff45a381.tmpl",
-            "sha256": "9ad4ff45a3815ef831d61539f18e4f1173da67daf898e53f7a343c0220984825",
-            "bytes": 16806,
+            "rawPath": "files/plan-design-review/SKILL.md.16744b0f968d.tmpl",
+            "sha256": "16744b0f968d76a0a5f03fb0892220882a7c4de8c4aec3c06240897f7c37b314",
+            "bytes": 16817,
             "executable": false,
-            "fetchedAt": "2026-12-25T07:40:02.666Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md.tmpl",
-            "previousSha256": "9d606512aaeea15973be1641773fc7539ab37779eb96f3a3d37dc82be61faf5d"
+            "previousSha256": "9ad4ff45a3815ef831d61539f18e4f1173da67daf898e53f7a343c0220984825"
           }
         ],
         "skipped": []
@@ -5820,12 +5832,12 @@
     },
     {
       "path": "plan-devex-review/SKILL.md",
-      "rawPath": "files/plan-devex-review/SKILL.1816972fd3a2.md",
-      "sha256": "1816972fd3a2b81cf436f3d130c52ba9854bdbc74c9f2911366fe5b7dff23b89",
+      "rawPath": "files/plan-devex-review/SKILL.d84b21119c04.md",
+      "sha256": "d84b21119c04a7b9390fc7a8d744db8ec5e668135d847c873ca134740e6bb748",
       "bytes": 38659,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-devex-review/SKILL.md",
-      "previousSha256": "3dbb710c16d208dc11a1ae97b35e83c2385f0bdff42301d675991ded6159ba52",
+      "previousSha256": "1816972fd3a2b81cf436f3d130c52ba9854bdbc74c9f2911366fe5b7dff23b89",
       "bundle": {
         "files": [
           {
@@ -5971,13 +5983,13 @@
           {
             "path": "plan-eng-review/sections/review-sections.md",
             "relPath": "sections/review-sections.md",
-            "rawPath": "files/plan-eng-review/sections/review-sections.f2d6c51a3267.md",
-            "sha256": "f2d6c51a32677ab92a607f659b090663ac612677ac4f0be855b08ff01b447290",
+            "rawPath": "files/plan-eng-review/sections/review-sections.302fe8133c27.md",
+            "sha256": "302fe8133c279f8836e1ef0a45f5075c713b78cb5ee243c71fa018d2a873a9d3",
             "bytes": 119508,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-eng-review/sections/review-sections.md",
-            "previousSha256": "b2a98fbb65e4a514a908f44c5e8f8d07da9503fd396ceb170a6c0f1329188481"
+            "previousSha256": "f2d6c51a32677ab92a607f659b090663ac612677ac4f0be855b08ff01b447290"
           },
           {
             "path": "plan-eng-review/sections/review-sections.md.tmpl",
@@ -6012,7 +6024,6 @@
       "bytes": 31140,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md",
-      "previousSha256": "b2180087a21fff53659286c70a3ffe8033478cf4355efc4b1076517e8d13d359",
       "bundle": {
         "files": [
           {
@@ -6126,12 +6137,12 @@
     },
     {
       "path": "retro/SKILL.md",
-      "rawPath": "files/retro/SKILL.771103c61a49.md",
-      "sha256": "771103c61a49c9cfa3f4be53c23dfab41bf45d8a0dc22f87fd8c42ea6ca0c91e",
-      "bytes": 47578,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/retro/SKILL.ad7901b8912f.md",
+      "sha256": "ad7901b8912f28997bf01fc0ff6c806d69fc4bcc3891c4adb22b6d51c5a0d0fc",
+      "bytes": 47523,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md",
-      "previousSha256": "fdb19b31951a36735768e82af0104a655ecdb1737f0f301244fc53cb89efdce6",
+      "previousSha256": "771103c61a49c9cfa3f4be53c23dfab41bf45d8a0dc22f87fd8c42ea6ca0c91e",
       "bundle": {
         "files": [
           {
@@ -6178,13 +6189,13 @@
           {
             "path": "retro/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/retro/SKILL.md.05b5ec5cc1ef.tmpl",
-            "sha256": "05b5ec5cc1eff669d989ae9184143ebc3ad20434a03d1d02c7b392a263a7bcfa",
-            "bytes": 41581,
+            "rawPath": "files/retro/SKILL.md.ace3ea16519b.tmpl",
+            "sha256": "ace3ea16519b1105173b4588a56ee5e4be62a9248bf61611bee3d1658b62cc4b",
+            "bytes": 41493,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md.tmpl",
-            "previousSha256": "b67b7b081708464f75287c6100e95885f4f92091f3daa8ad325c83bcc5c2c5cb"
+            "previousSha256": "05b5ec5cc1eff669d989ae9184143ebc3ad20434a03d1d02c7b392a263a7bcfa"
           }
         ],
         "skipped": []
@@ -6197,7 +6208,6 @@
       "bytes": 11673,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/review/SKILL.md",
-      "previousSha256": "87648754bb56c0679fb417e2cbb2b9d4204edf6a7e3e0ebfc612e0853e735cb2",
       "bundle": {
         "files": [
           {
@@ -6370,23 +6380,24 @@
     },
     {
       "path": "scrape/SKILL.md",
-      "rawPath": "files/scrape/SKILL.9bffb16d38a9.md",
-      "sha256": "9bffb16d38a96f3e46b8cfe359c40959ca6616d45ff91732702f1dc792b5532e",
-      "bytes": 23558,
-      "fetchedAt": "2026-12-25T07:40:02.666Z",
+      "rawPath": "files/scrape/SKILL.32eb713678a5.md",
+      "sha256": "32eb713678a5ce0be5237e71e825603636e4a29afd0e497081fb2fefa14dbe55",
+      "bytes": 23961,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md",
+      "previousSha256": "9bffb16d38a96f3e46b8cfe359c40959ca6616d45ff91732702f1dc792b5532e",
       "bundle": {
         "files": [
           {
             "path": "scrape/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/scrape/SKILL.md.5378e07c80b0.tmpl",
-            "sha256": "5378e07c80b015355e5f8ca4319b0ebb5c78dec72f2dd41ce692245a0668882f",
-            "bytes": 7756,
+            "rawPath": "files/scrape/SKILL.md.1f294ce5feb7.tmpl",
+            "sha256": "1f294ce5feb7b1a3cd0672f1aceda62c1824b7e3dd8c89b3802ba034b37f5ae4",
+            "bytes": 8064,
             "executable": false,
-            "fetchedAt": "2026-12-25T07:40:02.666Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/scrape/SKILL.md.tmpl",
-            "previousSha256": "b0e68c19993936d0ffc090ae03b059914641e8fa32ffc60e20e7e4242185f26d"
+            "previousSha256": "5378e07c80b015355e5f8ca4319b0ebb5c78dec72f2dd41ce692245a0668882f"
           }
         ],
         "skipped": []
@@ -6417,11 +6428,12 @@
     },
     {
       "path": "setup-deploy/SKILL.md",
-      "rawPath": "files/setup-deploy/SKILL.84db5f13249a.md",
-      "sha256": "84db5f13249ae075b1dd1877efb45ebcfd70207d5aad7b5257cf5d16d7a87593",
-      "bytes": 18767,
-      "fetchedAt": "2026-12-24T07:26:26.365Z",
+      "rawPath": "files/setup-deploy/SKILL.63d6e0cb61df.md",
+      "sha256": "63d6e0cb61dfa73e61ca9a3ddcae7cd6351089c5b288c3efa5193cc2959d40ce",
+      "bytes": 18840,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md",
+      "previousSha256": "84db5f13249ae075b1dd1877efb45ebcfd70207d5aad7b5257cf5d16d7a87593",
       "bundle": {
         "files": [
           {
@@ -6456,7 +6468,6 @@
       "bytes": 35202,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/setup-gbrain/SKILL.md",
-      "previousSha256": "404917e96b491046c0a688c98111ca36d47f7d3081d32f004d26f62317393139",
       "bundle": {
         "files": [
           {
@@ -6593,12 +6604,12 @@
     },
     {
       "path": "ship/SKILL.md",
-      "rawPath": "files/ship/SKILL.37fb907b2ecd.md",
-      "sha256": "37fb907b2ecda0437245276654d9a23cae7e49fb07cba2ccfef7fdba56d9b2bd",
-      "bytes": 8040,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/ship/SKILL.6c56be1e49b1.md",
+      "sha256": "6c56be1e49b14db8c68bea0b5381eac154935726056c9545b466c8ab450dcf1d",
+      "bytes": 8322,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ship/SKILL.md",
-      "previousSha256": "5c75acf62236511bb623bda4cb8cb9460b2ec89105e3d789d2e24f651dd03782",
+      "previousSha256": "37fb907b2ecda0437245276654d9a23cae7e49fb07cba2ccfef7fdba56d9b2bd",
       "bundle": {
         "files": [
           {
@@ -6648,13 +6659,13 @@
           {
             "path": "ship/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/ship/SKILL.md.ebecef9aa647.tmpl",
-            "sha256": "ebecef9aa6476fde7004c3c41a16e24f05783880deed6ed0592ce97ded21c436",
-            "bytes": 5966,
+            "rawPath": "files/ship/SKILL.md.bf2c6fd9afa9.tmpl",
+            "sha256": "bf2c6fd9afa9175945af4095a99ad8ccc9c5ad6ac9b425052237d24d56b88333",
+            "bytes": 6248,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/ship/SKILL.md.tmpl",
-            "previousSha256": "059bf2ecfe87d18ae278efa4db670c2921842bf36682e169cd4d341cbe9c7032"
+            "previousSha256": "ebecef9aa6476fde7004c3c41a16e24f05783880deed6ed0592ce97ded21c436"
           }
         ],
         "skipped": []
@@ -6662,12 +6673,12 @@
     },
     {
       "path": "skillify/SKILL.md",
-      "rawPath": "files/skillify/SKILL.ee13ca9e0b69.md",
-      "sha256": "ee13ca9e0b6977ad1c9370961b27e4907c933b4f95c26f92311b0d2fb776aefe",
-      "bytes": 18959,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/skillify/SKILL.51e14793fdc9.md",
+      "sha256": "51e14793fdc91db64f1b67bde1015134ad4ce34ec1546dc57d68dd0068eda278",
+      "bytes": 19281,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md",
-      "previousSha256": "3a66d6057680c8a2808f884d88407d6bb096b0bd54ad10a7e834ea724f497409",
+      "previousSha256": "ee13ca9e0b6977ad1c9370961b27e4907c933b4f95c26f92311b0d2fb776aefe",
       "bundle": {
         "files": [
           {
@@ -6684,13 +6695,13 @@
           {
             "path": "skillify/SKILL.md.tmpl",
             "relPath": "SKILL.md.tmpl",
-            "rawPath": "files/skillify/SKILL.md.e28a0eacb088.tmpl",
-            "sha256": "e28a0eacb088bb1fbac3a4d22d4fe073db425b112da72cea5d0b2cdeff8f3861",
-            "bytes": 15215,
+            "rawPath": "files/skillify/SKILL.md.0d33e4761143.tmpl",
+            "sha256": "0d33e4761143e2d93ad9dec80c441fada3e9e8b95729098511baf654530e20e1",
+            "bytes": 15537,
             "executable": false,
-            "fetchedAt": "2026-12-27T07:13:59.834Z",
+            "fetchedAt": "2026-12-28T08:06:15.681Z",
             "sourceUrl": "https://github.com/garrytan/gstack/blob/main/skillify/SKILL.md.tmpl",
-            "previousSha256": "46ed40f65ffa155f30d0e99968758d88600af0335255dafb03a14d4ed32effe4"
+            "previousSha256": "e28a0eacb088bb1fbac3a4d22d4fe073db425b112da72cea5d0b2cdeff8f3861"
           }
         ],
         "skipped": []
@@ -6698,12 +6709,12 @@
     },
     {
       "path": "spec/SKILL.md",
-      "rawPath": "files/spec/SKILL.06b3dc9035dd.md",
-      "sha256": "06b3dc9035ddba3f83d07c7dff3831ccf4e63eeda2aa67d4b2e25b0e52b4d998",
-      "bytes": 30378,
-      "fetchedAt": "2026-12-27T07:13:59.834Z",
+      "rawPath": "files/spec/SKILL.736aad28f760.md",
+      "sha256": "736aad28f760734c26dd9d587c9499cdc4883c6dc1592bafcdf00ceb970db7f7",
+      "bytes": 30451,
+      "fetchedAt": "2026-12-28T08:06:15.681Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/spec/SKILL.md",
-      "previousSha256": "b6a5c7c2562e63564e7a947b6514ee9473ba59db5d7dd6873c6f1560951562ee",
+      "previousSha256": "06b3dc9035ddba3f83d07c7dff3831ccf4e63eeda2aa67d4b2e25b0e52b4d998",
       "bundle": {
         "files": [
           {
@@ -6771,7 +6782,6 @@
       "bytes": 31428,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md",
-      "previousSha256": "82b283b5781cecdcf9d3ec1f696b8eb762ff361c638804452043ac28e01af678",
       "bundle": {
         "files": [
           {
@@ -6997,7 +7007,6 @@
       "bytes": 13444,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/capy/skill/gstack/SKILL.md",
-      "previousSha256": "50b2fa85fead78431fcc07184b63b1c20e485d3051c360bd6a24df2e5420232a",
       "bundle": {
         "files": [
           {
@@ -7055,7 +7064,6 @@
       "bytes": 10259,
       "fetchedAt": "2026-12-27T07:13:59.834Z",
       "sourceUrl": "https://github.com/garrytan/gstack/blob/main/openclaw/skills/gstack-openclaw-ceo-review/SKILL.md",
-      "previousSha256": "8f38f0fda3794f38985fa75c0f0ed13888994f6a186635141783cf8ada87ae4a",
       "bundle": {
         "files": [],
         "skipped": []

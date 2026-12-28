@@ -1,7 +1,7 @@
 {
   "key": "garrytan/gstack:browse/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/browse/SKILL.ae2adb76c5ae.md",
-  "rawSha256": "ae2adb76c5ae6b27580ffec7098627078521377c34f94620a423747883cf4354",
+  "rawPath": "raw/garrytan__gstack/files/browse/SKILL.c703d2a05db5.md",
+  "rawSha256": "c703d2a05db59af3935c3bfa04f96e36f7be25cfbd8a99673a0fced0d647ac80",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
@@ -21,6 +21,7 @@
     "src/browse-client.ts",
     "src/browser-manager.ts",
     "src/browser-skill-commands.ts",
+    "src/browser-skill-grants.ts",
     "src/browser-skill-write.ts",
     "src/browser-skills.ts",
     "src/buffers.ts",
@@ -30,6 +31,7 @@
     "src/cdp-bridge.ts",
     "src/cdp-commands.ts",
     "src/cdp-inspector.ts",
+    "src/checked-redirects.ts",
     "src/chromium-profiles.ts",
     "src/chromium-sandbox.ts",
     "src/claude-bin.ts",
@@ -102,8 +104,6 @@
     "src/touch-commands.ts",
     "src/tunnel-denial-log.ts",
     "src/url-validation.ts",
-    "src/welcome.html",
-    "src/write-commands.ts",
-    "src/xprotect-heal.ts"
+    "src/welcome.html"
   ]
 }

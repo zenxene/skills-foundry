@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/devex-review/SKILL.md"
 source_path: "devex-review/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "761a0c9ab2d26199e31b7f2f70c166686d4ed085e3734c8a9eb4348aadd0c65b"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "766b55c89a51b00e790ce5f0fb6be678d697209d5a6fb4c3e78577105a493aef"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command"]
 ---
@@ -75,7 +75,8 @@ Use Aside first: the user's real browser and signed-in sessions. If unavailable,
 _gs_d() { if command -v gtimeout >/dev/null; then gtimeout 30 "$@"; elif command -v timeout >/dev/null; then timeout 30 "$@"
 elif command -v perl >/dev/null; then perl -e 'alarm(shift);exec(@ARGV)' 30 "$@"; else return 125; fi; }
 _A=aside; command -v aside >/dev/null || _A=$(command -v ~/.local/bin/aside)
-if [ "${GSTACK_SKIP_ASIDE:-}" = "1" ] || [ -z "$_A" ]; then
+if [ "${GSTACK_SKIP_ASIDE:-}" = "1" ]; then echo "ASIDE_SKIPPED: GSTACK_SKIP_ASIDE=1 (don't offer Aside)"
+elif [ -z "$_A" ]; then
   echo "NEEDS_ASIDE: ${GSTACK_PLATFORM:-$(uname)}"
 elif case ${BROWSE_PUBLIC_ONLY-} in ''|0|false|off) false;; esac; then echo "ASIDE_SKIPPED: BROWSE_PUBLIC_ONLY"
 else
@@ -120,7 +121,7 @@ Applies to any non-READY BROWSER SETUP result (absent, stopped, timed-out, unava
 ```bash
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 B="$HOME/.claude/skills/gstack/browse/dist/browse"
-[ ! -x "$B" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
+[ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
 [ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure" && echo "READY: $B" || echo "NEEDS_SETUP"
 ```
 

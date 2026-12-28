@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/spec/SKILL.md"
 source_path: "spec/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "06b3dc9035ddba3f83d07c7dff3831ccf4e63eeda2aa67d4b2e25b0e52b4d998"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "736aad28f760734c26dd9d587c9499cdc4883c6dc1592bafcdf00ceb970db7f7"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -61,7 +61,8 @@ Some steps require action on a site the user controls: registering an API key, c
    _gs_d() { if command -v gtimeout >/dev/null; then gtimeout 30 "$@"; elif command -v timeout >/dev/null; then timeout 30 "$@"
    elif command -v perl >/dev/null; then perl -e 'alarm(shift);exec(@ARGV)' 30 "$@"; else return 125; fi; }
    _A=aside; command -v aside >/dev/null || _A=$(command -v ~/.local/bin/aside)
-   if [ "${GSTACK_SKIP_ASIDE:-}" = "1" ] || [ -z "$_A" ]; then
+   if [ "${GSTACK_SKIP_ASIDE:-}" = "1" ]; then echo "ASIDE_SKIPPED: GSTACK_SKIP_ASIDE=1 (don't offer Aside)"
+   elif [ -z "$_A" ]; then
      echo "NEEDS_ASIDE: ${GSTACK_PLATFORM:-$(uname)}"
    elif case ${BROWSE_PUBLIC_ONLY-} in ''|0|false|off) false;; esac; then echo "ASIDE_SKIPPED: BROWSE_PUBLIC_ONLY"
    else

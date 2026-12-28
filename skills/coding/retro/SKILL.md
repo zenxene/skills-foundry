@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/retro/SKILL.md"
 source_path: "retro/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "771103c61a49c9cfa3f4be53c23dfab41bf45d8a0dc22f87fd8c42ea6ca0c91e"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "ad7901b8912f28997bf01fc0ff6c806d69fc4bcc3891c4adb22b6d51c5a0d0fc"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -167,7 +167,7 @@ Run `gstack-retro-metrics` with the detected base branch and computed start (whe
 
 ```bash
 _RM="$HOME/.claude/skills/gstack/bin/gstack-retro-metrics"
-[ -x "$_RM" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
+[ -d "$HOME/.claude/skills/gstack" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
 "$_RM" --base "<default>" --since "<since>" --today "<today>" \
   || echo "RETRO_METRICS: unavailable — stale install (read the helper source for manual computation)"
 ```
@@ -422,7 +422,7 @@ Load history, shared across worktrees (`<today>`: session-reminder date):
 
 ```bash
 _RM="$HOME/.claude/skills/gstack/bin/gstack-retro-metrics"
-[ -x "$_RM" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
+[ -d "$HOME/.claude/skills/gstack" ] || _RM=".claude/skills/gstack/bin/gstack-retro-metrics"
 today="<today>"
 "$_RM" --history --next "$today"
 ```
@@ -556,11 +556,12 @@ Same midnight-aligned logic as the regular retro. Default 7d. The second argumen
 Locate and run the discovery script using this fallback chain:
 
 ```bash
+_G="$HOME/.claude/skills/gstack"
+[ -d "$_G" ] || _G=.claude/skills/gstack
 DISCOVER_BIN=""
-[ -x ~/.claude/skills/gstack/bin/gstack-global-discover ] && DISCOVER_BIN=~/.claude/skills/gstack/bin/gstack-global-discover
-[ -z "$DISCOVER_BIN" ] && [ -x .claude/skills/gstack/bin/gstack-global-discover ] && DISCOVER_BIN=.claude/skills/gstack/bin/gstack-global-discover
+[ -x "$_G/bin/gstack-global-discover" ] && DISCOVER_BIN=$_G/bin/gstack-global-discover
 [ -z "$DISCOVER_BIN" ] && which gstack-global-discover >/dev/null 2>&1 && DISCOVER_BIN=$(which gstack-global-discover)
-[ -z "$DISCOVER_BIN" ] && [ -f bin/gstack-global-discover.ts ] && DISCOVER_BIN="bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run bin/gstack-global-discover.ts"
+[ -z "$DISCOVER_BIN" ] && [ -f "$_G/bin/gstack-global-discover.ts" ] && DISCOVER_BIN="bun --no-env-file --config=/dev/null --tsconfig-override=/dev/null run $_G/bin/gstack-global-discover.ts"
 echo "DISCOVER_BIN: $DISCOVER_BIN"
 ```
 

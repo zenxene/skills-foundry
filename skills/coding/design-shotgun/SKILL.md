@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-shotgun/SKILL.md"
 source_path: "design-shotgun/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "4c8ed6f4f94fb1d01bca40430ca63ec51ca82b25d3aba1d769d99740d87b1af2"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "69f3f5374548d889f1fe7d2ac13cf990757b9567a6f36fd88f6080b65bee17eb"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","low:external-request","low:external-request","low:external-request"]
 ---
@@ -76,7 +76,7 @@ sections. Read a section in full before doing its step; do not work from memory.
 ```bash
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 D="$HOME/.claude/skills/gstack/design/dist/design"
-[ ! -x "$D" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/design/dist/design" ] && D="$_ROOT/.claude/skills/gstack/design/dist/design"
+[ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/design/dist/design" ] && D="$_ROOT/.claude/skills/gstack/design/dist/design"
 _DS=$("$HOME/.claude/skills/gstack/bin/gstack-paths" --get GSTACK_STATE_ROOT 2>/dev/null); _DC=${_DS:+$_DS/design-ready}; _DK=$(ls -diL "$D" 2>/dev/null)
 _dt() { if command -v gtimeout >/dev/null; then gtimeout 10 "$@"; elif command -v timeout >/dev/null; then timeout 10 "$@"
 elif command -v perl >/dev/null; then perl -e 'alarm(shift);exec(@ARGV)' 10 "$@"; else return 125; fi; }

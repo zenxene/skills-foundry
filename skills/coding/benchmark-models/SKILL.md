@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/benchmark-models/SKILL.md"
 source_path: "benchmark-models/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "acf2724890434b004a237c715eb7114ea3043e0cba09688c3b3058778325f702"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "291a69b3de7fad1b8b970bad8ac4d91910189ae171187af58bb88293b21df636"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -66,7 +66,7 @@ Different from `/benchmark` — that skill measures web page performance (Core W
 
 ```bash
 BIN="$HOME/.claude/skills/gstack/bin/gstack-model-benchmark"
-[ -x "$BIN" ] || BIN=".claude/skills/gstack/bin/gstack-model-benchmark"
+[ -d "$HOME/.claude/skills/gstack" ] || BIN=".claude/skills/gstack/bin/gstack-model-benchmark"
 [ -x "$BIN" ] || { echo "ERROR: gstack-model-benchmark not found. Run ./setup in the gstack install dir." >&2; exit 1; }
 echo "BIN: $BIN"
 ```

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/build-check/SKILL.md"
 source_path: "build-check/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "bf63fdc848f8dd8ec0c39bf5e0e5e1be5c8b18fbc8e72693e1fcd5a380e5b1bc"
+collected_at: "2026-12-28T08:06:15.681Z"
+raw_sha256: "e892b2d69c9fc07c8bb9aa084ee10d7667820686e6ea327b240c089260482227"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -118,7 +118,10 @@ and a log path. Exit 0 is green; only `PASS` is green.
 - `UNMAPPED`: no test covers a touched file. Add a test that does, or map it in
   `.gstack/pregate.json`. `ZERO_RUN`: the selected tests ran nothing; fix the
   selector or the test file. `TOO_BROAD`: the change selects over 300 test
-  files; leave them to /gstack-ship's pregate and say so.
+  files, so `run` ran none of them. Read the CI workflows and run every job
+  they run on a pull request that can run here, all shards, not only the tests
+  that belong to the changed files. Fix what is red, and name each job that
+  can't run here: `status` stays `NOT_READY`.
 - `ENV` or `TIMEOUT` (exit 2): a missing tool, service, secret or network.
   Report it with the log line; do not fix the environment or work around it.
   A `FAIL` whose own error says a service, secret or env var is missing is
