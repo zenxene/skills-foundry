@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/open-gstack-browser/SKILL.md"
 source_path: "open-gstack-browser/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "3620ce8a1e6a07a0ead6b159fe7fa0e00a28cfcec3547dc34727fd54d3f24946"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "e4e9889b22e026c67ac37ad99221b01d2743673fdf87dbfb3b76c31979d16dea"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---
@@ -72,7 +72,7 @@ else
 fi
 ```
 
-`gstack-browser-ensure` installs Chromium on first use when the install skipped it (lazy browser); it prints `BROWSER_OK` or `BROWSER_UNAVAILABLE <reason>` first.
+`gstack-browser-ensure` downloads Chromium once (~115 MiB) if it is missing: tell the user when it does. It prints `BROWSER_OK` or `BROWSER_UNAVAILABLE <reason>` first.
 
 If `NEEDS_SETUP`:
 1. Tell the user: "gstack browse needs a one-time build (~10 seconds). OK to proceed?" Then STOP and wait.

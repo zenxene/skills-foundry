@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-tune/SKILL.md"
 source_path: "plan-tune/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "a370661f61d9e542be52a5be2877aa08355371abc22615b46a659c8614508697"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "39e2580717be0c05309d20079264faebc84ce9cf32eecbce546c620e31ba50e9"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -571,15 +571,12 @@ invokes via `/plan-tune distill` / `dream`.
    - The source quotes verbatim (proves user-origin)
    - What applying does (which file/key/dim changes)
 
-3. **On accept** (Y): apply via the bin. The skill also publishes the
-   nugget to gbrain when configured.
+3. **On accept** (Y): apply via the bin. `--to-brain` also saves the
+   nugget to gbrain when it is installed.
 
    For `memory-nugget`:
    ```bash
-   # If gbrain is configured, mirror via MCP first.
-   # (Pseudo — actual gbrain call happens at the agent layer via
-   # mcp__gbrain__put_page; the bin records the published flag.)
-   ~/.claude/skills/gstack/bin/gstack-distill-apply --proposal N --gbrain-published true|false
+   ~/.claude/skills/gstack/bin/gstack-distill-apply --proposal N --to-brain
    ```
 
    For `preference`:
@@ -598,15 +595,11 @@ invokes via `/plan-tune distill` / `dream`.
    the gate offers it again. `gstack-distill-apply` has no dismiss flag; the
    next distill run overwrites the proposals file.
 
-5. **gbrain integration.** When `mcp__gbrain__*` tools are available in
-   this session:
-   - On `memory-nugget` apply: `mcp__gbrain__put_page` with the nugget +
-     `mcp__gbrain__extract_facts` + `mcp__gbrain__add_tag`. Then pass
-     `--gbrain-published true` to the bin so
-     the proposals file records the mirror.
-   - When gbrain isn't configured (no MCP tools), the bin's local file
-     write is the durable source-of-truth and the PreToolUse hook reads it
-     via memory injection.
+5. **gbrain integration.** `--to-brain` saves the nugget as a page and
+   prints `BRAIN: saved <slug>`, or `BRAIN: not saved` and why. Don't save it
+   again another way. The bin's local file write is the durable
+   source-of-truth either way, and the PreToolUse hook reads it via memory
+   injection.
 
 ---
 

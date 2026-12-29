@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/benchmark/SKILL.md"
 source_path: "benchmark/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "1017c8e1e7b38f9f44248cefc93a7d632d5b706da6844c609d60bb99625dd5e6"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "e1b36ba0e3123c0c8061006bbc1ba3b95464ba2fc1992dcb6e3b3f3482674dfe"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request"]
 ---
@@ -114,7 +114,7 @@ B="$HOME/.claude/skills/gstack/browse/dist/browse"
 [ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure" && echo "READY: $B" || echo "NEEDS_SETUP"
 ```
 
-If `NEEDS_SETUP`: tell the user "gstack's own browser needs a one-time build (~10 seconds). OK to proceed?", STOP for the answer, then run `cd <SKILL_DIR> && ./setup` (it installs bun when missing). If neither Aside nor `$B` is available after that, stop and say so — never substitute unit tests or curl for the browser step.
+If Chromium is missing, this check downloads it once (~115 MiB): tell the user when it does. If `NEEDS_SETUP`: tell the user "gstack's own browser needs a one-time build (~10 seconds). OK to proceed?", STOP for the answer, then run `cd <SKILL_DIR> && ./setup` (it installs bun when missing). If neither Aside nor `$B` is available after that, stop and say so — never substitute unit tests or curl for the browser step.
 
 ### Translate the Aside scripts step by step
 

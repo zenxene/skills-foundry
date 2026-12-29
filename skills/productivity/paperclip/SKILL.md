@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md"
 source_path: "skills/paperclip/SKILL.md"
-collected_at: "2026-12-25T07:40:02.666Z"
-raw_sha256: "7ae2710583b7f10639b835efd0d30ac9811a2034f282f4085123b2e76cafe65d"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "e4288965571d5f455e45f5b3df756895170d2ffe906799594b5ac60aaf7f15e2"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","medium:credential-access","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -885,7 +885,7 @@ answer; verify the provider's gate and publish result before continuing.
 
 Tasks (`issues`) are execution verbs; **Record Databases** (`record-databases`) and **Records** (`records`) store persistent company nouns (competitors, search queries, blog posts, candidates, leads, backlinks) inside lazy slash-path folders (`aeo/competitors`, `hiring/candidates`) — never confuse them with PostgreSQL infrastructure (`pnpm db:*`). Every record combines live-evolving typed columns (`text`, `number`, `boolean`, `select`, `multi_select`, `status`, `date`, `url`, `email`, `user`, `agent`, `relation` with automatic two-way paired columns, `files` backed by `assets`, `json`), idempotent `upsert` (`recordKey`, `externalRef`, or `naturalKeyColumns`), `expectedGeneration` Compare-And-Swap (`409 record_generation_conflict`), linked tasks, and a lazy-allocated revisioned Markdown page body ("Row = Page").
 
-Record Databases REST routes (`/api/companies/{companyId}/record-databases*`, `/api/companies/{companyId}/records*`, `GET /api/issues/{issueId}/records`), Native Runner `search_api` / `call_api`, and `npx paperclipai records` (`pc records`) CLI commands are **always available to agents** even when the `enableRecords` experimental Web UI toggle is off (`enableRecords` only gates the browser `/<prefix>/records/*` views). In Native Runner `call_api`, pass the database UUID `id` as `:dbRef` for nested folder paths; see **Record Databases** in `references/api-reference.md` for the full route table and payloads.
+Record Databases REST routes (`/api/companies/{companyId}/record-databases*`, `/api/companies/{companyId}/records*`, `GET /api/issues/{issueId}/records`), Native Runner `search_api` / `call_api`, and `npx paperclipai records` (`pc records`) CLI commands are always available alongside the browser `/<prefix>/records/*` views. In Native Runner `call_api`, pass the database UUID `id` as `:dbRef` for nested folder paths; see **Record Databases** in `references/api-reference.md` for the full route table and payloads.
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "key": "garrytan/gstack:browse/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/browse/SKILL.c703d2a05db5.md",
-  "rawSha256": "c703d2a05db59af3935c3bfa04f96e36f7be25cfbd8a99673a0fced0d647ac80",
+  "rawPath": "raw/garrytan__gstack/files/browse/SKILL.f9a605252d53.md",
+  "rawSha256": "f9a605252d53e4cb3d39efbe606de367e57f7cee7767d444b515b621793c73ff",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
@@ -17,6 +17,7 @@
     "src/action-settle.ts",
     "src/activity.ts",
     "src/address-guard.ts",
+    "src/agent-sites.ts",
     "src/audit.ts",
     "src/browse-client.ts",
     "src/browser-manager.ts",
@@ -63,6 +64,8 @@
     "src/memory-snapshot.ts",
     "src/meta-commands.ts",
     "src/network-capture.ts",
+    "src/panel-key-cli.ts",
+    "src/panel-key.ts",
     "src/path-security.ts",
     "src/platform.ts",
     "src/port-allocator.ts",
@@ -88,6 +91,7 @@
     "src/session-name.ts",
     "src/session-persist.ts",
     "src/session-tabs.ts",
+    "src/site-guard.ts",
     "src/skill-token.ts",
     "src/snapshot-flags.ts",
     "src/snapshot.ts",
@@ -100,10 +104,6 @@
     "src/terminal-agent-control.ts",
     "src/terminal-agent.ts",
     "src/terminal-pty-lifecycle.ts",
-    "src/token-registry.ts",
-    "src/touch-commands.ts",
-    "src/tunnel-denial-log.ts",
-    "src/url-validation.ts",
-    "src/welcome.html"
+    "src/token-registry.ts"
   ]
 }

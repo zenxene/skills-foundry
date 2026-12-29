@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/setup-gbrain/SKILL.md"
 source_path: "setup-gbrain/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "f2e7f70f7524f488aaa21603b9e0775262d6e0d9426af218a917d0d9942e6145"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "62d5339451bc74d3433f6068de51280e2c082380538651f9a95f90474e8469c8"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -504,9 +504,9 @@ Do NOT print the actual token in the curl command — leave the placeholder
 SLUG="setup-gbrain-smoke-test-$(date +%s)"
 SMOKE_PAGE=$(mktemp "${TMPDIR:-/tmp}/gstack-gbrain-smoke.XXXXXX")
 echo "Set up on $(date). Smoke test for /setup-gbrain." > "$SMOKE_PAGE"
-gbrain put "$SLUG" < "$SMOKE_PAGE"; PUT_RC=$?
+~/.claude/skills/gstack/bin/gstack-gbrain put "$SLUG" --source default < "$SMOKE_PAGE"; PUT_RC=$?
 rm "$SMOKE_PAGE"
-[ "$PUT_RC" -eq 0 ] && gbrain search "smoke test" | grep -i "$SLUG"
+[ "$PUT_RC" -eq 0 ] && gbrain search "smoke test" --source default | grep -i "$SLUG"
 ```
 
 Confirms the round trip. The page goes in from a temp file, not a pipe: on

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/setup-deploy/SKILL.md"
 source_path: "setup-deploy/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "63d6e0cb61dfa73e61ca9a3ddcae7cd6351089c5b288c3efa5193cc2959d40ce"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "eea5a5229edc87846835f3c2658d107c268521e3c259d291e264c26af28666bc"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","medium:external-request","low:external-request","low:external-request"]
 ---
@@ -95,7 +95,7 @@ You are helping the user configure their deployment so `/land-and-deploy` works
 automatically. Your job is to detect the deploy platform, production URL, health
 checks, and deploy status commands — then persist everything to CLAUDE.md.
 
-After this runs once, `/land-and-deploy` reads CLAUDE.md and skips detection entirely.
+`/land-and-deploy` then finds in CLAUDE.md how the project is released.
 
 ## Instructions
 
@@ -174,8 +174,7 @@ fi
 5. Set health check: the inferred URL
 
 Ask the user to confirm. Render uses auto-deploy from the connected git branch — after
-merge to the default branch, Render picks it up automatically. The "deploy wait" in /land-and-deploy
-should poll the Render URL until it responds with the new version.
+merge to the default branch, Render picks it up automatically.
 
 #### Vercel
 
@@ -225,7 +224,7 @@ Use AskUserQuestion to gather the information:
    - E) Nothing is deployed yet (the first production deploy is still to come)
    - F) This project never deploys (library, CLI, tool)
 
-   On E, stop here and write nothing: there is no production URL and no deploy trigger to record yet. Tell the user that this skill configures how `/land-and-deploy` verifies a deploy, and the first bring-up is its own step, done with the platform's own CLI or whatever bring-up tool they choose. Bring the project up first, then re-run `/setup-deploy` after the first production deploy exists. On F, Step 4 writes the `none` configuration.
+   On E, stop here and write nothing: there is no production URL and no deploy trigger to record yet. Tell the user that this skill records how a project that is already live gets released, and the first bring-up is its own step, done with the platform's own CLI or whatever bring-up tool they choose. Bring the project up first, then re-run `/setup-deploy` after the first production deploy exists. On F, Step 4 writes the `none` configuration.
 
 2. **What's the production URL?** (Free text — the URL where the app runs)
 
@@ -263,7 +262,7 @@ if it exists, or append it at the end.
 - Health check: {URL or command}
 ```
 
-Resolve `<default branch>` with `gh repo view --json defaultBranchRef -q .defaultBranchRef.name`. The hooks block repeats the exact commands /land-and-deploy runs: `Deploy status` is the same value as `Deploy status command`, and `Health check` the same as `Post-deploy health check`. Write each value in both places.
+Resolve `<default branch>` with `gh repo view --json defaultBranchRef -q .defaultBranchRef.name`. The hooks block repeats the exact commands: `Deploy status` is the same value as `Deploy status command`, and `Health check` the same as `Post-deploy health check`. Write each value in both places.
 
 ### Step 5: Verify
 

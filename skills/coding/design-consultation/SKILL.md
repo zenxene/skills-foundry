@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/design-consultation/SKILL.md"
 source_path: "design-consultation/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "e4d19b7f5f95fd156530b9e6f6a3d5b9328f47d8a476ab04ce8fe425e4a923f5"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "fedc4a59fe21b2bb27da74c831a7ab0e3cbb677ca5ecc8c9e3521ca76fb53e59"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -170,7 +170,7 @@ For any non-READY BROWSER SETUP result or an explicit gstack-browser choice, use
 _ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
 B="$HOME/.claude/skills/gstack/browse/dist/browse"
 [ ! -d "$HOME/.claude/skills/gstack" ] && [ -n "$_ROOT" ] && [ -x "$_ROOT/.claude/skills/gstack/browse/dist/browse" ] && B="$_ROOT/.claude/skills/gstack/browse/dist/browse"
-[ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure" && echo "READY: $B" || echo "NEEDS_SETUP"
+[ -x "$B" ] && "${B%/browse/*}/bin/gstack-browser-ensure" --check && echo "READY: $B" || echo "NEEDS_SETUP"
 ```
 
 If `NEEDS_SETUP`: the browser is optional for this consultation. Do not offer or run a build. Say once that visual research is unavailable and skip Phase 2 Step 2; Step 1 still uses WebSearch when available. Continue with design knowledge for missing evidence; never substitute unit tests or curl for visual research.

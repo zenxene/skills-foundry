@@ -1,16 +1,11 @@
 {
   "key": "garrytan/gstack:plan-eng-review/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/plan-eng-review/SKILL.a34ffa0807f9.md",
-  "rawSha256": "a34ffa0807f9d03a087709e14a6ec492b09ecc007c07eb99694dc80cb92f1c72",
+  "rawPath": "raw/garrytan__gstack/files/plan-eng-review/SKILL.ec747eaf5d7d.md",
+  "rawSha256": "ec747eaf5d7db0380fb9953f3951800e00a20e244b75a382703bdcdcd8d4e4ae",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
-    "sections/checklist.md",
-    "sections/checklist.md.tmpl",
-    "sections/manifest.json",
     "sections/preamble.md",
-    "sections/review-sections.md",
-    "sections/review-sections.md.tmpl",
     "SKILL.md.tmpl"
   ]
 }

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/ship/SKILL.md"
 source_path: "ship/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "6c56be1e49b14db8c68bea0b5381eac154935726056c9545b466c8ab450dcf1d"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "9028e3a90f664b88506850bfe248de3dc7dfd2f43bd87d493758ebfd51c4172d"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","low:external-request","low:external-request","low:external-request"]
 ---
@@ -63,7 +63,7 @@ An App Store or TestFlight release doesn't use the steps below:
 
 ## 1. Get ready
 
-- On the base branch, stop: "Ship from a feature branch." A hold by the owner, the project's instructions or the pull request also stops you.
+- On the base branch, stop: "Ship from a feature branch." If the change is already live, first do the live check in step 6. A hold by the owner, the project's instructions or the pull request also stops you.
 - Commit the files that belong to this change. Ask about any you can't explain; with no answer, leave them out and say so. Never commit `.env` files, keys or private data.
 - `git fetch origin <base>`, then `git merge origin/<base>`. If the fetch fails, stop.
 - If `.gstack/ship-policy.json` exists, follow the `ship:` lines of `gstack-ship-policy show-effective --base <base>`.
@@ -117,7 +117,7 @@ Merge only if the person asked for it: `gstack-land-check --pr <n> --sha <sha>` 
 
 Right before you merge, read the new comments on the pull request. If someone asks to wait, don't merge, and say who and why. If someone reports a problem that's real, fix it and go back to step 2.
 
-**If that put something live,** walk the path a user takes to what changed on the live site. Tell the person you'll look again in ten minutes, wait with `sleep 590` as a background command of its own (if its end doesn't wake you: `sleep 295` twice, each with a timeout above five minutes), and walk it again, several times in a row. Only then say how it stands. If it fails, say that first and how to go back; go back yourself only where the person or the project allows it. If you can't check it there, say so, never "works". Don't wait if nothing went live, `/canary` watched this release or the person said not to.
+**If that put something live, or the change was live already,** walk the path a user takes to what changed on the live site. Tell the person you'll look again in ten minutes, wait with `sleep 590` as a background command of its own (if its end doesn't wake you: `sleep 295` twice, each with a timeout above five minutes), and walk it again, several times in a row. Only then say how it stands. If it fails, say that first and how to go back; go back yourself only where the person or the project allows it. If you can't check it there, say so, never "works". Don't wait if nothing went live, it has been live for ten minutes, `/canary` watched this release or the person said not to.
 
 End with the link, the commit, and what's missing.
 

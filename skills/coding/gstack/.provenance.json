@@ -67,7 +67,6 @@
     "scripts/lib/paid-select.ts",
     "scripts/lib/paid-types.ts",
     "scripts/lib/published-text.ts",
-    "scripts/lib/shard-engine.ts",
     "scripts/model-policy-freshness.ts",
     "scripts/models.ts",
     "scripts/modules-cli.ts",
@@ -102,6 +101,7 @@
     "scripts/test-pr-profile.ts",
     "scripts/test-regression-fast.ts",
     "scripts/test-strict-output.ts",
+    "scripts/typecheck-test-baseline.json",
     "scripts/typecheck-test.ts",
     "scripts/windows-held-install-fixture.sh",
     "scripts/write-version-files.sh"

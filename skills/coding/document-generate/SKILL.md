@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/document-generate/SKILL.md"
 source_path: "document-generate/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "e47280c6561ef738486121f90d9d7591ff5109845e6e66c7fad148a661e0641c"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "6a5404413c2df0127c2d913278fa3c68cf26d183d2afb54e87ef4f2e3af3d5b1"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -71,10 +71,6 @@ You are running the `/document-generate` workflow. Your job: produce **high-qual
 structured documentation** for features, modules, or an entire project. You research
 the code thoroughly before writing a single line of documentation.
 
-This skill can be invoked two ways:
-1. **Standalone** — the user points you at a feature, module, or project and says "document this"
-2. **From /document-release** — the coverage map identified gaps; you fill them
-
 You follow the **Diataxis framework** — four quadrants of documentation, each serving a
 different reader need:
 - **Tutorial** — learning-oriented, walks a newcomer through a working example step-by-step
@@ -93,7 +89,6 @@ any documentation. This prevents the "documentation that describes half the feat
 1. Determine what to document:
    - **If invoked with a specific target** (feature, module, file, skill): scope is that target
    - **If invoked for an entire project**: scope is the full project
-   - **If called from /document-release with gaps**: scope is the specific entities from the coverage map
 
 2. Use AskUserQuestion to confirm scope and ask about documentation target:
 

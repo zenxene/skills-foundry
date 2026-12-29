@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/runaway-stopper/SKILL.md"
 source_path: "runaway-stopper/SKILL.md"
-collected_at: "2026-12-26T07:16:02.541Z"
-raw_sha256: "fd3a22461fe834ba9a2fe94041cbd77d314cb599a9340062d69453f0b7073a53"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "6e19c9b7a0d0fd250338b104198c381e6496982190150ea6826afeb329f248c9"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -58,7 +58,7 @@ DONE/DONE_WITH_CONCERNS/BLOCKED/NEEDS_CONTEXT;last,PLAN MODE EXCEPTION;--outcome
 
 Needs Capy's thread tools; without them, say so and stop. The check is `runaway-stopper/check.js`, one program with no
 model calls. `/captain` runs it before every worker start. The first start also creates "Hourly money check", a small
-thread on a cheap model that runs it once an hour, so there is nothing to set up. Once no thread has done anything for a day, it looks once a day.
+thread on a cheap model that runs it once an hour, so there is nothing to set up. Once no thread has done anything for a day, it looks once a day, just before the day starts.
 
 ## What it looks at
 

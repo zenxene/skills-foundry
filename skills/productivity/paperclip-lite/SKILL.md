@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md"
 source_path: "skills/paperclip-lite/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "889d4658baa426db9f762aa8f10619fd21c036e95ba700f804a1a7465abbfcf9"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "b876de0519644240183b2ddf99e210d3684e7b639aa295f0d9d53265cc840a6f"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -87,7 +87,7 @@ pc wait <id> --event comment.posted,interaction.resolved,task.completed --after 
 
 ## 6. Structured Company State (`pc records`)
 
-Tasks are verbs (work to execute); **Record Databases** (`pc records`) store persistent company nouns (competitors, search queries, blog posts, candidates, leads) with typed columns, two-way relations, file/media attachments, and Markdown page bodies. `pc records` works even when the `enableRecords` experimental Web UI toggle is off.
+Tasks are verbs (work to execute); **Record Databases** (`pc records`) store persistent company nouns (competitors, search queries, blog posts, candidates, leads) with typed columns, two-way relations, file/media attachments, and Markdown page bodies.
 
 ```sh
 # Discover or create databases inside lazy slash-path folders (never `pc db-*`, which is Postgres backup)

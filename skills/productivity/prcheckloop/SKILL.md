@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prcheckloop/SKILL.md"
 source_path: ".agents/skills/prcheckloop/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "ea5c63f5f8a888b3fb575abbd7982eac7e9d12062f538e0d67796ac36ca98261"
+collected_at: "2026-12-29T08:20:14.162Z"
+raw_sha256: "e7b94638759d1024ce0f8b142220046d0dcbc720d05ea0ebe94bd92dd038db86"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -96,8 +96,12 @@ After a new push, checks can take a moment to appear. Poll every 15-30 seconds
 until one of these is true:
 
 - checks have appeared and every item is in a terminal state
-- checks have appeared and at least one failed
 - no checks appear after a reasonable wait, usually 2 minutes
+
+When a check fails early, start the fix, but do not push it yet. A push cancels
+the remaining checks and starts a new review, so the other failures stay hidden
+until the next round. Wait until every check and the review for this SHA are
+terminal, then push one commit series that fixes everything they found.
 
 Treat these as terminal success states:
 

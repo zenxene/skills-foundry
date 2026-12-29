@@ -1,0 +1,11 @@
+{
+  "key": "garrytan/gstack:land-and-deploy/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/land-and-deploy/SKILL.11d4263e3619.md",
+  "rawSha256": "11d4263e36193dff2f09e36e6ad239f88bcf350ad5d087d874d89df6cbc8cf1b",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "sections/preamble.md",
+    "SKILL.md.tmpl"
+  ]
+}
