@@ -1,7 +1,7 @@
 {
   "key": "paperclipai/paperclip:.agents/skills/create-external-bot-integration/SKILL.md",
-  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-external-bot-integration/SKILL.md",
-  "rawSha256": "44398cb3094e1c65961b5e60a735556c73213e2fd14dfb628b9b4bbefd2223bf",
+  "rawPath": "raw/paperclipai__paperclip/files/.agents/skills/create-external-bot-integration/SKILL.b06c4504c1c0.md",
+  "rawSha256": "b06c4504c1c0ee52562bb186cd10ee18b59cfb936119e11a752774bb7626d993",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",

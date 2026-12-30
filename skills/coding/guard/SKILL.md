@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/guard/SKILL.md"
 source_path: "guard/SKILL.md"
-collected_at: "2026-12-24T07:26:26.365Z"
-raw_sha256: "570ce4216e5178a6363311d58861eb4fa9c390b771b26e902fa997d3b8229b83"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "06d4671271f02bdc8291f526fcc063df239fdde9e8fe7606274edd7523826e62"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -25,9 +25,15 @@ by the gstack setup script).
 
 ## Setup
 
+Turn on every destructive-command check for this session, in Codex and in
+subagents too; pass on what it says if it isn't `CAREFUL_SESSION=on`:
+```bash
+bash "$HOME/.claude/skills/gstack/careful/bin/careful-session.sh" on
+```
+
 Ask the user which directory to restrict edits to. Use AskUserQuestion:
 
-- Question: "Guard mode: which directory should edits be restricted to? Destructive command warnings are always on. Files outside the chosen path will be blocked from editing."
+- Question: "Guard mode: which directory should edits be restricted to? Destructive command warnings are now on. Files outside the chosen path will be blocked from editing."
 - Text input (not multiple choice) — the user types a path.
 
 Once the user provides a directory path:

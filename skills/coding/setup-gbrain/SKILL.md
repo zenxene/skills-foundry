@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/setup-gbrain/SKILL.md"
 source_path: "setup-gbrain/SKILL.md"
-collected_at: "2026-12-29T08:20:14.162Z"
-raw_sha256: "62d5339451bc74d3433f6068de51280e2c082380538651f9a95f90474e8469c8"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "e8a5fd57a3c1036df68635b0c291b69deb98917429e9163085c69d98e626857a"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -657,10 +657,9 @@ the user chooses, and `/sync-gbrain` asks.
 
 If any row is YELLOW or RED, the verdict line says so and the failing rows
 surface a one-line "next action" (e.g.,
-`Engine .......... ERR  PGLite corrupt — re-import from a clone of your brain remote with \`gbrain import\``).
+`Engine .......... ERR  PGLite corrupt — re-import from a clone of your brain remote with \`gbrain import <clone> --source-id default\``).
 There is no automatic restore: with brain-sync enabled, the brain remote holds
-curated artifacts as markdown + git, recoverable via `gbrain import` from a
-clone.
+curated artifacts as markdown + git, recoverable via `gbrain import <clone> --source-id default`.
 
 ### Next: `/sync-gbrain`
 

@@ -1,13 +1,15 @@
 {
   "key": "garrytan/gstack:benchmark/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/benchmark/SKILL.e1b36ba0e312.md",
-  "rawSha256": "e1b36ba0e3123c0c8061006bbc1ba3b95464ba2fc1992dcb6e3b3f3482674dfe",
+  "rawPath": "raw/garrytan__gstack/files/benchmark/SKILL.97d37c58bae8.md",
+  "rawSha256": "97d37c58bae8be2ef1aa38b8b753adfef08a5afcc809c29d87206dee590032ce",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
     "sections/manifest.json",
     "sections/vet-the-number.md",
     "sections/vet-the-number.md.tmpl",
+    "sections/win-hunt.md",
+    "sections/win-hunt.md.tmpl",
     "SKILL.md.tmpl"
   ]
 }

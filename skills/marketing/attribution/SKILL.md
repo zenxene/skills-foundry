@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md"
 source_path: "skills/attribution/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "b5614362ac19f5ab3594da1ab85c2ded9601fa932f465b84bb423c1d4a3597a0"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "7c0107d32509a9c6a05bd22504eb8906d75fbbce2088e3a6318eeaec5991e4ee"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","medium:external-request","medium:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -84,7 +84,7 @@ Models split credit *within* your tracked data. Paradigms are how you get at *ca
 
 **How to choose:** small budget / short cycle → good UTM + last-non-direct + a self-reported survey beats a fancy model. Mid budget, several channels → MTA for day-to-day + periodic incrementality tests on your biggest line items. Large budget, offline + brand spend → MMM for the portfolio + incrementality to validate MMM's coefficients. Incrementality is the tiebreaker whenever two channels both claim the same conversions.
 
-Decision table by budget × sales cycle × channel count, and how to *read* a geo-holdout / PSA test (not a stats tutorial), in `references/measurement-paradigms.md`.
+Decision table by budget × sales cycle × channel count, and how to *read* a geo-holdout / PSA test (not a stats tutorial), in `references/measurement-paradigms.md`. For small-budget accounts where geo holdouts are out of reach, see the on/off worksheet in [`pause-test.md`](references/pause-test.md).
 
 ### 4. Self-reported attribution
 

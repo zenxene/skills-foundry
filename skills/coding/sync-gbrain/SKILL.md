@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/sync-gbrain/SKILL.md"
 source_path: "sync-gbrain/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "9ec0194fb08a7891ede16d3e24314aa82a9a0d66a245f2ebcc153a6588899b9d"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "2bdc790c8614f23294202896ca43a9e244a1afa57ef9f92287d51c68337894e8"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -289,7 +289,7 @@ Pass the user's flags to the orchestrator as `<user-args>`, unchanged (empty for
 plain run). Use them only when every word is one of `--incremental`, `--full`,
 `--dry-run`, `--quiet`, `--no-code`, `--no-memory`, `--no-brain-sync`,
 `--code-only`, `--embed`, `--no-embed`, `--dream`, `--no-dream`, `--allow-reclone`,
-`--prune-gone-worktrees`, or `--sources` followed by one comma-separated list of
+`--prune-gone-worktrees`, `--check-notes`, or `--sources` followed by one comma-separated list of
 lowercase memory types (or `all`). Any other value is not used: do not run the
 command; tell the user which value was rejected.
 
@@ -311,6 +311,9 @@ Report each stage row as printed, never better than it is:
   to send; `artifacts not pushed (<status>: ...)` means the push failed, was
   blocked or stopped, and the commits and queue are kept for the next run.
   Point the user at `gstack-brain-sync --status` for the cause.
+- **notes**: anything but `OK` means the user's private notes are, or may be, in a
+  code project. Show the user everything the sync printed about them, before the
+  other rows. Delete, commit or push nothing about them unless the user says so.
 
 ---
 

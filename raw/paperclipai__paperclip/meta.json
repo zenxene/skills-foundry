@@ -2,8 +2,8 @@
   "fullName": "paperclipai/paperclip",
   "htmlUrl": "https://github.com/paperclipai/paperclip",
   "description": "The open-source app everyone uses to manage agents at work",
-  "stars": 125103,
-  "forks": 20856,
+  "stars": 125437,
+  "forks": 20890,
   "topics": [
     "acpx",
     "agent-orchestration",
@@ -37,7 +37,7 @@
   "defaultBranch": "master",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-12T10:24:42.852Z",
-  "lastCollectedAt": "2026-12-29T08:20:14.162Z",
+  "lastCollectedAt": "2026-12-30T07:54:27.483Z",
   "skills": [
     {
       "path": "skills/agentmail/SKILL.md",
@@ -93,7 +93,6 @@
       "bytes": 25404,
       "fetchedAt": "2026-12-29T08:20:14.162Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md",
-      "previousSha256": "a223d23794667158f6e7f29da3b6dae402c9079600f2242a8d7d4bc6c8f998cb",
       "bundle": {
         "files": [],
         "skipped": []
@@ -212,7 +211,6 @@
       "bytes": 5960,
       "fetchedAt": "2026-12-29T08:20:14.162Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-lite/SKILL.md",
-      "previousSha256": "889d4658baa426db9f762aa8f10619fd21c036e95ba700f804a1a7465abbfcf9",
       "bundle": {
         "files": [],
         "skipped": []
@@ -237,7 +235,6 @@
       "bytes": 89517,
       "fetchedAt": "2026-12-29T08:20:14.162Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip/SKILL.md",
-      "previousSha256": "7ae2710583b7f10639b835efd0d30ac9811a2034f282f4085123b2e76cafe65d",
       "bundle": {
         "files": [
           {
@@ -549,11 +546,12 @@
     },
     {
       "path": ".agents/skills/create-agent-adapter/SKILL.md",
-      "rawPath": "files/.agents/skills/create-agent-adapter/SKILL.md",
-      "sha256": "c6eece6ed7303f5464eb8adecd28f77953906e7a300b0f4052108445fc0747d4",
-      "bytes": 31943,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/.agents/skills/create-agent-adapter/SKILL.4a0ed94553a5.md",
+      "sha256": "4a0ed94553a51fb30f47612069402e0fc58a61a8fe2fd389124485ba3621c26c",
+      "bytes": 32125,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-agent-adapter/SKILL.md",
+      "previousSha256": "c6eece6ed7303f5464eb8adecd28f77953906e7a300b0f4052108445fc0747d4",
       "bundle": {
         "files": [],
         "skipped": []
@@ -561,11 +559,12 @@
     },
     {
       "path": ".agents/skills/create-connector/SKILL.md",
-      "rawPath": "files/.agents/skills/create-connector/SKILL.md",
-      "sha256": "8e3cf0b07d157662d222811019fe01aad8b7a80c055d34f7fdec1f8e611d5e96",
-      "bytes": 5122,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/.agents/skills/create-connector/SKILL.b2e89a0da14c.md",
+      "sha256": "b2e89a0da14ccfe0827f3b3f5c16355db450764d6ef8bf58b2fdcc547ef59191",
+      "bytes": 5353,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-connector/SKILL.md",
+      "previousSha256": "8e3cf0b07d157662d222811019fe01aad8b7a80c055d34f7fdec1f8e611d5e96",
       "bundle": {
         "files": [
           {
@@ -584,32 +583,35 @@
     },
     {
       "path": ".agents/skills/create-external-bot-integration/SKILL.md",
-      "rawPath": "files/.agents/skills/create-external-bot-integration/SKILL.md",
-      "sha256": "44398cb3094e1c65961b5e60a735556c73213e2fd14dfb628b9b4bbefd2223bf",
-      "bytes": 9042,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/.agents/skills/create-external-bot-integration/SKILL.b06c4504c1c0.md",
+      "sha256": "b06c4504c1c0ee52562bb186cd10ee18b59cfb936119e11a752774bb7626d993",
+      "bytes": 9974,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/SKILL.md",
+      "previousSha256": "44398cb3094e1c65961b5e60a735556c73213e2fd14dfb628b9b4bbefd2223bf",
       "bundle": {
         "files": [
           {
             "path": ".agents/skills/create-external-bot-integration/agents/openai.yaml",
             "relPath": "agents/openai.yaml",
-            "rawPath": "files/.agents/skills/create-external-bot-integration/agents/openai.yaml",
-            "sha256": "9d7dffec1c71440f2fe5a5747350c163b289b345a51f899e387e9d3ef03afa05",
-            "bytes": 305,
+            "rawPath": "files/.agents/skills/create-external-bot-integration/agents/openai.74eb189b5f00.yaml",
+            "sha256": "74eb189b5f00a995cd04deb96acd566c20dbbf40d2c048ce678ed4703815412f",
+            "bytes": 322,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/agents/openai.yaml"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/agents/openai.yaml",
+            "previousSha256": "9d7dffec1c71440f2fe5a5747350c163b289b345a51f899e387e9d3ef03afa05"
           },
           {
             "path": ".agents/skills/create-external-bot-integration/references/conformance-tests.md",
             "relPath": "references/conformance-tests.md",
-            "rawPath": "files/.agents/skills/create-external-bot-integration/references/conformance-tests.md",
-            "sha256": "c602cfb72d33d8e0457667352f4c9bfc969035ac8694a29ae129c30609d560ec",
-            "bytes": 13583,
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/conformance-tests.6d3c69a41df9.md",
+            "sha256": "6d3c69a41df9e0ed977518799c2df96897e457eaf8db1e9513a2bf168ed31ae0",
+            "bytes": 19543,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/conformance-tests.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/conformance-tests.md",
+            "previousSha256": "c602cfb72d33d8e0457667352f4c9bfc969035ac8694a29ae129c30609d560ec"
           },
           {
             "path": ".agents/skills/create-external-bot-integration/references/dot-case-study.md",
@@ -624,42 +626,46 @@
           {
             "path": ".agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md",
             "relPath": "references/onboarding-and-prompts.md",
-            "rawPath": "files/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md",
-            "sha256": "ab174a0d12e8aa8ef298e0308f8c6a2e50f40665c9bb2550115920ba2b68fc91",
-            "bytes": 11772,
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.3d12c4e19e67.md",
+            "sha256": "3d12c4e19e67d33f3c3179684503a6e1cd6ebca8c83692c04f7245f76906bf6b",
+            "bytes": 13904,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/onboarding-and-prompts.md",
+            "previousSha256": "ab174a0d12e8aa8ef298e0308f8c6a2e50f40665c9bb2550115920ba2b68fc91"
           },
           {
             "path": ".agents/skills/create-external-bot-integration/references/release-contract.md",
             "relPath": "references/release-contract.md",
-            "rawPath": "files/.agents/skills/create-external-bot-integration/references/release-contract.md",
-            "sha256": "55808c946789d1e6ea6fd34b43effb7204be6be7d5ab7d5720d1509361549611",
-            "bytes": 8513,
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/release-contract.daff7047c7e1.md",
+            "sha256": "daff7047c7e1a77ca723a96bd8440e6732ae0987ee101225b5873b6cbd18022b",
+            "bytes": 10882,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/release-contract.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/release-contract.md",
+            "previousSha256": "55808c946789d1e6ea6fd34b43effb7204be6be7d5ab7d5720d1509361549611"
           },
           {
             "path": ".agents/skills/create-external-bot-integration/references/runner-architecture.md",
             "relPath": "references/runner-architecture.md",
-            "rawPath": "files/.agents/skills/create-external-bot-integration/references/runner-architecture.md",
-            "sha256": "1c340cc9fd46e79a48676bb8c86561834be86d26c7eab4441d6af62eede1d99a",
-            "bytes": 13495,
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/runner-architecture.330cd1cc079a.md",
+            "sha256": "330cd1cc079a561f78f3f3a2192c719b27b91dec23cd84f7b430342e798ada39",
+            "bytes": 16340,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/runner-architecture.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/runner-architecture.md",
+            "previousSha256": "1c340cc9fd46e79a48676bb8c86561834be86d26c7eab4441d6af62eede1d99a"
           },
           {
             "path": ".agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md",
             "relPath": "references/troubleshooting-and-deployment.md",
-            "rawPath": "files/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md",
-            "sha256": "8c473a47d99ebd78f5b1b90097d23a8eafb366816b6582b46e347b4f92322bd9",
-            "bytes": 14720,
+            "rawPath": "files/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.36f2bf472bf8.md",
+            "sha256": "36f2bf472bf8976559746743204bd10ec69bc437468cfb35b9d86c75bd10ad04",
+            "bytes": 16218,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-external-bot-integration/references/troubleshooting-and-deployment.md",
+            "previousSha256": "8c473a47d99ebd78f5b1b90097d23a8eafb366816b6582b46e347b4f92322bd9"
           }
         ],
         "skipped": []
@@ -712,11 +718,12 @@
     },
     {
       "path": ".agents/skills/create-runner-adapter/SKILL.md",
-      "rawPath": "files/.agents/skills/create-runner-adapter/SKILL.md",
-      "sha256": "5d112873f396d4d953afb6eba3337bb2b30ecef8b18d07fc2d2e23abf3e2f26e",
-      "bytes": 5706,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/.agents/skills/create-runner-adapter/SKILL.bad203477362.md",
+      "sha256": "bad203477362e72ec48664841e8eebf3c60dea88531e3b6decf0bf20a89a03fd",
+      "bytes": 5977,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-runner-adapter/SKILL.md",
+      "previousSha256": "5d112873f396d4d953afb6eba3337bb2b30ecef8b18d07fc2d2e23abf3e2f26e",
       "bundle": {
         "files": [],
         "skipped": []
@@ -1651,7 +1658,6 @@
       "bytes": 12910,
       "fetchedAt": "2026-12-29T08:20:14.162Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/honeycomb-tracing/SKILL.md",
-      "previousSha256": "455c06a713467e176d4e3e4cb1e91a056f784faa02541aaf8a1782f29ef94bdf",
       "bundle": {
         "files": [
           {
@@ -2017,7 +2023,6 @@
       "bytes": 6100,
       "fetchedAt": "2026-12-29T08:20:14.162Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prcheckloop/SKILL.md",
-      "previousSha256": "ea5c63f5f8a888b3fb575abbd7982eac7e9d12062f538e0d67796ac36ca98261",
       "bundle": {
         "files": [],
         "skipped": []
@@ -2030,7 +2035,6 @@
       "bytes": 4088,
       "fetchedAt": "2026-12-29T08:20:14.162Z",
       "sourceUrl": "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/prepare-paperclip-pr/SKILL.md",
-      "previousSha256": "53e86a5ae756e817c7bfa5679cb24fcc6edf18ff29de11c8d5ffc0f721bf06f3",
       "bundle": {
         "files": [],
         "skipped": []

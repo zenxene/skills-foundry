@@ -1,7 +1,7 @@
 {
   "key": "coreyhaines31/marketingskills:skills/attribution/SKILL.md",
-  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/attribution/SKILL.md",
-  "rawSha256": "b5614362ac19f5ab3594da1ab85c2ded9601fa932f465b84bb423c1d4a3597a0",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/attribution/SKILL.7c0107d32509.md",
+  "rawSha256": "7c0107d32509a9c6a05bd22504eb8906d75fbbce2088e3a6318eeaec5991e4ee",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
@@ -10,6 +10,7 @@
     "references/by-business-type.md",
     "references/demo-attribution.md",
     "references/first-party-tracking.md",
-    "references/measurement-paradigms.md"
+    "references/measurement-paradigms.md",
+    "references/pause-test.md"
   ]
 }

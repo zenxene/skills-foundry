@@ -6,12 +6,17 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-runner-adapter/SKILL.md"
 source_path: ".agents/skills/create-runner-adapter/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "5d112873f396d4d953afb6eba3337bb2b30ecef8b18d07fc2d2e23abf3e2f26e"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "bad203477362e72ec48664841e8eebf3c60dea88531e3b6decf0bf20a89a03fd"
 curated_by: rules-v1
 safety_flags: []
 ---
 # Add a native Runner adapter
+
+For a personal agent such as Dot, Grok Bot or Muse, first use
+[create-external-bot-integration](../create-external-bot-integration/SKILL.md)
+to define direct access and two-way delivery. Use this skill for any new
+native harness support its managed assignments require.
 
 Use this skill to add a harness to the **new, native Paperclip Runner** execution
 system. Here, adapter means the provider translation and launch integration

@@ -2,8 +2,8 @@
   "fullName": "coreyhaines31/marketingskills",
   "htmlUrl": "https://github.com/coreyhaines31/marketingskills",
   "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-  "stars": 67692,
-  "forks": 10154,
+  "stars": 69508,
+  "forks": 10433,
   "topics": [
     "agent-skills",
     "ai-agents",
@@ -26,7 +26,7 @@
     "seo",
     "skill-md"
   ],
-  "score": 84.7,
+  "score": 84.5,
   "license": "MIT",
   "licenseFile": {
     "path": "LICENSE",
@@ -37,7 +37,7 @@
   "defaultBranch": "main",
   "treeTruncated": false,
   "firstCollectedAt": "2026-12-14T15:39:19.267Z",
-  "lastCollectedAt": "2026-12-22T07:33:04.480Z",
+  "lastCollectedAt": "2026-12-30T07:54:27.483Z",
   "skills": [
     {
       "path": "skills/ab-testing/SKILL.md",
@@ -628,22 +628,24 @@
     },
     {
       "path": "skills/analytics/SKILL.md",
-      "rawPath": "files/skills/analytics/SKILL.md",
-      "sha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24",
-      "bytes": 18317,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/analytics/SKILL.dc6dd07a1499.md",
+      "sha256": "dc6dd07a1499ea823a6a2f8c1c3bfd8a03429b7972063958c21c670230c6c0aa",
+      "bytes": 18668,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md",
+      "previousSha256": "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24",
       "bundle": {
         "files": [
           {
             "path": "skills/analytics/evals/evals.json",
             "relPath": "evals/evals.json",
-            "rawPath": "files/skills/analytics/evals/evals.json",
-            "sha256": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59",
-            "bytes": 8819,
+            "rawPath": "files/skills/analytics/evals/evals.64ca0375fb14.json",
+            "sha256": "64ca0375fb14b0b487f71241fb8192851c906aff6193d43ffc934bbc7afa0cf1",
+            "bytes": 8912,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/evals/evals.json"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/evals/evals.json",
+            "previousSha256": "526f4bf20cedca26906dd0c3dfb6ae67de3f5b17977eb426820ca406c5ce0e59"
           },
           {
             "path": "skills/analytics/references/event-library.md",
@@ -668,12 +670,13 @@
           {
             "path": "skills/analytics/references/gtm-implementation.md",
             "relPath": "references/gtm-implementation.md",
-            "rawPath": "files/skills/analytics/references/gtm-implementation.md",
-            "sha256": "0b161102de710c978cc2ac52c78c79f32e184bc028aa946eba18e777d7a60d64",
-            "bytes": 8413,
+            "rawPath": "files/skills/analytics/references/gtm-implementation.b88b4bf584c6.md",
+            "sha256": "b88b4bf584c63ef08208c16b01c99e233568a14e8f483d6c19b9418721c190a3",
+            "bytes": 10342,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/references/gtm-implementation.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/references/gtm-implementation.md",
+            "previousSha256": "0b161102de710c978cc2ac52c78c79f32e184bc028aa946eba18e777d7a60d64"
           }
         ],
         "skipped": []
@@ -754,11 +757,12 @@
     },
     {
       "path": "skills/attribution/SKILL.md",
-      "rawPath": "files/skills/attribution/SKILL.md",
-      "sha256": "b5614362ac19f5ab3594da1ab85c2ded9601fa932f465b84bb423c1d4a3597a0",
-      "bytes": 24348,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/attribution/SKILL.7c0107d32509.md",
+      "sha256": "7c0107d32509a9c6a05bd22504eb8906d75fbbce2088e3a6318eeaec5991e4ee",
+      "bytes": 24484,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/SKILL.md",
+      "previousSha256": "b5614362ac19f5ab3594da1ab85c2ded9601fa932f465b84bb423c1d4a3597a0",
       "bundle": {
         "files": [
           {
@@ -820,6 +824,16 @@
             "executable": false,
             "fetchedAt": "2026-12-14T15:39:19.267Z",
             "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/references/measurement-paradigms.md"
+          },
+          {
+            "path": "skills/attribution/references/pause-test.md",
+            "relPath": "references/pause-test.md",
+            "rawPath": "files/skills/attribution/references/pause-test.md",
+            "sha256": "c285a15adcaa173eff45ea546628c79be4ebfa07b2081407499857f4cc82a536",
+            "bytes": 5789,
+            "executable": false,
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/attribution/references/pause-test.md"
           }
         ],
         "skipped": []
@@ -827,22 +841,24 @@
     },
     {
       "path": "skills/churn-prevention/SKILL.md",
-      "rawPath": "files/skills/churn-prevention/SKILL.e25f568aaa0c.md",
-      "sha256": "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02",
-      "bytes": 20510,
-      "fetchedAt": "2026-12-15T20:20:23.818Z",
+      "rawPath": "files/skills/churn-prevention/SKILL.fccc064c829b.md",
+      "sha256": "fccc064c829b09fdc35f423c0306b6ddd4068226e4841df1747c60910707e30e",
+      "bytes": 21159,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md",
+      "previousSha256": "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02",
       "bundle": {
         "files": [
           {
             "path": "skills/churn-prevention/evals/evals.json",
             "relPath": "evals/evals.json",
-            "rawPath": "files/skills/churn-prevention/evals/evals.json",
-            "sha256": "eb841b9f5f82700dee83a63cb9ba4c5a8c3ec4eeaba87854116b7bb5a364a2ef",
-            "bytes": 9636,
+            "rawPath": "files/skills/churn-prevention/evals/evals.43db0ad2d751.json",
+            "sha256": "43db0ad2d751ef60fc1ce96d340a281098889435352929956cae9ea581acb088",
+            "bytes": 14105,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/evals/evals.json"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/evals/evals.json",
+            "previousSha256": "eb841b9f5f82700dee83a63cb9ba4c5a8c3ec4eeaba87854116b7bb5a364a2ef"
           },
           {
             "path": "skills/churn-prevention/references/cancel-flow-patterns.md",
@@ -864,6 +880,16 @@
             "executable": false,
             "fetchedAt": "2026-12-14T15:39:19.267Z",
             "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/references/dunning-playbook.md"
+          },
+          {
+            "path": "skills/churn-prevention/references/retention-math.md",
+            "relPath": "references/retention-math.md",
+            "rawPath": "files/skills/churn-prevention/references/retention-math.md",
+            "sha256": "268eeea05f0617155fbed2bd42198c28da9218dbc59bd83a5af05c6e94a17b42",
+            "bytes": 9977,
+            "executable": false,
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/references/retention-math.md"
           }
         ],
         "skipped": []
@@ -904,12 +930,12 @@
     },
     {
       "path": "skills/cold-email/SKILL.md",
-      "rawPath": "files/skills/cold-email/SKILL.700e1934e183.md",
-      "sha256": "700e1934e183e0963b910b95904ed3d82d8793ea57cd38d9fe821cec95238404",
-      "bytes": 25300,
-      "fetchedAt": "2026-12-22T07:33:04.480Z",
+      "rawPath": "files/skills/cold-email/SKILL.00e5df3618a4.md",
+      "sha256": "00e5df3618a439166d1f7be626f3c5f204746f1c6e66d94268ddedde58686faf",
+      "bytes": 25599,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/SKILL.md",
-      "previousSha256": "813e883177135dc14b6418183355ab3b22bda105dd2bb8b91e7e1f2b0c7fed45",
+      "previousSha256": "700e1934e183e0963b910b95904ed3d82d8793ea57cd38d9fe821cec95238404",
       "bundle": {
         "files": [
           {
@@ -1032,12 +1058,13 @@
           {
             "path": "skills/cold-email/references/reply-handling.md",
             "relPath": "references/reply-handling.md",
-            "rawPath": "files/skills/cold-email/references/reply-handling.md",
-            "sha256": "d2c3f63986541abe7b281b1042336d554d2d955b2233099bb4f0c6b70bab4285",
-            "bytes": 6103,
+            "rawPath": "files/skills/cold-email/references/reply-handling.948a6147d7d8.md",
+            "sha256": "948a6147d7d8a35d30bcc3435475afb6531e97e7c32250dda194d33421741927",
+            "bytes": 6662,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/references/reply-handling.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/references/reply-handling.md",
+            "previousSha256": "d2c3f63986541abe7b281b1042336d554d2d955b2233099bb4f0c6b70bab4285"
           },
           {
             "path": "skills/cold-email/references/sending-ops.md",
@@ -3548,12 +3575,12 @@
     },
     {
       "path": "skills/prospecting/SKILL.md",
-      "rawPath": "files/skills/prospecting/SKILL.aa251d29834c.md",
-      "sha256": "aa251d29834c736cc61490910e36faca9d9b8f9f2b42801ea1651e124ba487a4",
-      "bytes": 25194,
-      "fetchedAt": "2026-12-22T07:33:04.480Z",
+      "rawPath": "files/skills/prospecting/SKILL.4345dd91d801.md",
+      "sha256": "4345dd91d8014e6f0054b0a2672268aa1903a33304511b7c5c3cc81c7aec078f",
+      "bytes": 25309,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/prospecting/SKILL.md",
-      "previousSha256": "d8e9880a180c261ba570d0c3a3361e7c6495fd3dd219f551dab847e1e2951c4a",
+      "previousSha256": "aa251d29834c736cc61490910e36faca9d9b8f9f2b42801ea1651e124ba487a4",
       "bundle": {
         "files": [
           {
@@ -3901,11 +3928,12 @@
     },
     {
       "path": "skills/reverse-engineer-marketing/SKILL.md",
-      "rawPath": "files/skills/reverse-engineer-marketing/SKILL.md",
-      "sha256": "94d6c05325429d4de25397c634ba2146652b53e8bf06b22ec982d16462967f33",
+      "rawPath": "files/skills/reverse-engineer-marketing/SKILL.c656fbc21400.md",
+      "sha256": "c656fbc214000dc3e21d6e4b9da5a2e5918fd7db8a76bfae6262f9f6bbd6ab80",
       "bytes": 29102,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/SKILL.md",
+      "previousSha256": "94d6c05325429d4de25397c634ba2146652b53e8bf06b22ec982d16462967f33",
       "bundle": {
         "files": [
           {
@@ -4341,12 +4369,13 @@
           {
             "path": "skills/reverse-engineer-marketing/scripts/teardown.mjs",
             "relPath": "scripts/teardown.mjs",
-            "rawPath": "files/skills/reverse-engineer-marketing/scripts/teardown.mjs",
-            "sha256": "3c2e5f7f553d188a0eb94c96a377eb8d63d6d9e5510138d40aac1b3418a49841",
-            "bytes": 107386,
+            "rawPath": "files/skills/reverse-engineer-marketing/scripts/teardown.086d8c37d84c.mjs",
+            "sha256": "086d8c37d84cd028f4c357215cb62b49c68d3bbae468c6ba9f37f012c839aabf",
+            "bytes": 107603,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/scripts/teardown.mjs"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/scripts/teardown.mjs",
+            "previousSha256": "3c2e5f7f553d188a0eb94c96a377eb8d63d6d9e5510138d40aac1b3418a49841"
           }
         ],
         "skipped": []
@@ -4354,22 +4383,24 @@
     },
     {
       "path": "skills/revops/SKILL.md",
-      "rawPath": "files/skills/revops/SKILL.md",
-      "sha256": "1137132113c60d6fa438a059846d1ad56f3e86b38d7927c07f2b7ac8dc41dd61",
-      "bytes": 17252,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "rawPath": "files/skills/revops/SKILL.5311fc50ce8f.md",
+      "sha256": "5311fc50ce8fa234044bd939c75c509b147fdac9cadbe771a273824470cac3a9",
+      "bytes": 17815,
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/SKILL.md",
+      "previousSha256": "1137132113c60d6fa438a059846d1ad56f3e86b38d7927c07f2b7ac8dc41dd61",
       "bundle": {
         "files": [
           {
             "path": "skills/revops/evals/evals.json",
             "relPath": "evals/evals.json",
-            "rawPath": "files/skills/revops/evals/evals.json",
-            "sha256": "0585ce2e5c07193819e1ab6c7f5f52ffeb8ebe0893b16950fc0cc297138ccb51",
-            "bytes": 8543,
+            "rawPath": "files/skills/revops/evals/evals.42536047ee5a.json",
+            "sha256": "42536047ee5a602feb80682f83a07e0b75c9d0dee1f1789af00e74de91f88885",
+            "bytes": 16850,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/evals/evals.json"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/evals/evals.json",
+            "previousSha256": "0585ce2e5c07193819e1ab6c7f5f52ffeb8ebe0893b16950fc0cc297138ccb51"
           },
           {
             "path": "skills/revops/references/automation-playbooks.md",
@@ -4390,6 +4421,16 @@
             "executable": false,
             "fetchedAt": "2026-12-14T15:39:19.267Z",
             "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/inbound-routing.md"
+          },
+          {
+            "path": "skills/revops/references/lead-response.md",
+            "relPath": "references/lead-response.md",
+            "rawPath": "files/skills/revops/references/lead-response.md",
+            "sha256": "cc3ea16f07a593b5efd7146615253828e7bcf7c7325cab5d53c0a6211241be64",
+            "bytes": 7634,
+            "executable": false,
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/lead-response.md"
           },
           {
             "path": "skills/revops/references/lifecycle-definitions.md",
@@ -4414,12 +4455,13 @@
           {
             "path": "skills/revops/references/routing-rules.md",
             "relPath": "references/routing-rules.md",
-            "rawPath": "files/skills/revops/references/routing-rules.md",
-            "sha256": "9057c207550ff289e84d6b25ca9d38b436c98a517e0aa4f30c2ff8f09f5d8370",
-            "bytes": 6792,
+            "rawPath": "files/skills/revops/references/routing-rules.35aa3ed1a2f9.md",
+            "sha256": "35aa3ed1a2f916d471b9f6eaeaf7dfdd764ff90c37ccf116e124c3cf10d01dbe",
+            "bytes": 8553,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/routing-rules.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/revops/references/routing-rules.md",
+            "previousSha256": "9057c207550ff289e84d6b25ca9d38b436c98a517e0aa4f30c2ff8f09f5d8370"
           },
           {
             "path": "skills/revops/references/scoring-models.md",
@@ -4520,11 +4562,12 @@
     },
     {
       "path": "skills/schema/SKILL.md",
-      "rawPath": "files/skills/schema/SKILL.md",
-      "sha256": "673fa46bad2f2d4649955c473b11778bd2d258317662df670b31414e28725a84",
+      "rawPath": "files/skills/schema/SKILL.c776671124cf.md",
+      "sha256": "c776671124cffa8788ac62cac4dda87ab56c6985abf483d3e907b217ed22de67",
       "bytes": 6914,
-      "fetchedAt": "2026-12-14T15:39:19.267Z",
+      "fetchedAt": "2026-12-30T07:54:27.483Z",
       "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/schema/SKILL.md",
+      "previousSha256": "673fa46bad2f2d4649955c473b11778bd2d258317662df670b31414e28725a84",
       "bundle": {
         "files": [
           {
@@ -4540,12 +4583,13 @@
           {
             "path": "skills/schema/references/schema-examples.md",
             "relPath": "references/schema-examples.md",
-            "rawPath": "files/skills/schema/references/schema-examples.md",
-            "sha256": "9b093bce816fac8494c8ccfd588eeb0c00e1308fe99bb46388ff222664ed94be",
-            "bytes": 9298,
+            "rawPath": "files/skills/schema/references/schema-examples.b3f9f787d552.md",
+            "sha256": "b3f9f787d5529da2d2d619cf729e3be7c8973e9ed4ffed9bd9e6269479ea18df",
+            "bytes": 10765,
             "executable": false,
-            "fetchedAt": "2026-12-14T15:39:19.267Z",
-            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/schema/references/schema-examples.md"
+            "fetchedAt": "2026-12-30T07:54:27.483Z",
+            "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/schema/references/schema-examples.md",
+            "previousSha256": "9b093bce816fac8494c8ccfd588eeb0c00e1308fe99bb46388ff222664ed94be"
           }
         ],
         "skipped": []

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "morluto/rea"
 source_url: "https://github.com/morluto/rea/blob/main/.cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
 source_path: ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "b8b7ab673080e250de60faa9991b75d78454f00e54237fd7db242b81bd287e6f"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "71ffd888a938cfee7b26a21b5bc318e4a8f4161223974be459711469db5c1f40"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -384,10 +384,12 @@ REA could not recognize the format, continue with read-only inspection.
    does not establish plaintext, compression or encryption.
    Run `inspect_file_strings` for printable UTF-8 and UTF-16 strings with
    their file offsets; a string is a byte pattern, not a parsed field.
+   Run `read_file_bytes` for the exact bytes at a file offset, up to 1,042,022 at a
+   time, such as the header after `details.leading_bytes`.
    Use `inspect_yara_matches` when rules apply. Open with `raw-binary` only for
    headerless machine code with a known architecture and entry point.
 3. When REA has no tool for the next step, continue with read-only local
-   means, such as a hex dump or a short script that reads the file.
+   means, such as a short script that reads the file.
    Never run the target. Compare several samples and any known inputs, such as
    sources or build settings, before naming a field.
 4. Cite offsets and the SHA-256, and label each fact observed, derived or

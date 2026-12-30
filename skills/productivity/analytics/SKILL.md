@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/analytics/SKILL.md"
 source_path: "skills/analytics/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "4b22b0ff4faa00f61181f4fee37fe864c796187a4b9b41af4c757ec2a9e46d24"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "dc6dd07a1499ea823a6a2f8c1c3bfd8a03429b7972063958c21c670230c6c0aa"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -340,8 +340,8 @@ Include source, cohort dates, follow-up window, visitors, buyers, conversion rat
 - User deletion capabilities
 
 ### Implementation
-- Use consent mode (wait for consent)
-- IP anonymization
+- Use Consent Mode with all four signals (`ad_storage`, `ad_user_data`, `ad_personalization`, `analytics_storage`), and require consent on non-Google tags, which GTM otherwise fires even when consent is denied. See [references/gtm-implementation.md](references/gtm-implementation.md#consent-management)
+- IP anonymization in tools that store IP addresses (not needed in GA4, which doesn't log or store them)
 - Only collect what you need
 - Integrate with consent management platform
 

@@ -1,12 +1,13 @@
 {
   "key": "coreyhaines31/marketingskills:skills/churn-prevention/SKILL.md",
-  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/churn-prevention/SKILL.e25f568aaa0c.md",
-  "rawSha256": "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02",
+  "rawPath": "raw/coreyhaines31__marketingskills/files/skills/churn-prevention/SKILL.fccc064c829b.md",
+  "rawSha256": "fccc064c829b09fdc35f423c0306b6ddd4068226e4841df1747c60910707e30e",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
     "evals/evals.json",
     "references/cancel-flow-patterns.md",
-    "references/dunning-playbook.md"
+    "references/dunning-playbook.md",
+    "references/retention-math.md"
   ]
 }

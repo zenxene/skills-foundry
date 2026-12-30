@@ -6,14 +6,17 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-agent-adapter/SKILL.md"
 source_path: ".agents/skills/create-agent-adapter/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "c6eece6ed7303f5464eb8adecd28f77953906e7a300b0f4052108445fc0747d4"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "4a0ed94553a51fb30f47612069402e0fc58a61a8fe2fd389124485ba3621c26c"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:dangerous-command"]
 ---
 > Safety flags (automated scan; review manually before use): medium touches credential file paths (SKILL.md); medium dynamic code execution (eval/exec) (SKILL.md)
 
 # Creating a Paperclip Agent Adapter
+
+For an existing personal agent that can also initiate requests from its own
+conversation, start with [create-external-bot-integration](../create-external-bot-integration/SKILL.md).
 
 An adapter bridges Paperclip's orchestration layer to a specific AI agent runtime (Claude Code, Codex CLI, a custom process, an HTTP endpoint, etc.). Each adapter is a self-contained package that provides implementations for **three consumers**: the server, the UI, and the CLI.
 

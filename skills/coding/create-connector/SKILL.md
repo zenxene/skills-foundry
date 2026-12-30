@@ -6,12 +6,16 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/.agents/skills/create-connector/SKILL.md"
 source_path: ".agents/skills/create-connector/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "8e3cf0b07d157662d222811019fe01aad8b7a80c055d34f7fdec1f8e611d5e96"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "b2e89a0da14ccfe0827f3b3f5c16355db450764d6ef8bf58b2fdcc547ef59191"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
 # Create a Paperclip Connector
+
+For an existing personal agent joining the company as a named participant,
+use [create-external-bot-integration](../create-external-bot-integration/SKILL.md).
+This workflow applies to an app supplying tools or channels to agents.
 
 Build a Paperclip connector so it works the way a user expects — not just by wrapping the first MCP URL you find.
 

@@ -6,10 +6,10 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/churn-prevention/SKILL.md"
 source_path: "skills/churn-prevention/SKILL.md"
-collected_at: "2026-12-15T20:20:23.818Z"
-raw_sha256: "e25f568aaa0c0b15479326a43f36c6e0de4ddd8780abcd2daef9b676c3117c02"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "fccc064c829b09fdc35f423c0306b6ddd4068226e4841df1747c60910707e30e"
 curated_by: rules-v1
-safety_flags: ["medium:external-request","low:external-request","low:external-request","low:external-request"]
+safety_flags: ["medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
 > Safety flags (automated scan; review manually before use): medium contains webhook/messaging endpoints (references/dunning-playbook.md)
 
@@ -356,13 +356,17 @@ For the complete dunning playbook with provider-specific setup, see [references/
 
 | Metric | Formula | Target |
 |--------|---------|--------|
-| Monthly churn rate | Churned customers / Start-of-month customers | <5% B2C, <2% B2B |
-| Revenue churn (net) | (Lost MRR - Expansion MRR) / Start MRR | Negative (net expansion) |
+| Monthly churn rate | Start-of-month customers who left / Start-of-month customers | <5% B2C, <2% B2B |
+| Revenue churn (net) | (Churned MRR + Contraction MRR - Expansion MRR) / Start MRR | Negative (net expansion) |
+| Gross revenue retention (GRR) | (Start MRR - Churned MRR - Contraction MRR) / Start MRR | Your own trend, by segment |
+| Net revenue retention (NRR) | 1 - Revenue churn (net) | Over 100% (net expansion) |
 | Cancel flow save rate | Saved / Total cancel sessions | 25-35% |
 | Offer acceptance rate | Accepted offers / Shown offers | 15-25% |
 | Pause reactivation rate | Reactivated / Total paused | 60-80% |
 | Dunning recovery rate | Recovered / Total failed payments | 50-60% |
 | Time to cancel | Days from first churn signal to cancel | Track trend |
+
+Leave customers who joined during the period out of every churn and retention rate, and don't multiply monthly churn by 12 to get an annual figure. A save rate counts accepted offers, not customers kept because of them. For worked examples, annual contracts, why billing tools disagree, and measuring a save flow against a control group, see [references/retention-math.md](references/retention-math.md).
 
 ### Cohort Analysis
 

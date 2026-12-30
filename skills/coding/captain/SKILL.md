@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/captain/SKILL.md"
 source_path: "captain/SKILL.md"
-collected_at: "2026-12-29T08:20:14.162Z"
-raw_sha256: "4cc765e423712ebc5a80da711d5c5d4162dc3117aef5c8064409e47142e56cdd"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "5747adebbd03c5505ab293d2b9ac8421bbc0baebd54ae3a1291e777b6eff8847"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -37,7 +37,7 @@ Then copy rules 1, 4, 5 and 6 into `CREW.md` with the repository, the base branc
 
 2. **Finish before you start.** With more than 10 finished changes waiting to land, start nothing new. Exceptions: the owner's own systems, a stuck release and data at risk: add `exception: "<why it can't wait>"` after `worker` in the last line of the program.
 
-3. **The daily limit comes first, and the number of workers follows from it.** What's left of today's money, divided by what a worker usually costs, is how many can run. Start every worker with the program below, never any other way. Past some number, workers mostly retest each other's changes; then land what waits instead.
+3. **The daily limit comes first, and the number of workers follows from it.** What's left of today's money, divided by what a worker usually costs, is how many can run. Start every worker with the program below, never any other way.
 
 4. **Fix what hits a real user.** Before you open a bug, write down who hit it and what it cost them. If nobody did, note it in one line and move on. Upkeep work gets a number to reach and an end, or it isn't started.
 
@@ -47,7 +47,7 @@ Then copy rules 1, 4, 5 and 6 into `CREW.md` with the repository, the base branc
 
 7. **Rules fit on one page.** A new rule replaces an old one. Save shared rules at most once a day, because every thread reads them again after each save.
 
-8. **One coordinator, few managers.** One Captain per goal, and workers don't run workers. A worker writes to the Captain with a decision it needs, a blocker or its result, and nothing else. The Captain brings the owner only what the owner alone can decide: what's on the table, your pick, what it costs and how to undo it. Never archive a thread that still has an open pull request.
+8. **One coordinator, few managers.** One Captain per goal, and workers don't run workers. A worker writes to the Captain with a decision it needs, a blocker or its result, and nothing else. The Captain brings the owner only what the owner alone can decide: what's on the table, your pick, what it costs and how to undo it. Ask early, in your message, and go on with everything the answer doesn't touch: a question box would hold all of it up until the owner is back. Never archive a thread that still has an open pull request.
 
 ## Start a worker
 

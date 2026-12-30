@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/SKILL.md"
 source_path: "SKILL.md"
-collected_at: "2026-12-25T07:40:02.666Z"
-raw_sha256: "e1d19f226784d86f966b14eaf5a6765aeb121352823482c0cda8a82fd616e355"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "db1dcc6dbeed342902e9b9fda358c336bd61ad22fa65b3097ef743a7acfb3e97"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:external-request","medium:dangerous-command","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -146,7 +146,7 @@ Generic “second opinion”, “outside review”, or “cross-model review” 
 - User asks to import cookies for authenticated testing → invoke `/setup-browser-cookies` (fallback browser; Aside already has the sessions)
 - User asks to share the browser with another agent, "pair OpenClaw/Codex with my browser" → invoke `/pair-agent` (fallback browser)
 - User asks to codify or save the last `/scrape` as a reusable skill → invoke `/skillify` (fallback browser)
-- User asks about page speed, web performance regression → invoke `/benchmark`; model or skill benchmarks → invoke `/benchmark-models`
+- User asks about page speed, slow code to speed up, web performance regression → invoke `/benchmark`; model or skill benchmarks → invoke `/benchmark-models`
 - User asks to plan, preregister, price or pilot a paid eval → invoke `/eval-plan`
 - User asks to run a suite, build or eval on Ubicloud → invoke `/ubicloud`
 - User asks whether agents burn money, or to find or stop runaway threads → invoke `/runaway-stopper`

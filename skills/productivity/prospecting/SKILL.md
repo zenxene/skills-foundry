@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/prospecting/SKILL.md"
 source_path: "skills/prospecting/SKILL.md"
-collected_at: "2026-12-22T07:33:04.480Z"
-raw_sha256: "aa251d29834c736cc61490910e36faca9d9b8f9f2b42801ea1651e124ba487a4"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "4345dd91d8014e6f0054b0a2672268aa1903a33304511b7c5c3cc81c7aec078f"
 curated_by: rules-v1
 safety_flags: ["medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -129,7 +129,7 @@ These apply to every branch. **Read first, every engagement.**
 
 1. **No bulk scraping** of LinkedIn, Google Maps, paywalled sites, or rate-limited APIs. Browser is an assisted research tool, not a scraper.
 2. **No CAPTCHA, login wall, or bot protection bypass.** If a site requires it, work with what's publicly visible.
-3. **Public business contact channels only.** Use info@, hello@, contact@, and named-role emails (founder, owner) where they're published on the business's own site. Personal/private emails require a lawful basis (existing relationship, opt-in, etc.).
+3. **Public business contact channels only.** Use named-role emails (founder, owner) where they're published on the business's own site. Skip role addresses (info@, hello@, contact@) unless they're approved for a specific campaign or a Local SMB publishes one as its main contact. Personal/private emails require a lawful basis (existing relationship, opt-in, etc.).
 4. **GDPR / CAN-SPAM / CASL aware.** Capture and retain the source URL and date for every contact you add to a list — required for downstream outreach compliance.
 5. **No reselling extracted data** from Google Maps, LinkedIn, or any platform whose terms prohibit it. List building for the user's own outreach is fine; productizing the list to sell is not.
 6. **Rate limit yourself.** Even on public sources, space requests. Don't fingerprint as a bot.

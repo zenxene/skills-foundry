@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/schema/SKILL.md"
 source_path: "skills/schema/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "673fa46bad2f2d4649955c473b11778bd2d258317662df670b31414e28725a84"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "c776671124cffa8788ac62cac4dda87ab56c6985abf483d3e907b217ed22de67"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request"]
 ---

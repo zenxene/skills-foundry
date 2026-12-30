@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "coreyhaines31/marketingskills"
 source_url: "https://github.com/coreyhaines31/marketingskills/blob/main/skills/reverse-engineer-marketing/SKILL.md"
 source_path: "skills/reverse-engineer-marketing/SKILL.md"
-collected_at: "2026-12-14T15:39:19.267Z"
-raw_sha256: "94d6c05325429d4de25397c634ba2146652b53e8bf06b22ec982d16462967f33"
+collected_at: "2026-12-30T07:54:27.483Z"
+raw_sha256: "c656fbc214000dc3e21d6e4b9da5a2e5918fd7db8a76bfae6262f9f6bbd6ab80"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","low:external-request","low:external-request"]
 ---
