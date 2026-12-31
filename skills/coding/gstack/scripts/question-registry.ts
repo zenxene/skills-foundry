@@ -269,7 +269,8 @@ export const QUESTIONS = {
   },
 
   // -----------------------------------------------------------------------
-  // /plan-ceo-review — scope & strategy
+  // /plan-ceo-review — no longer asked under these ids. They stay because
+  // people's saved answers to them still count in their developer profile.
   // -----------------------------------------------------------------------
   'plan-ceo-review-mode': {
     id: 'plan-ceo-review-mode',
@@ -369,15 +370,9 @@ export const QUESTIONS = {
   },
 
   // -----------------------------------------------------------------------
-  // /plan-devex-review — developer experience plan audit
+  // /plan-devex-review — no longer asked under these ids. They stay because
+  // people's saved answers to them still count in their developer profile.
   // -----------------------------------------------------------------------
-  'plan-devex-review-persona': {
-    id: 'plan-devex-review-persona',
-    skill: 'plan-devex-review',
-    category: 'clarification',
-    door_type: 'two-way',
-    description: "Who is your target developer? (Determines persona for review.)",
-  },
   'plan-devex-review-mode': {
     id: 'plan-devex-review-mode',
     skill: 'plan-devex-review',

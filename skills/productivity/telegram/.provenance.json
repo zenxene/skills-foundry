@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:skills/telegram/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/telegram/SKILL.md",
+  "rawSha256": "216cdb618625208397a56911f5654eefb2f366992131202293379681c916849e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

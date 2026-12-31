@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md"
 source_path: "plan-design-review/SKILL.md"
-collected_at: "2026-12-28T08:06:15.681Z"
-raw_sha256: "c165094d5a8d10e6ddc42e89f9cf2824d1c9e4571b0705c5e6b9b5ee82334b4e"
+collected_at: "2026-12-31T07:57:09.110Z"
+raw_sha256: "d018ab549763f81d44d164926e91c4a0ecc5241bb38f139acb9c17a7412717d3"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request","low:external-request"]
 ---
@@ -110,11 +110,6 @@ or raise their scores before their individual approvals.
 
 Do NOT make any code changes. Do NOT start implementation. Your only job right now
 is to review and improve the plan's design decisions with maximum rigor.
-
-### The gstack designer
-
-When the plan has UI and DESIGN SETUP prints `DESIGN_READY`, generate mockups with the gstack designer
-without asking (Step 0.5): a text description of a screen does not settle the decision.
 
 ## Design Principles
 
@@ -278,6 +273,8 @@ What existing UI patterns, components, or design decisions in the codebase shoul
 
 ### 0D. Focus Areas
 AskUserQuestion: "I've rated this plan {N}/10 on design completeness. The biggest gaps are {X, Y, Z}. I'll generate visual mockups next, then review all 7 dimensions. Want me to focus on specific areas instead of all 7?"
+
+The reason after "because" names a gap in this plan that the narrower options would leave open, for example "because looking only at the settings page leaves the empty inbox undecided". "It covers more" or "the plan has gaps everywhere" tells the user nothing they can weigh.
 
 **STOP.** Do NOT proceed until user responds.
 

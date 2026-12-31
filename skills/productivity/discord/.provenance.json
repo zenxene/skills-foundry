@@ -1,0 +1,9 @@
+{
+  "key": "paperclipai/paperclip:skills/discord/SKILL.md",
+  "rawPath": "raw/paperclipai__paperclip/files/skills/discord/SKILL.md",
+  "rawSha256": "a412841084a268c048e941c1faec58e904cc21ea6eef8a0346834b842fb29659",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md"
+  ]
+}

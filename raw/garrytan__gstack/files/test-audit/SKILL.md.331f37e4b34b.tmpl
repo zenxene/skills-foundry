@@ -1,0 +1,36 @@
+---
+name: test-audit
+preamble-tier: 2
+version: 2.0.0
+description: |
+  Find tests that prove nothing or only repeat another one, and code that only
+  tests still use. Changes nothing until you say so. Use for /test-audit. (gstack)
+triggers:
+  - audit the test suite
+  - find low-value tests
+  - prune useless tests
+allowed-tools:
+  - Bash
+  - Read
+  - Write
+  - Edit
+  - Glob
+  - Grep
+  - AskUserQuestion
+---
+
+{{PREAMBLE}}
+
+# /test-audit
+
+Find the tests that prove nothing or only repeat another one, in the whole suite or the part the user names. A few you can prove beat a long list, and none is a good answer. Change nothing until the user says so. If nobody can answer, the list is the result.
+
+**1. Read every test and ask what would make it fail.** Look for a check that can't fail or never runs, one that compares the code with itself or with its own stand-in, one that is wider than what its name says, and two tests with one name. Look also for code that only a test still uses: that test and that code go on the list together, even when the test itself works.
+
+**2. Prove it by breaking things,** in a copy outside the repository. Break what the test says it protects: if the suite stays green, it protects nothing. Before you call a test useless or a repeat, break each thing that it alone might catch. If only this test fails, it stays, however odd it looks. A comment or the history may say which fault it was written for.
+
+**3. Decide.** Repair a test with a good purpose and a bad check. Remove one whose purpose is gone or that another test fully covers.
+
+**4. Tell the user,** for each test: the file, its name, what is wrong with it, what you broke and what happened, and remove or repair. Then the ones that look weak but stay, with the fault only they catch. Say what you didn't get to.
+
+**5. After a yes,** remove those tests with the code only they use, unless people outside the repository can reach that code: ask about that one. Repair the others, and see each fail on the fault it is for. Then break everything from step 2 again: the suite must catch all it caught before. Don't commit.

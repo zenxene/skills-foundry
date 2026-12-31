@@ -1,14 +1,11 @@
 {
   "key": "garrytan/gstack:retro/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/retro/SKILL.7db2428f5f8d.md",
-  "rawSha256": "7db2428f5f8d68c4a25c5eaf95f67baf5afffed43efc1ac6dae25a38b753a2ad",
+  "rawPath": "raw/garrytan__gstack/files/retro/SKILL.57acf4df61d4.md",
+  "rawSha256": "57acf4df61d45be38a746f33038cf9cfd408714a8bb18c2edafe67f13eb55ef3",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
-    "sections/manifest.json",
     "sections/preamble.md",
-    "sections/report-format.md",
-    "sections/report-format.md.tmpl",
     "SKILL.md.tmpl"
   ]
 }

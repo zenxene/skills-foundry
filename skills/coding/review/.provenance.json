@@ -1,21 +1,17 @@
 {
   "key": "garrytan/gstack:review/SKILL.md",
-  "rawPath": "raw/garrytan__gstack/files/review/SKILL.9e32334780aa.md",
-  "rawSha256": "9e32334780aa0333ee69d023a2522809ad8fcad799f187fad874e691fee59de7",
+  "rawPath": "raw/garrytan__gstack/files/review/SKILL.7be878545d57.md",
+  "rawSha256": "7be878545d577039d4eaa532d7041dde7a46f81c94854d02a80581c33dc02671",
   "generatedBy": "curate.mjs",
   "files": [
     "SKILL.md",
     "gate-integrity.md",
     "greptile-triage.md",
     "second-look.md",
-    "sections/edge-case-audit.md",
-    "sections/edge-case-audit.md.tmpl",
     "sections/manifest.json",
-    "sections/preamble.md",
-    "sections/review-army.md",
-    "sections/review-army.md.tmpl",
+    "sections/repair-check.md",
+    "sections/repair-check.md.tmpl",
     "SKILL.md.tmpl",
-    "specialists/cross-cutting.md",
     "TODOS-format.md"
   ]
 }
