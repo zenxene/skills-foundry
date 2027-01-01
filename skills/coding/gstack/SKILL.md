@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/SKILL.md"
 source_path: "SKILL.md"
-collected_at: "2026-12-30T07:54:27.483Z"
-raw_sha256: "db1dcc6dbeed342902e9b9fda358c336bd61ad22fa65b3097ef743a7acfb3e97"
+collected_at: "2027-01-01T08:18:00.495Z"
+raw_sha256: "ec98b418abed16e23589adb32081284d9260af9851addc43c7df5562c14c0491"
 curated_by: rules-v1
 safety_flags: ["medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:dangerous-command","medium:credential-access","medium:credential-access","medium:credential-access","medium:external-request","medium:dangerous-command","medium:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -118,6 +118,7 @@ whenever a routing rule below matches, subject to "When to invoke, and when not 
 - User asks to write a skill, improve or slim a skill, or add a lesson to a named skill → invoke `/write-skill`
 - User asks to explore visual directions, generate AI design variants, or compare mockups → invoke `/design-shotgun`
 - User asks to animate a component or UI, or loop an approved design as MP4/GIF → invoke `/design-motion`
+- User asks to design or build an iPhone or iPad screen, or asks about Apple design guidelines → invoke `/ios-design-guidelines`
 - User asks to measure a URL or screenshot into a design taste specimen with verified tokens → invoke `/design-taste`
 - User asks to audit the live developer experience, time-to-hello-world → invoke `/devex-review`
 - User asks to run the checks, make the tests pass, "check my work" while building → invoke `/build-check`

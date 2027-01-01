@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-design-review/SKILL.md"
 source_path: "plan-design-review/SKILL.md"
-collected_at: "2026-12-31T07:57:09.110Z"
-raw_sha256: "d018ab549763f81d44d164926e91c4a0ecc5241bb38f139acb9c17a7412717d3"
+collected_at: "2027-01-01T08:18:00.495Z"
+raw_sha256: "17f6d8fbfd610e5e4265389b2aa2947cf64fe75dce7846bb37572c77ea7ec6cf"
 curated_by: rules-v1
 safety_flags: ["medium:dangerous-command","low:external-request","low:external-request","low:external-request"]
 ---
@@ -194,9 +194,8 @@ case "$_RC" in
 esac
 ```
 
-If `DESIGN_NOT_AVAILABLE`: skip visual mockup generation and fall back to the
-existing HTML wireframe approach (`DESIGN_SKETCH`). Design mockups are a
-progressive enhancement, not a hard requirement.
+If `DESIGN_NOT_AVAILABLE`: skip visual mockup generation and fall back to a
+plain HTML wireframe. Design mockups are a progressive enhancement, not a hard requirement.
 
 Comparison boards are local HTML files: open them with `open file://...` on macOS
 (`xdg-open` elsewhere). The user just needs to see the file in their default browser.

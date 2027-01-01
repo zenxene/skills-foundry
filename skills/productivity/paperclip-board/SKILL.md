@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "paperclipai/paperclip"
 source_url: "https://github.com/paperclipai/paperclip/blob/master/skills/paperclip-board/SKILL.md"
 source_path: "skills/paperclip-board/SKILL.md"
-collected_at: "2026-12-29T08:20:14.162Z"
-raw_sha256: "e56ebc9f2555eef95b86ed0672910aa11ecacc2a0ceaf7dde9b78333d7bfb498"
+collected_at: "2027-01-01T08:18:00.495Z"
+raw_sha256: "9c214db6cea0c21a033bb55fe9ceef6c3e375a65f255382689d7bf541bed7d5e"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -567,7 +567,7 @@ curl -sS -X PUT "$PAPERCLIP_API_URL/api/issues/{boardIssueId}/documents/decision
 Use **Record Databases** whenever the user or agents need durable, structured tables of company nouns (competitors, leads, content pipelines, hiring candidates, search queries) with typed columns, two-way relations, file/media attachments, linked tasks, and Markdown notes.
 
 - **Always available via API & CLI:** Record Databases endpoints (`/api/companies/$PAPERCLIP_COMPANY_ID/record-databases` and `/api/companies/$PAPERCLIP_COMPANY_ID/records`) work even when the experimental Web UI toggle is off.
-- **Browser UI:** Web UI pages (`/{prefix}/records` and `/{prefix}/records/item/{recordId}`) are always available under **Databases** for visual Table, Board, and Record pages.
+- **Browser UI:** Web UI pages (`/{prefix}/databases` and `/{prefix}/databases/item/{recordId}`) are always available under **Databases** for visual Table, Board, and Record pages.
 
 ```bash
 # List databases (optionally filter to a lazy slash-path folder like ?prefix=aeo/)
@@ -614,7 +614,7 @@ All web UI links must include the company prefix:
 - Approvals: `/{prefix}/approvals/{approval-id}`
 - Projects: `/{prefix}/projects/{project-url-key}`
 - Documents: `/{prefix}/issues/{identifier}#document-{key}`
-- Record databases: `/{prefix}/records/{database-path}` and `/{prefix}/records/item/{record-id}`
+- Record databases: `/{prefix}/databases/{database-path}` and `/{prefix}/databases/item/{record-id}`
 
 ## Key Endpoints Reference
 

@@ -165,9 +165,9 @@ site (`scripts/site.mjs` -> `dist-site/`) and deploys it to GitHub Pages
 ## Catalog
 
 <!-- CATALOG:START -->
-407 collected skills: curated 398 · quarantined 3 · duplicate-of 6.
+408 collected skills: curated 399 · quarantined 3 · duplicate-of 6.
 
-### coding (154)
+### coding (155)
 
 - [add-product-e2e-eval](skills/coding/add-product-e2e-eval/SKILL.md) — Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution. (source paperclipai/paperclip, MIT)
 - [alpha](skills/coding/alpha/SKILL.md) — Fixture dispatcher with a mode table and forced-read references. (source garrytan/gstack, MIT, bundle +3 files, bundle incomplete (see catalog))
@@ -247,6 +247,7 @@ site (`scripts/site.mjs` -> `dist-site/`) and deploys it to GitHub Pages
 - [hyperframes-registry](skills/coding/hyperframes-registry/SKILL.md) — About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and (source heygen-com/hyperframes, Apache-2.0, bundle +12 files)
 - [improve-animations](skills/coding/improve-animations/SKILL.md) — Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if interrupte (source emilkowalski/skills, MIT, bundle +8 files)
 - [ios-clean](skills/coding/ios-clean/SKILL.md) — Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
+- [ios-design-guidelines](skills/coding/ios-design-guidelines/SKILL.md) — | Design or build iPhone and iPad screens to Apple's guidelines and patterns from shipping apps. (gstack) (source garrytan/gstack, MIT, bundle +3 files)
 - [ios-design-review](skills/coding/ios-design-review/SKILL.md) — Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
 - [ios-fix](skills/coding/ios-fix/SKILL.md) — Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
 - [ios-qa](skills/coding/ios-qa/SKILL.md) — Live-device iOS QA for SwiftUI apps. Use for: ios qa, test the iphone app, test the ipad app. (gstack) (source garrytan/gstack, MIT ⚠ needs review, bundle +44 files)
@@ -261,7 +262,7 @@ site (`scripts/site.mjs` -> `dist-site/`) and deploys it to GitHub Pages
 - [merge-queue](skills/coding/merge-queue/SKILL.md) — Rank pull requests by what can land and who can unblock the rest. (gstack) (source garrytan/gstack, MIT, bundle +2 files, bundle incomplete (see catalog))
 - [mobile-native](skills/coding/mobile-native/SKILL.md) — Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content unde (source emilkowalski/skills, MIT)
 - [modernize](skills/coding/modernize/SKILL.md) — Is an old pull request still worth landing? Use for: modernize this pr, rebase this old pr. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
-- [office-hours](skills/coding/office-hours/SKILL.md) — YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack) (source garrytan/gstack, MIT ⚠ needs review, bundle +25 files)
+- [office-hours](skills/coding/office-hours/SKILL.md) — YC Office Hours: finds what an idea stands or falls on, and says go or what to change. Use for: is this worth building, help me think through. (gstack) (source garrytan/gstack, MIT, bundle +5 files)
 - [open-gstack-browser](skills/coding/open-gstack-browser/SKILL.md) — Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. (gstack) (source garrytan/gstack, MIT, bundle +1 files)
 - [pair-agent](skills/coding/pair-agent/SKILL.md) — Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
 - [paperclip-dev-workspace-run-verify-fix](skills/coding/paperclip-dev-workspace-run-verify-fix/SKILL.md) — > Run, verify, reseed, and repair Paperclip isolated dev workspace services. Use when asked to start or fix a managed project/worktree service and prove health, login readiness, cloned data, runtime visibility, and correct port ownership. (source paperclipai/paperclip, MIT ⚠ needs review)
@@ -301,7 +302,7 @@ site (`scripts/site.mjs` -> `dist-site/`) and deploys it to GitHub Pages
 - [setup-gbrain](skills/coding/setup-gbrain/SKILL.md) — Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, install gbrain, connect gbrain. (gstack) (source garrytan/gstack, MIT, bundle +12 files)
 - [simplify-codebase](skills/coding/simplify-codebase/SKILL.md) — Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for evidence-backed deletion or consolidation of dead code, duplicate state, redundant APIs or layers, ownerless abstractions, obsolete compatibility or design records, and over- (source tt-a1i/archify, Apache-2.0, bundle +7 files)
 - [skillify](skills/coding/skillify/SKILL.md) — Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
-- [spec](skills/coding/spec/SKILL.md) — Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack) (source garrytan/gstack, MIT ⚠ needs review, bundle +5 files)
+- [spec](skills/coding/spec/SKILL.md) — Write an issue that's true, clear and right to build exactly as written. Use for: spec this out, file an issue, write up a ticket. (gstack) (source garrytan/gstack, MIT, bundle +5 files)
 - [subagent-driven-development](skills/coding/subagent-driven-development/SKILL.md) — Use when executing implementation plans with independent tasks in the current session (source obra/superpowers, MIT, bundle +15 files)
 - [sync-gbrain](skills/coding/sync-gbrain/SKILL.md) — Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack) (source garrytan/gstack, MIT, bundle +2 files)
 - [systematic-debugging](skills/coding/systematic-debugging/SKILL.md) — Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes (source obra/superpowers, MIT ⚠ needs review, bundle +5 files)

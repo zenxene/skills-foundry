@@ -1,0 +1,12 @@
+{
+  "key": "garrytan/gstack:ios-design-guidelines/SKILL.md",
+  "rawPath": "raw/garrytan__gstack/files/ios-design-guidelines/SKILL.md",
+  "rawSha256": "be9f8a43b9fde2a0a59a8dedbc7ae54bbffa9f75333bc1292ba4fc3d5d436765",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "references/app-patterns.md",
+    "references/apple-hig.md",
+    "SKILL.md.tmpl"
+  ]
+}
