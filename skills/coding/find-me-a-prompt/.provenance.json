@@ -1,0 +1,10 @@
+{
+  "key": "emilkowalski/skills:skills/find-me-a-prompt/SKILL.md",
+  "rawPath": "raw/emilkowalski__skills/files/skills/find-me-a-prompt/SKILL.md",
+  "rawSha256": "d2d407432d48c1e643dcdc258f6681604060d153a2625aa0e91510dfb6a21b1e",
+  "generatedBy": "curate.mjs",
+  "files": [
+    "SKILL.md",
+    "PROMPTS.md"
+  ]
+}

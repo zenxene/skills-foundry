@@ -1,0 +1,38 @@
+---
+name: gstack-ship
+preamble-tier: 2
+version: 2.0.0
+description: |
+  Ship it: open the pull request; if you ask, merge, release and use it live, twice.
+  Use when asked to "ship",
+  "ship it", "push to main", "create a PR" or "open a pull request". Landing a pull
+  request that's already open is /land-and-deploy. Proactively invoke this skill (do NOT
+  push/PR directly) when the user says code is ready, wants to push code up, or asks to
+  create a PR. (gstack)
+codex_default_prompt: "Use $gstack-ship to take this branch to a pull request. If I asked you to ship or release it, merge it, get it live and look at the live site again ten minutes later."
+allowed-tools:
+  - Bash
+  - Read
+  - Write
+  - Edit
+  - Grep
+  - Glob
+  - Agent
+  - AskUserQuestion
+sensitive: true
+triggers:
+  - ship it
+  - create a pr
+  - push to main
+---
+
+{{PREAMBLE}}
+
+# Ship
+
+This command by itself asks only for the pull request: stop once it's open.
+
+An App Store or TestFlight release doesn't use the rest of this page:
+> **STOP.** For those, Read `~/.claude/skills/gstack/ship/sections/apple-release.md`.
+
+{{SHIP_AND_LAND}}

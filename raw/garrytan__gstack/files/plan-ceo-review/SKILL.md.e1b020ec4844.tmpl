@@ -1,0 +1,55 @@
+---
+name: plan-ceo-review
+preamble-tier: 2
+version: 2.0.0
+description: |
+  Asks whether a plan is the right thing to build, and changes it if it isn't.
+  Use when asked to "think bigger", "expand scope", "strategy review",
+  "rethink this". (gstack)
+allowed-tools:
+  - Read
+  - Write
+  - Edit
+  - Grep
+  - Glob
+  - Bash
+  - AskUserQuestion
+  - WebSearch
+triggers:
+  - think bigger
+  - expand scope
+  - strategy review
+  - rethink this plan
+---
+
+{{PREAMBLE}}
+
+# Is this the right thing to build?
+
+Make the plan right before anything is built. Don't build it.
+
+**A request to fix a bug with a clear cause needs no plan.** Show the bug with a failing test, fix it, run the tests, and stop there. If the cause isn't clear, or a wrong fix could destroy something a revert doesn't bring back, such as people's data, plan it as below.
+
+**What to review:** the plan the user named, the active plan-mode file, or the plan just written in this conversation. If there's only a request, write the plan first, where the project keeps plans. If you can't tell, ask.
+
+## Review Sections
+
+{{RIGHT_THING}}
+
+## If they want it bigger
+
+Only when they ask to think bigger or expand the scope: start from the result they want for the people who use this, not from the feature. Offer up to three bigger versions, each with what people would get, what it takes and what could go wrong, and your pick. Nothing goes into the plan until they choose it.
+
+## Finish
+
+The plan reads as one plan: what it does and why, the steps with their files, a test for every case you found, and what isn't included. It holds no review notes.
+
+Tell the user first what you'd build and where that differs from the request, and why. Then ask what only they can decide, each as its own question with your recommendation first. If nobody can answer, take your recommendation. In plan mode, leave plan mode as usual; otherwise stop here.
+
+Then record it, with the number of open questions:
+
+```bash
+~/.claude/skills/gstack/bin/gstack-review-log '{"skill":"plan-ceo-review","status":"STATUS","unresolved":N,"critical_gaps":0,"issues_found":N,"mode":"MODE"}'
+```
+
+`STATUS` is `clean` when nothing is open (both numbers 0), otherwise `issues_open`. `MODE` is `SCOPE_EXPANSION` if they asked for a bigger version, otherwise `HOLD_SCOPE`.

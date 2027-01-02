@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/qm/sandbox/skills/gstack-plan/SKILL.md"
 source_path: "qm/sandbox/skills/gstack-plan/SKILL.md"
-collected_at: "2026-12-29T08:20:14.162Z"
-raw_sha256: "c6773a29dbdc473a22cbbf03894a97f17560578535814e257d04cda5fd91d7ea"
+collected_at: "2027-01-02T07:44:53.574Z"
+raw_sha256: "c93e4b3f3b1d16f7808b2ca7085e444c9cb6a195b822631b089383969a74b067"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -29,6 +29,8 @@ Then work through the parts below in order. Put the questions from part 4 in one
 ## Make the plan ready to build
 
 A plan usually fails on what it doesn't mention. Find that in the code, and change the plan so that it's handled. Don't build the feature.
+
+**A request to fix a bug with a clear cause needs no plan.** Show the bug with a failing test, fix it, run the tests, and stop there. If the cause isn't clear, or a wrong fix could destroy something a revert doesn't bring back, such as people's data, plan it as below.
 
 **What to review:** the plan the user named, the active plan-mode file, or the plan just written in this conversation. If there's only a request, write the plan first, where the project keeps plans. A branch, file or folder gets the same review, and the result is a plan for the fixes. If you can't tell, ask.
 

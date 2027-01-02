@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md"
 source_path: "skills/ask-emil/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "2eee62a3db951ab10b1d8272d37d22f2830944693a71e68f7551de726a014828"
+collected_at: "2027-01-02T07:44:53.574Z"
+raw_sha256: "57d0239b13fdc65562c108fbee7efa325a8ca11339a9e718b4704e39a7f99766"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -49,6 +49,8 @@ Not feature work. Run these when you have a spare moment, or when the app "feels
 
 With `review`, `interrupt`, and `performance` from the main flow, that's all six ways to use it. If the user isn't sure which, ask whether the problem is *bad* motion, *missing* motion, or *too much* motion.
 
+No particular problem in mind, just time or usage to spend on the app? **`/find-me-a-prompt`** looks at the project, finds which prompts from https://aiforui.dev/prompts fit it, and runs the one you pick. It isn't only about motion: it covers state, performance, copy, and cleanup too.
+
 ## References underneath
 
 Model-invoked skills the others lean on. Reach for them directly when the **knowledge**, not a process, is what's missing.
@@ -81,6 +83,7 @@ Model-invoked skills the others lean on. Reach for them directly when the **know
 | "It jumps when I click quickly" | `/improve-animations interrupt` |
 | "What's that bouncy thing called?" | `/animation-vocabulary` |
 | "Stop making that mistake" | `/learn-taste` |
+| "What should I run on this project?" / "I have usage left" | `/find-me-a-prompt` |
 
 ---
 

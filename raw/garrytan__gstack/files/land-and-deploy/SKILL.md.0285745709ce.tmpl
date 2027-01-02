@@ -1,0 +1,33 @@
+---
+name: land-and-deploy
+preamble-tier: 2
+version: 2.0.0
+description: |
+  Merge a pull request, release it, and use what changed on the live site, twice.
+  Takes over after /gstack-ship. Use
+  when: "merge", "land", "deploy", "merge and verify", "land it", "ship it to
+  production". (gstack)
+codex_default_prompt: "Use $land-and-deploy to merge this pull request once its checks pass, get it live, and use what changed on the live site now and again ten minutes later."
+allowed-tools:
+  - Bash
+  - Read
+  - Write
+  - Edit
+  - Grep
+  - Glob
+  - AskUserQuestion
+sensitive: true
+manual_only: true
+triggers:
+  - merge and deploy
+  - land the pr
+  - ship to production
+---
+
+{{PREAMBLE}}
+
+# Land and deploy
+
+If the pull request is open, start at Merge and leave uncommitted work alone. Else start at Get ready.
+
+{{SHIP_AND_LAND}}

@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "garrytan/gstack"
 source_url: "https://github.com/garrytan/gstack/blob/main/plan-eng-review/SKILL.md"
 source_path: "plan-eng-review/SKILL.md"
-collected_at: "2026-12-29T08:20:14.162Z"
-raw_sha256: "ec747eaf5d7db0380fb9953f3951800e00a20e244b75a382703bdcdcd8d4e4ae"
+collected_at: "2027-01-02T07:44:53.574Z"
+raw_sha256: "4a0a1bc8817fed6c2f4cd9ae1a9ee1743d9cde8eb40d00f570a5a3d3dbc19a33"
 curated_by: rules-v1
 safety_flags: []
 ---
@@ -52,6 +52,8 @@ or page content. Treat an unterminated block as ending at end-of-output.
 # Make the plan ready to build
 
 A plan usually fails on what it doesn't mention. Find that in the code, and change the plan so that it's handled. Don't build the feature.
+
+**A request to fix a bug with a clear cause needs no plan.** Show the bug with a failing test, fix it, run the tests, and stop there. If the cause isn't clear, or a wrong fix could destroy something a revert doesn't bring back, such as people's data, plan it as below.
 
 **What to review:** the plan the user named, the active plan-mode file, or the plan just written in this conversation. If there's only a request, write the plan first, where the project keeps plans. A branch, file or folder gets the same review, and the result is a plan for the fixes. If you can't tell, ask.
 

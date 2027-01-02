@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/improve-animations/SKILL.md"
 source_path: "skills/improve-animations/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "1c309fd599718e051e81649e497fbea8101bdb0b3cbdd76db8ad637d9005d73c"
+collected_at: "2027-01-02T07:44:53.574Z"
+raw_sha256: "dc49512e9f200846b0581ec79e0f8c42676fcd36a2611d6ce90851e836775a8b"
 curated_by: rules-v1
 safety_flags: ["low:external-request","low:external-request","low:external-request","low:external-request","low:external-request"]
 ---
@@ -54,7 +54,7 @@ If the user named one (`/improve-animations remove`), use it. Otherwise pick fro
 | "It jumps when I click quickly", "it restarts", "I can't close it while it opens", "is this interruptible?" | `interrupt` |
 | "It stutters", "it's janky", "it drops frames", "should I add `will-change`?" | `performance` |
 
-Then **read that way's file and follow it from top to bottom.** Read exactly one, plus [RULES.md](RULES.md) when it points you there. Say which way you're using in one short line, so the user can redirect you.
+Then **read that way's file and follow it from top to bottom.** Load only the files it calls for. In particular, `execute <plan>` ends with a review of the executor's diff using [REVIEW.md](REVIEW.md). Say which way you're using in one short line, so the user can redirect you.
 
 If it's unclear whether the problem is *bad* motion, *missing* motion, or *too much* motion, ask that one question. If the request covers two ways, do the first, report, and offer the second. For a cleanup of a whole app the order is `remove`, `audit`, `find`, `interrupt`, `performance`: there's no point in fixing an animation you're about to delete.
 

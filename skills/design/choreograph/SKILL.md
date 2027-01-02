@@ -6,8 +6,8 @@ license: "MIT"
 source_repo: "emilkowalski/skills"
 source_url: "https://github.com/emilkowalski/skills/blob/main/skills/choreograph/SKILL.md"
 source_path: "skills/choreograph/SKILL.md"
-collected_at: "2026-12-27T07:13:59.834Z"
-raw_sha256: "7090eec6c3fa52c1675a39fc8234d516dc14afac5ae907c2e7b30aa340917d5d"
+collected_at: "2027-01-02T07:44:53.574Z"
+raw_sha256: "a6aa24d7cfa40a08582fc4cbb8273754175c5a7ac6e36b2e4ccac80c4574369b"
 curated_by: rules-v1
 safety_flags: ["low:external-request"]
 ---
@@ -138,7 +138,7 @@ Collapse the choreography; don't just shorten it. Under `prefers-reduced-motion:
 
 Pick the lightest tool that can express the relationships. Recipes for each are in [RECIPES.md](RECIPES.md).
 
-- **CSS:** a per-item `--delay` custom property with shrinking gaps, on a keyframe with `animation-fill-mode: both` so delayed items don't flash their final state first. Best for one-shot entrances.
+- **CSS** works well for one-shot entrances. Use a per-item `--delay` with shrinking gaps, a `from` keyframe and `animation-fill-mode: backwards`. Delayed items won't flash and the transform clears at the end.
 - **Motion, declarative:** variants with `delayChildren: stagger(...)` on the parent. `stagger` takes `from` and `ease`, which give you non-uniform delays for free. Use this for groups that enter and exit with React state.
 - **Motion, imperative (`useAnimate`):** use it only when several elements coordinate across several events (hover, click, idle timer) and you need to await completion. It's more powerful and much harder to maintain, so don't use it for a simple stagger.
 
